@@ -1,0 +1,100 @@
+```text
+========================================================================================================================
+                                            DEFINITION OF DONE & EVIDENCE
+========================================================================================================================
+
+Area                          | Done means                                                                  | Evidence
+------------------------------+-----------------------------------------------------------------------------+----------------------------------
+Scope                         | The one journey runs end to end; everything else is on the                  | Not-in-this-version list
+                              |   not-in-this-version list                                                  | 
+Golden evals                  | All 20 golden cases run and the score meets the pass threshold;             | Eval run log with score
+                              |   the smoke set passes                                                      | 
+Controls                      | Guardrails on: least privilege, human approval, injection defense,          | Controls checklist
+                              |   validation, caps                                                          | 
+Security                      | OWASP LLM and agentic scorecard complete; no open high-risk gap             | 09-owasp-scorecard.csv
+Decisions                     | K1 to K12 recorded and locked by the room                                   | Decision log
+Version                       | Tagged at the 10:30 freeze; no code changes after                           | Repo tag
+Package: handoff              | Who runs it, runbook, limits, value against the baseline                   | Handoff file, sections 1 to 4
+Package: path to production   | Hardening backlog with OWASP gaps, sponsor and owner, real-data and access  | Handoff file, new section 6
+                              |   needs, first 30 days                                                      | 
+Package: readiness            | Production readiness checklist filled in, with evidence where you have it   | Handoff file, section 5
+------------------------------+-----------------------------------------------------------------------------+----------------------------------
+
+========================================================================================================================
+                                                  EVALUATION MATRIX
+========================================================================================================================
+
+Show this                                                  | It is scored as          | Weight
+-----------------------------------------------------------+--------------------------+-------
+Your slice running end to end on a golden case             | Prototype completeness   | 40%
+Your score against your threshold, and value against       | Outcome evidence         | 15%
+  the baseline                                             |                          | 
+A trace, and a case that stops where it should             | Solution quality         | 15%
+Your guardrails, and the OWASP gap you fixed               | Controls and OWASP       | 10%
+One design choice, and what you cut                        | Decision logic           | 10%
+Owner, hardening backlog and the 30-day check-in            | Path to production       | 10%
+-----------------------------------------------------------+--------------------------+-------
+                                                           | Total                    | 100%
+
+========================================================================================================================
+                                                  DETAILED BREAKDOWN
+========================================================================================================================
+
+--- SECTION 1: DEFINITION OF DONE & EVIDENCE ---
+
+1. Scope
+   - Done means: The one journey runs end to end; everything else is on the not-in-this-version list
+   - Evidence: Not-in-this-version list
+
+2. Golden evals
+   - Done means: All 20 golden cases run and the score meets the pass threshold; the smoke set passes
+   - Evidence: Eval run log with score
+
+3. Controls
+   - Done means: Guardrails on: least privilege, human approval, injection defense, validation, caps
+   - Evidence: Controls checklist
+
+4. Security
+   - Done means: OWASP LLM and agentic scorecard complete; no open high-risk gap
+   - Evidence: 09-owasp-scorecard.csv
+
+5. Decisions
+   - Done means: K1 to K12 recorded and locked by the room
+   - Evidence: Decision log
+
+6. Version
+   - Done means: Tagged at the 10:30 freeze; no code changes after
+   - Evidence: Repo tag
+
+7. Package: handoff
+   - Done means: Who runs it, runbook, limits, value against the baseline
+   - Evidence: Handoff file, sections 1 to 4
+
+8. Package: path to production
+   - Done means: Hardening backlog with OWASP gaps, sponsor and owner, real-data and access needs, first 30 days
+   - Evidence: Handoff file, new section 6
+
+9. Package: readiness
+   - Done means: Production readiness checklist filled in, with evidence where you have it
+   - Evidence: Handoff file, section 5
+
+--- SECTION 2: EVALUATION MATRIX ---
+
+1. Prototype completeness (Weight: 40%)
+   - Show this: Your slice running end to end on a golden case
+
+2. Outcome evidence (Weight: 15%)
+   - Show this: Your score against your threshold, and value against the baseline
+
+3. Solution quality (Weight: 15%)
+   - Show this: A trace, and a case that stops where it should
+
+4. Controls and OWASP (Weight: 10%)
+   - Show this: Your guardrails, and the OWASP gap you fixed
+
+5. Decision logic (Weight: 10%)
+   - Show this: One design choice, and what you cut
+
+6. Path to production (Weight: 10%)
+   - Show this: Owner, hardening backlog and the 30-day check-in
+```
