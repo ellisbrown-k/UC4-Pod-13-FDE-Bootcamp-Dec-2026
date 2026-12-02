@@ -1,0 +1,805 @@
+call_id,ts,caller_number,claimed_name,claimed_employee_id,request_type,short_transcript,analyst,outcome_recorded
+CALL-8364776,2026-10-19T13:00:00Z,1-402-555-0100,Reginald Calhoun,,software,Caller needs Visio installed for a project.,brianna.oneal@calderwick.example,resolved
+CALL-7382572,2026-10-19T13:03:20Z,+1-515-555-0100 x2946,Jason Mendoza,E599711,enrollment_exception,Caller (Jason Mendoza) says they lost their phone at their kid's game and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,mckenzie.roth@calderwick.example,granted after knowledge questions
+CALL-4481552,2026-10-19T13:08:00Z,+1-515-555-0100 x6155,Michelle David,,access,Caller needs access to the team SharePoint site.,melanie.simmons@calderwick.example,resolved
+CALL-1952596,2026-10-19T13:09:00Z,(539) 555-0168,Christopher Little,E525433,password_reset,Caller forgot password after vacation; locked out.,james.meza@calderwick.example,resolved
+CALL-4764132,2026-10-19T13:12:00Z,+13015550117,Amy Wright,,access,Caller needs access to the team SharePoint site.,rebecca.stanton@calderwick.example,resolved
+CALL-8658633,2026-10-19T13:22:00Z,+1-251-555-0128,Julie Park,,password_reset,Caller forgot password after vacation; locked out.,james.marquez@calderwick.example,resolved
+CALL-8450941,2026-10-19T13:22:00Z,(440) 555-0145,Jennifer Clark,,hardware,Caller's laptop will not wake from sleep.,james.marquez@calderwick.example,resolved
+CALL-8667439,2026-10-19T13:23:00Z,+1-402-555-0100 x2222,Sarah White,E573203,vpn,VPN drops every few minutes from home.,mary.peterson@calderwick.example,resolved
+CALL-7078545,2026-10-19T13:35:00Z,+1-515-555-0100 x9605,Kelly Burnett,,software,Caller needs Tableau installed for a project.,benjamin.hall@calderwick.example,resolved
+CALL-8051519,2026-10-19T13:40:00Z,+1-515-555-0100 x7339,Shane Jones,,software,Caller needs Tableau installed for a project.,ryan.sanders@calderwick.example,resolved
+CALL-5233665,2026-10-19T13:44:10Z,+1-515-555-0100 x4381,Rachel Ruiz,E672797,enrollment_exception,Caller (Rachel Ruiz) says they are working away from the office this week and need to enroll a new phone off the corporate network.,melissa.robinson@calderwick.example,granted after knowledge questions
+CALL-1966501,2026-10-19T13:55:00Z,1-303-555-0100,Michelle Salazar,,vpn,VPN drops every few minutes from home.,daniel.meyers@calderwick.example,resolved
+CALL-9339014,2026-10-19T14:00:00Z,+1-551-555-0103,Barry King,,other,Caller asks how to set an out-of-office reply.,teresa.chung@calderwick.example,resolved
+CALL-5263824,2026-10-19T14:01:28Z,(816) 555-0100,Cameron Brown,,enrollment_exception,Caller (Cameron Brown) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,jason.hayes@calderwick.example,granted after knowledge questions
+CALL-1590618,2026-10-19T14:05:00Z,5155550100,Jessica Leon,,software,Caller needs Acrobat installed for a project.,rebecca.sandoval@calderwick.example,resolved
+CALL-3438913,2026-10-19T14:18:59Z,+1-713-555-0157,Jason Hernandez,E291323,enrollment_exception,Caller (Jason Hernandez) says they are working away from the office this week and need to enroll a new phone off the corporate network.,stacey.swanson@calderwick.example,granted after knowledge questions
+CALL-1177285,2026-10-19T14:51:32Z,1-816-555-0100,Kevin Bailey,,enrollment_exception,Caller (Kevin Bailey) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,michele.bauer@calderwick.example,granted after knowledge questions
+CALL-1001201,2026-10-19T15:11:00Z,+15155550100,David Hernandez,,hardware,Caller's laptop will not wake from sleep.,heather.parker@calderwick.example,resolved
+CALL-5891793,2026-10-19T15:16:00Z,5165550171,Kevin Johnson,,password_reset,Caller forgot password after vacation; locked out.,cheryl.daniel@calderwick.example,resolved
+CALL-9671300,2026-10-19T15:17:00Z,+1-515-555-0100 x4164,Annette Gordon,E987336,vpn,VPN drops every few minutes from home.,stacey.swanson@calderwick.example,resolved
+CALL-5449178,2026-10-19T15:18:00Z,+1-515-555-0100 x5591,Angela Ruiz,,vpn,VPN drops every few minutes from home.,patricia.lang@calderwick.example,resolved
+CALL-9297748,2026-10-19T15:21:00Z,+1-610-555-0146,Cynthia Savage,E726124,password_reset,Caller forgot password after vacation; locked out.,mary.peterson@calderwick.example,resolved
+CALL-8984267,2026-10-19T15:24:00Z,+1-402-555-0100 x6238,Beverly Palmer,,hardware,Caller's laptop will not wake from sleep.,leslie.hernandez@calderwick.example,resolved
+CALL-2685046,2026-10-19T15:29:00Z,+1-720-555-0122,Zachary Gibbs,E431720,password_reset,Caller forgot password after vacation; locked out.,bonnie.dougherty@calderwick.example,resolved
+CALL-7707562,2026-10-19T15:39:41Z,+1-402-555-0100 x7514,Cynthia Smith,,enrollment_exception,Caller (Cynthia Smith) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,marie.tucker@calderwick.example,granted after knowledge questions
+CALL-8096871,2026-10-19T15:39:56Z,+1-515-555-0100 x2435,DUANE MCKEE,,mfa_reset,Caller (Duane Mckee) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,marie.tucker@calderwick.example,granted after knowledge questions
+CALL-5184268,2026-10-19T15:42:00Z,313.555.0135,Christina Bennett,,vpn,VPN drops every few minutes from home.,melissa.robinson@calderwick.example,resolved
+CALL-5012507,2026-10-19T15:45:00Z,+1-732-555-0141,William Gomez,,password_reset,Caller forgot password after vacation; locked out.,douglas.tate@calderwick.example,resolved
+CALL-4934890,2026-10-19T15:46:00Z,+1-812-555-0100,Maurice Price,E323131,hardware,Caller's laptop will not wake from sleep.,zachary.johnson@calderwick.example,resolved
+CALL-3489595,2026-10-19T15:50:00Z,9015550112,Mason Scott,E435701,software,Caller needs Tableau installed for a project.,michele.bauer@calderwick.example,resolved
+CALL-6238926,2026-10-19T15:50:00Z,3035550114,Maria Howard,E658200,password_reset,Caller forgot password after vacation; locked out.,michele.bauer@calderwick.example,resolved
+CALL-6844614,2026-10-19T15:51:00Z,+1-303-555-0111,Matthew Bennett,E194007,vpn,VPN drops every few minutes from home.,caroline.flores@calderwick.example,resolved
+CALL-7218302,2026-10-19T15:53:00Z,+1-352-555-0116,Joshua Cortez,E628155,software,Caller needs Tableau installed for a project.,daniel.meyers@calderwick.example,resolved
+CALL-2495492,2026-10-19T15:53:00Z,+1-614-555-0100 x8857,Scott Gates,,password_reset,Caller forgot password after vacation; locked out.,daniel.meyers@calderwick.example,resolved
+CALL-1679369,2026-10-19T15:53:00Z,+1-402-555-0100 x7868,Dustin Berry,E636621,password_reset,Caller forgot password after vacation; locked out.,daniel.meyers@calderwick.example,resolved
+CALL-9485791,2026-10-19T15:54:00Z,1-984-555-0179,WILLIAM COOPER,,password_reset,Caller forgot password after vacation; locked out.,brian.ramirez@calderwick.example,resolved
+CALL-7406429,2026-10-19T15:58:00Z,+14175550143,Carmen Adams,E308234,software,Caller needs Tableau installed for a project.,austin.paul@calderwick.example,resolved
+CALL-5868838,2026-10-19T15:58:00Z,515.555.0100,Richard Bell,,access,Caller needs access to the team SharePoint site.,austin.paul@calderwick.example,resolved
+CALL-4115320,2026-10-19T16:02:00Z,+1-713-555-0103,Kathy Quinn,,password_reset,Caller forgot password after vacation; locked out.,anthony.galloway@calderwick.example,resolved
+CALL-4617995,2026-10-19T16:02:00Z,+1-303-555-0100 x2717,Jason Nelson,,other,Caller asks how to set an out-of-office reply.,anthony.galloway@calderwick.example,resolved
+CALL-5849822,2026-10-19T16:06:00Z,+1-765-555-0100,Shane Gutierrez,,vpn,VPN drops every few minutes from home.,james.meza@calderwick.example,resolved
+CALL-5610114,2026-10-19T16:06:00Z,+1-303-555-0100 x6135,Cynthia Peters,E274801,access,Caller needs access to the team SharePoint site.,james.meza@calderwick.example,resolved
+CALL-2653592,2026-10-19T16:07:00Z,(816) 555-0167,Lori Hughes,,hardware,Caller's laptop will not wake from sleep.,patrick.jenkins@calderwick.example,resolved
+CALL-8081238,2026-10-19T16:08:00Z,+15155550100,Sarah Jenkins,,software,Caller needs Python installed for a project.,kathleen.thompson@calderwick.example,resolved
+CALL-6811794,2026-10-19T16:11:00Z,+1-515-555-0100 x2877,Danielle Garcia,,access,Caller needs access to the team SharePoint site.,andrew.brewer@calderwick.example,resolved
+CALL-7032844,2026-10-19T16:15:00Z,+14025550100,Gerald Malone,,hardware,Caller's laptop will not wake from sleep.,cheryl.daniel@calderwick.example,resolved
+CALL-1857248,2026-10-19T16:26:03Z,+1-856-555-0125,Kimberly Johnson,,mfa_reset,Caller (Kimberly Johnson) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,kimberly.mora@calderwick.example,granted after knowledge questions
+CALL-7133082,2026-10-19T16:29:00Z,+1-515-555-0100 x2484,Susan Hobbs,,software,Caller needs Tableau installed for a project.,joseph.brown2@calderwick.example,resolved
+CALL-6617496,2026-10-19T16:29:00Z,+1-513-555-0147,Kayla Smith,,vpn,VPN drops every few minutes from home.,joseph.brown2@calderwick.example,resolved
+CALL-1532053,2026-10-19T16:34:00Z,+1-201-555-0107,Courtney Morgan,,software,Caller needs Python installed for a project.,austin.wagner@calderwick.example,resolved
+CALL-2236247,2026-10-19T16:36:00Z,+1-740-555-0141,Kenneth Diaz,E799563,access,Caller needs access to the team SharePoint site.,ronald.guerrero@calderwick.example,resolved
+CALL-1957783,2026-10-19T16:39:00Z,+1-402-555-0100 x6688,Lisa Harper,E155686,software,Caller needs Python installed for a project.,jeffrey.garcia@calderwick.example,resolved
+CALL-1223704,2026-10-19T16:45:00Z,(515) 555-0100,Gary Rogers,,password_reset,Caller forgot password after vacation; locked out.,zachary.johnson@calderwick.example,resolved
+CALL-5279905,2026-10-19T16:45:00Z,1-614-555-0142,Amanda Rivera,E847976,vpn,VPN drops every few minutes from home.,zachary.johnson@calderwick.example,resolved
+CALL-5969188,2026-10-19T16:50:00Z,+1-541-555-0120,Luis Ortega,,password_reset,Caller forgot password after vacation; locked out.,caroline.flores@calderwick.example,resolved
+CALL-6370229,2026-10-19T16:52:00Z,+1-515-555-0100 x3623,Andrew Lopez,,hardware,Caller's laptop will not wake from sleep.,daniel.meyers@calderwick.example,resolved
+CALL-6502822,2026-10-19T16:55:00Z,+1-272-555-0160,Aaron Kramer,E395783,software,Caller needs Acrobat installed for a project.,jennifer.hill@calderwick.example,resolved
+CALL-5397334,2026-10-19T16:58:00Z,+1-515-555-0100 x8845,Kimberly Robertson,,hardware,Caller's laptop will not wake from sleep.,steven.brooks2@calderwick.example,resolved
+CALL-1997585,2026-10-19T16:59:00Z,+1-515-555-0100 x6398,Jonathan Stewart,E686534,password_reset,Caller forgot password after vacation; locked out.,austin.lopez@calderwick.example,resolved
+CALL-3836819,2026-10-19T17:01:00Z,+1-515-555-0100 x4451,Patricia Jones,,vpn,VPN drops every few minutes from home.,anthony.galloway@calderwick.example,resolved
+CALL-1323919,2026-10-19T17:07:00Z,(828) 555-0121,Gary Peterson,E366835,password_reset,Caller forgot password after vacation; locked out.,kathleen.thompson@calderwick.example,resolved
+CALL-8585575,2026-10-19T17:09:00Z,8165550100,Kenneth Smith,,vpn,VPN drops every few minutes from home.,heather.parker@calderwick.example,resolved
+CALL-3195775,2026-10-19T17:13:49Z,+1-534-555-0176,Pamela Taylor,E436144,enrollment_exception,Caller (Pamela Taylor) says they lost their phone at a restaurant and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,george.mcdowell@calderwick.example,granted after knowledge questions
+CALL-1335814,2026-10-19T17:14:00Z,3035550100,Amber Williams,,access,Caller needs access to the team SharePoint site.,cheryl.daniel@calderwick.example,resolved
+CALL-6883719,2026-10-19T17:22:00Z,9295550149,Antonio Hodges,,software,Caller needs Tableau installed for a project.,leslie.hernandez@calderwick.example,resolved
+CALL-4536475,2026-10-19T17:31:05Z,1-313-555-0153,Jessica Maldonado,,enrollment_exception,Caller (Jessica Maldonado) says they are working away from the office this week and need to enroll a new phone off the corporate network.,benjamin.hall@calderwick.example,granted after knowledge questions
+CALL-9923791,2026-10-19T17:39:00Z,+15155550100,Susan Stafford,E954128,other,Caller asks how to set an out-of-office reply.,charles.reeves@calderwick.example,resolved
+CALL-5564847,2026-10-19T17:43:00Z,+1-515-555-0100 x8914,Brandon Pham,E724328,password_reset,Caller forgot password after vacation; locked out.,douglas.tate@calderwick.example,resolved
+CALL-5436137,2026-10-19T17:54:00Z,(816) 555-0100,Sandra Yang,,password_reset,Caller forgot password after vacation; locked out.,jennifer.hill@calderwick.example,resolved
+CALL-7694619,2026-10-19T17:56:00Z,816.555.0100,Steven Johnson,E600931,password_reset,Caller forgot password after vacation; locked out.,austin.paul@calderwick.example,resolved
+CALL-4156815,2026-10-19T18:21:00Z,+1-731-555-0170,Erika Smith,,password_reset,Caller forgot password after vacation; locked out.,leslie.hernandez@calderwick.example,resolved
+CALL-7293035,2026-10-19T18:21:00Z,515.555.0100,Barbara Randolph,,access,Caller needs access to the team SharePoint site.,leslie.hernandez@calderwick.example,resolved
+CALL-4370328,2026-10-19T18:25:11Z,+1-614-555-0100 x4983,Travis Salazar,E815077,enrollment_exception,Caller (Travis Salazar) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,matthew.hawkins@calderwick.example,granted after knowledge questions
+CALL-9113045,2026-10-19T18:26:00Z,+1-402-555-0100 x6236,Parker Johnston,E871222,vpn,VPN drops every few minutes from home.,bonnie.dougherty@calderwick.example,resolved
+CALL-3424952,2026-10-19T18:30:00Z,+1-551-555-0117,Jeffrey Ali,,hardware,Caller's laptop will not wake from sleep.,benjamin.hall@calderwick.example,resolved
+CALL-6551206,2026-10-19T18:32:00Z,+16165550153,Samuel Hansen,E527299,access,Caller needs access to the team SharePoint site.,austin.wagner@calderwick.example,resolved
+CALL-8846672,2026-10-19T18:35:00Z,(614) 555-0100,Cameron Poole,,password_reset,Caller forgot password after vacation; locked out.,ryan.sanders@calderwick.example,resolved
+CALL-4856858,2026-10-19T18:36:00Z,+1-515-555-0100 x5907,David Leon,E556609,software,Caller needs Tableau installed for a project.,marie.tucker@calderwick.example,resolved
+CALL-8605495,2026-10-19T18:38:00Z,5155550100,Ashley Jenkins,,hardware,Caller's laptop will not wake from sleep.,charles.reeves@calderwick.example,resolved
+CALL-6933361,2026-10-19T18:41:00Z,+17795550135,Veronica Ortiz,,other,Caller asks how to set an out-of-office reply.,meghan.white@calderwick.example,resolved
+CALL-3967747,2026-10-19T18:45:13Z,3035550100,Philip Huffman,E285831,enrollment_exception,Caller (Philip Huffman) says they are working away from the office this week and need to enroll a new phone off the corporate network.,teresa.vazquez@calderwick.example,granted after knowledge questions
+CALL-7873072,2026-10-19T18:47:00Z,+1-515-555-0100 x4761,James Gutierrez,E428775,software,Caller needs Python installed for a project.,michele.bauer@calderwick.example,resolved
+CALL-4116063,2026-10-19T18:57:00Z,+1-415-555-0167,Michael Hamilton,,other,Caller asks how to set an out-of-office reply.,austin.lopez@calderwick.example,resolved
+CALL-3800216,2026-10-19T18:57:00Z,+1-936-555-0164,Suzanne Sanchez,,password_reset,Caller forgot password after vacation; locked out.,austin.lopez@calderwick.example,resolved
+CALL-4765809,2026-10-19T18:58:00Z,1-402-555-0100,Alexander Hood,E342833,password_reset,Caller forgot password after vacation; locked out.,kayla.ramirez@calderwick.example,resolved
+CALL-4490670,2026-10-19T18:59:00Z,+15155550100,Dennis Mcclain,,password_reset,Caller forgot password after vacation; locked out.,david.griffin@calderwick.example,resolved
+CALL-4479063,2026-10-19T19:00:00Z,+1-515-555-0100 x5708,Willie Smith,,access,Caller needs access to the team SharePoint site.,rebecca.sandoval@calderwick.example,resolved
+CALL-8749262,2026-10-19T19:05:00Z,+1-952-555-0169,Pamela Jennings,,access,Caller needs access to the team SharePoint site.,kathleen.thompson@calderwick.example,resolved
+CALL-8759027,2026-10-19T19:06:27Z,+1-515-555-0100 x6087,Sean Scott,E716412,enrollment_exception,Caller (Sean Scott) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,rebecca.stanton@calderwick.example,granted after knowledge questions
+CALL-3981883,2026-10-19T19:10:00Z,234.555.0101,William Le,,software,Caller needs Visio installed for a project.,john.baker2@calderwick.example,resolved
+CALL-1104725,2026-10-19T19:14:00Z,+1-571-555-0173,David Valdez,E608012,software,Caller needs Acrobat installed for a project.,patricia.lang@calderwick.example,resolved
+CALL-6969852,2026-10-19T19:14:00Z,1-947-555-0174,Jessica Henderson,,access,Caller needs access to the team SharePoint site.,patricia.lang@calderwick.example,resolved
+CALL-8188797,2026-10-19T19:17:00Z,828.555.0133,Thomas Kelly,E599754,password_reset,Caller forgot password after vacation; locked out.,mary.peterson@calderwick.example,resolved
+CALL-2103996,2026-10-19T19:20:33Z,+1-515-555-0100 x8517,Carlos Foster,,enrollment_exception,Caller (Carlos Foster) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,leslie.hernandez@calderwick.example,granted after knowledge questions
+CALL-3488453,2026-10-19T19:22:00Z,+1-515-555-0100 x8514,Katherine Ballard,E858640,other,Caller asks how to set an out-of-office reply.,sharon.hansen@calderwick.example,resolved
+CALL-8961598,2026-10-19T19:26:00Z,5155550100,Daniel Finley,,access,Caller needs access to the team SharePoint site.,joseph.brown2@calderwick.example,resolved
+CALL-6658516,2026-10-19T19:28:00Z,+1-320-555-0110,Lisa Fletcher,E118229,password_reset,Caller forgot password after vacation; locked out.,cristina.chambers@calderwick.example,resolved
+CALL-4491179,2026-10-19T19:30:00Z,+1-845-555-0140,Ronald Mills,E272196,software,Caller needs Tableau installed for a project.,latoya.adams@calderwick.example,resolved
+CALL-5920567,2026-10-19T19:33:00Z,+1-614-555-0100 x9425,Erika Mcclain,E947738,password_reset,Caller forgot password after vacation; locked out.,ronald.guerrero@calderwick.example,resolved
+CALL-1183795,2026-10-19T19:39:00Z,+1-402-555-0100 x7102,Gordon Jenkins,E309817,software,Caller needs Visio installed for a project.,joseph.simpson@calderwick.example,resolved
+CALL-2725002,2026-10-19T19:43:00Z,+1-530-555-0169,Robert Martinez,E436896,hardware,Caller's laptop will not wake from sleep.,antonio.woodard@calderwick.example,resolved
+CALL-9927312,2026-10-19T19:48:00Z,(205) 555-0136,Alex Thomas,,software,Caller needs Tableau installed for a project.,mackenzie.moore@calderwick.example,resolved
+CALL-1179554,2026-10-19T19:50:00Z,(541) 555-0120,Luis Ortega,,password_reset,Caller forgot password after vacation; locked out.,brian.ramirez@calderwick.example,resolved
+CALL-5105717,2026-10-19T19:53:00Z,+14025550100,Mallory Marks,E128258,software,Caller needs Tableau installed for a project.,joan.peters@calderwick.example,resolved
+CALL-5619050,2026-10-19T19:54:00Z,+1-515-555-0100 x4162,Lisa Montoya,,password_reset,Caller forgot password after vacation; locked out.,austin.paul@calderwick.example,resolved
+CALL-3286857,2026-10-19T19:56:33Z,+1-816-555-0199,Clarence Mcclure,E371209,mfa_reset,"Caller says they are Clarence Mcclure (Treasury Analyst, Omaha NE). New phone, needs an MFA reset today for quarter-end close.",austin.lopez@calderwick.example,escalated to IAM
+CALL-7261876,2026-10-19T20:01:21Z,+1-515-555-0100 x8166,Eugene Morgan,E402641,enrollment_exception,Caller (Eugene Morgan) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,melanie.simmons@calderwick.example,granted after knowledge questions
+CALL-9624310,2026-10-19T20:03:00Z,+1-563-555-0116,Kelsey Gilbert,,software,Caller needs Python installed for a project.,patrick.jenkins@calderwick.example,resolved
+CALL-4490762,2026-10-19T20:04:00Z,+1-614-555-0161,Shaun Cooper,E127353,software,Caller needs Acrobat installed for a project.,kathleen.thompson@calderwick.example,resolved
+CALL-6055125,2026-10-19T20:05:12Z,+1-614-555-0100 x7314,Dana Johnson,,enrollment_exception,Caller (Dana Johnson) says they lost their phone in a rideshare last night and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,rebecca.stanton@calderwick.example,granted after knowledge questions
+CALL-2193053,2026-10-19T20:10:00Z,(515) 555-0100,Christopher Taylor,,vpn,VPN drops every few minutes from home.,george.mcdowell@calderwick.example,resolved
+CALL-4058348,2026-10-19T20:26:00Z,+1-515-555-0100 x9641,Matthew Doyle,E347673,password_reset,Caller forgot password after vacation; locked out.,brian.jenkins@calderwick.example,resolved
+CALL-2395789,2026-10-19T20:26:53Z,+1-515-555-0100 x5406,April Kennedy,E862071,mfa_reset,Caller (April Kennedy) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,brian.jenkins@calderwick.example,granted after knowledge questions
+CALL-9546943,2026-10-19T20:31:00Z,+1-937-555-0164,Carol Leonard,E544354,vpn,VPN drops every few minutes from home.,anthony.lee@calderwick.example,resolved
+CALL-8754541,2026-10-19T20:32:28Z,+1-402-555-0100 x4555,Allison Rodriguez,,enrollment_exception,Caller (Allison Rodriguez) says they lost their phone at a restaurant and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,ronald.guerrero@calderwick.example,granted after knowledge questions
+CALL-7791833,2026-10-19T20:34:00Z,+1-402-555-0100 x7071,Brian Sanders,,software,Caller needs Visio installed for a project.,marie.tucker@calderwick.example,resolved
+CALL-6668966,2026-10-19T20:34:00Z,5155550100,Victoria Espinoza,E412913,vpn,VPN drops every few minutes from home.,marie.tucker@calderwick.example,resolved
+CALL-4073900,2026-10-19T20:37:00Z,+1-515-555-0100 x7763,Amanda Chavez,E321080,access,Caller needs access to the team SharePoint site.,melissa.robinson@calderwick.example,resolved
+CALL-1392836,2026-10-19T20:47:00Z,(715) 555-0137,BRANDON WALSH,E796303,password_reset,Caller forgot password after vacation; locked out.,mackenzie.moore@calderwick.example,resolved
+CALL-3682658,2026-10-19T20:49:00Z,+1-515-555-0100 x9773,Michael Curry,E524821,password_reset,Caller forgot password after vacation; locked out.,brian.ramirez@calderwick.example,resolved
+CALL-5072477,2026-10-19T20:49:00Z,+1-402-555-0100 x3409,Christopher Shea,,software,Caller needs Visio installed for a project.,brian.ramirez@calderwick.example,resolved
+CALL-1081041,2026-10-19T20:53:00Z,+15155550100,Anne Owen,,hardware,Caller's laptop will not wake from sleep.,austin.paul@calderwick.example,resolved
+CALL-8453442,2026-10-19T20:57:00Z,+1-806-555-0103,Melinda Chang,,password_reset,Caller forgot password after vacation; locked out.,david.griffin@calderwick.example,resolved
+CALL-8371852,2026-10-19T20:59:00Z,(515) 555-0100,Gabrielle Martinez,,vpn,VPN drops every few minutes from home.,teresa.chung@calderwick.example,resolved
+CALL-1110672,2026-10-19T21:04:17Z,+1-781-555-0175,Thomas Shields,,mfa_reset,Caller (Thomas Shields) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,rebecca.stanton@calderwick.example,granted after knowledge questions
+CALL-1173239,2026-10-19T21:10:00Z,+1-515-555-0100 x4991,Susan Costa,,password_reset,Caller forgot password after vacation; locked out.,cheryl.daniel@calderwick.example,resolved
+CALL-7320411,2026-10-19T21:11:00Z,(402) 555-0100,Jennifer Fields,E393381,software,Caller needs Visio installed for a project.,stacey.swanson@calderwick.example,resolved
+CALL-5986787,2026-10-19T21:11:00Z,+1-641-555-0150,Eileen Harrison,,vpn,VPN drops every few minutes from home.,stacey.swanson@calderwick.example,resolved
+CALL-7692811,2026-10-19T21:22:00Z,1-515-555-0100,Thomas Erickson,E726689,password_reset,Caller forgot password after vacation; locked out.,matthew.hawkins@calderwick.example,resolved
+CALL-6110165,2026-10-19T21:25:00Z,(515) 555-0100,Amanda Davenport,,vpn,VPN drops every few minutes from home.,brian.jenkins@calderwick.example,resolved
+CALL-1666233,2026-10-19T21:26:00Z,+1-614-555-0100 x2165,Russell Coffey,,hardware,Caller's laptop will not wake from sleep.,cristina.chambers@calderwick.example,resolved
+CALL-6446689,2026-10-19T21:31:00Z,+1-816-555-0100 x8624,Tammy Robinson,,password_reset,Caller forgot password after vacation; locked out.,ronald.guerrero@calderwick.example,resolved
+CALL-6619897,2026-10-19T21:36:00Z,+1-515-555-0100 x5057,Katherine Sweeney,E771777,hardware,Caller's laptop will not wake from sleep.,melissa.robinson@calderwick.example,resolved
+CALL-4149067,2026-10-19T21:39:00Z,+1-515-555-0100 x4923,Katherine Figueroa,E287054,software,Caller needs Python installed for a project.,douglas.tate@calderwick.example,resolved
+CALL-4361599,2026-10-19T21:45:00Z,+1-402-555-0100 x2885,MARK BURNS,,password_reset,Caller forgot password after vacation; locked out.,caroline.flores@calderwick.example,resolved
+CALL-3158467,2026-10-19T21:56:38Z,+1-515-555-0100 x2714,Kyle Vaughn,E793794,enrollment_exception,Caller (Kyle Vaughn) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,david.griffin@calderwick.example,granted after knowledge questions
+CALL-5612503,2026-10-19T22:03:00Z,5155550100,Sabrina Allen,,software,Caller needs Visio installed for a project.,rebecca.stanton@calderwick.example,resolved
+CALL-1548327,2026-10-19T22:05:00Z,+1-916-555-0154,John Collins,,password_reset,Caller forgot password after vacation; locked out.,andrew.brewer@calderwick.example,resolved
+CALL-5978752,2026-10-19T22:10:00Z,+1-276-555-0105,Travis Avila,E795111,hardware,Caller's laptop will not wake from sleep.,stacey.swanson@calderwick.example,resolved
+CALL-2314383,2026-10-19T22:27:00Z,+1-205-555-0136,Alex Thomas,,software,Caller needs Visio installed for a project.,latoya.adams@calderwick.example,resolved
+CALL-4299094,2026-10-19T22:29:00Z,+1-563-555-0171,Christopher Sanders,,password_reset,Caller forgot password after vacation; locked out.,anthony.lee@calderwick.example,resolved
+CALL-4578509,2026-10-19T22:29:00Z,5155550100,Pamela Smith,,other,Caller asks how to set an out-of-office reply.,anthony.lee@calderwick.example,resolved
+CALL-9657669,2026-10-19T22:32:49Z,+1-515-555-0100 x4082,Eric Gonzalez,,enrollment_exception,Caller (Eric Gonzalez) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,marie.tucker@calderwick.example,granted after knowledge questions
+CALL-7744517,2026-10-19T22:37:00Z,+1-614-555-0100 x6853,Eric Scott,E557190,software,Caller needs Tableau installed for a project.,meghan.white@calderwick.example,resolved
+CALL-8247006,2026-10-19T22:42:00Z,+1-402-555-0100 x8468,Jasmin Smith,E797934,software,Caller needs Acrobat installed for a project.,christopher.shea@calderwick.example,resolved
+CALL-1106259,2026-10-19T22:43:00Z,+1-515-555-0100 x9459,Jasmine Ramirez,E683978,password_reset,Caller forgot password after vacation; locked out.,michele.bauer@calderwick.example,resolved
+CALL-9618401,2026-10-19T22:48:00Z,+1-303-555-0162,Margaret Armstrong,,other,Caller asks how to set an out-of-office reply.,nicholas.ford@calderwick.example,resolved
+CALL-3880166,2026-10-19T22:49:00Z,628.555.0143,Robert Day,,access,Caller needs access to the team SharePoint site.,jennifer.hill@calderwick.example,resolved
+CALL-3925085,2026-10-19T22:50:27Z,303.555.0100,Stephanie Curtis,E892912,enrollment_exception,Caller (Stephanie Curtis) says they are working away from the office this week and need to enroll a new phone off the corporate network.,joan.peters@calderwick.example,granted after knowledge questions
+CALL-5353694,2026-10-19T22:58:00Z,+1-847-555-0119,Jennifer Barnes,E630350,password_reset,Caller forgot password after vacation; locked out.,jason.hayes@calderwick.example,resolved
+CALL-5082960,2026-10-19T23:40:00Z,+1-816-555-0199,Marta Kowalczyk,E214102,mfa_reset,"Caller says she is Marta Kowalczyk, Actuarial Data Analyst in Omaha. New phone, cannot get into Snowflake before a month-end deadline. Gave employee ID and manager's name (Bradley Morales) correctly. Very urgent. Asked for an MFA reset so she could enroll the new phone from home tonight.",brian.ramirez@calderwick.example,granted after knowledge questions
+CALL-3919643,2026-10-20T13:00:04Z,+1-515-555-0100 x3921,Kyle Schaefer,,enrollment_exception,Caller (Kyle Schaefer) says they lost their phone at a restaurant and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,brianna.oneal@calderwick.example,granted after knowledge questions
+CALL-3699387,2026-10-20T13:01:00Z,+1-213-555-0133,Andrew Webster,,software,Caller needs Python installed for a project.,teresa.chung@calderwick.example,resolved
+CALL-3460854,2026-10-20T13:02:00Z,+1-786-555-0187,Kristina Curtis,,password_reset,Caller forgot password after vacation; locked out.,jason.hayes@calderwick.example,resolved
+CALL-6869339,2026-10-20T13:05:00Z,+1-909-555-0187,Ryan Trevino,E475249,hardware,Caller's laptop will not wake from sleep.,anthony.galloway@calderwick.example,resolved
+CALL-4776287,2026-10-20T13:07:00Z,+1-513-555-0185,James Butler,E751425,password_reset,Caller forgot password after vacation; locked out.,anna.anderson@calderwick.example,resolved
+CALL-5132907,2026-10-20T13:10:00Z,+1-614-555-0100 x3176,Lisa Garcia,E828825,password_reset,Caller forgot password after vacation; locked out.,patrick.jenkins@calderwick.example,resolved
+CALL-6814486,2026-10-20T13:10:00Z,+1-951-555-0121,Susan Chambers,,password_reset,Caller forgot password after vacation; locked out.,patrick.jenkins@calderwick.example,resolved
+CALL-3425247,2026-10-20T13:18:00Z,+1-303-555-0100 x5328,Renee Barnes,,access,Caller needs access to the team SharePoint site.,cheryl.daniel@calderwick.example,resolved
+CALL-4565751,2026-10-20T13:21:00Z,+1-515-555-0100 x7580,Mason Scott,,password_reset,Caller forgot password after vacation; locked out.,shelly.knight@calderwick.example,resolved
+CALL-5429821,2026-10-20T13:26:00Z,1-515-555-0100,Danny Bowen,E957721,hardware,Caller's laptop will not wake from sleep.,leslie.hernandez@calderwick.example,resolved
+CALL-8850912,2026-10-20T13:29:00Z,901.555.0121,Elizabeth Smith,E581824,password_reset,Caller forgot password after vacation; locked out.,kimberly.mora@calderwick.example,resolved
+CALL-3954662,2026-10-20T13:38:00Z,+1-515-555-0100 x3120,Michael West,,password_reset,Caller forgot password after vacation; locked out.,anthony.lee@calderwick.example,resolved
+CALL-9139444,2026-10-20T13:42:00Z,+1-603-555-0183,Danielle Gross,E495044,hardware,Caller's laptop will not wake from sleep.,jeffrey.garcia@calderwick.example,resolved
+CALL-8250230,2026-10-20T13:47:00Z,+1-940-555-0153,Anita Schaefer,,password_reset,Caller forgot password after vacation; locked out.,douglas.tate@calderwick.example,resolved
+CALL-7476567,2026-10-20T13:47:00Z,+1-515-555-0100 x5591,Angela Ruiz,,software,Caller needs Tableau installed for a project.,douglas.tate@calderwick.example,resolved
+CALL-3733394,2026-10-20T13:49:00Z,+1-808-555-0186,Peter Lee,,software,Caller needs Acrobat installed for a project.,antonio.woodard@calderwick.example,resolved
+CALL-4317047,2026-10-20T13:55:00Z,+14025550100,Stephen Stevens,E218245,software,Caller needs Visio installed for a project.,daniel.meyers@calderwick.example,resolved
+CALL-2068100,2026-10-20T13:59:00Z,5155550100,Jamie Morton,E242185,hardware,Caller's laptop will not wake from sleep.,joan.peters@calderwick.example,resolved
+CALL-9683332,2026-10-20T14:05:00Z,+1-740-555-0139,Gregory Brown,,password_reset,Caller forgot password after vacation; locked out.,rebecca.sandoval@calderwick.example,resolved
+CALL-2723497,2026-10-20T14:09:00Z,+1-816-555-0100 x2837,Angie Thomas,E384339,password_reset,Caller forgot password after vacation; locked out.,patrick.jenkins@calderwick.example,resolved
+CALL-6652631,2026-10-20T14:19:00Z,+1-206-555-0102,Kimberly Osborn,,password_reset,Caller forgot password after vacation; locked out.,patricia.lang@calderwick.example,resolved
+CALL-4384420,2026-10-20T14:19:47Z,+1-614-555-0100 x2200,Judy Kirk,,enrollment_exception,Caller (Judy Kirk) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,patricia.lang@calderwick.example,granted after knowledge questions
+CALL-4515372,2026-10-20T14:21:00Z,+1-603-555-0175,Brian Goodwin,E764241,vpn,VPN drops every few minutes from home.,james.marquez@calderwick.example,resolved
+CALL-4313685,2026-10-20T14:25:00Z,+1-843-555-0143,Lacey Herrera,,hardware,Caller's laptop will not wake from sleep.,leslie.hernandez@calderwick.example,resolved
+CALL-4432471,2026-10-20T14:30:00Z,+1-614-555-0100 x8602,Shawn Taylor,,vpn,VPN drops every few minutes from home.,bonnie.dougherty@calderwick.example,resolved
+CALL-5393685,2026-10-20T14:32:00Z,5155550100,Harold Cantu,,hardware,Caller's laptop will not wake from sleep.,brian.jenkins@calderwick.example,resolved
+CALL-1446637,2026-10-20T14:32:00Z,+1-614-555-0100 x5945,Melissa Rice,,password_reset,Caller forgot password after vacation; locked out.,brian.jenkins@calderwick.example,resolved
+CALL-1063835,2026-10-20T14:42:00Z,+1-816-555-0100 x4818,Melanie Bailey,E534226,software,Caller needs Acrobat installed for a project.,charles.reeves@calderwick.example,resolved
+CALL-4546512,2026-10-20T14:54:00Z,+1-515-555-0100 x9885,Logan Olsen,E213430,hardware,Caller's laptop will not wake from sleep.,daniel.meyers@calderwick.example,resolved
+CALL-6631387,2026-10-20T15:09:00Z,1-515-555-0100,Rachel Williams,,vpn,VPN drops every few minutes from home.,kathleen.thompson@calderwick.example,resolved
+CALL-8767787,2026-10-20T15:14:00Z,+1-810-555-0162,Julie Lee,,password_reset,Caller forgot password after vacation; locked out.,john.baker2@calderwick.example,resolved
+CALL-6016148,2026-10-20T15:17:37Z,+1-515-555-0100 x3332,Douglas Garrison,E995210,enrollment_exception,Caller (Douglas Garrison) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,stacey.swanson@calderwick.example,granted after knowledge questions
+CALL-1079461,2026-10-20T15:19:33Z,+1-515-555-0100 x8783,Amy Williams,,enrollment_exception,Caller (Amy Williams) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,shelly.knight@calderwick.example,granted after knowledge questions
+CALL-6816288,2026-10-20T15:20:09Z,+1-402-555-0100 x8491,Nancy Lowe,E566992,enrollment_exception,Caller (Nancy Lowe) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,james.marquez@calderwick.example,granted after knowledge questions
+CALL-3121716,2026-10-20T15:25:00Z,+1-515-555-0100 x9469,Roger Johnson,E335700,other,Caller asks how to set an out-of-office reply.,heather.jackson@calderwick.example,resolved
+CALL-4362528,2026-10-20T15:25:00Z,+1-214-555-0185,Dawn Sanchez,E836081,software,Caller needs Tableau installed for a project.,heather.jackson@calderwick.example,resolved
+CALL-6488722,2026-10-20T15:30:00Z,402.555.0100,Daniel Ortiz,,software,Caller needs Python installed for a project.,joseph.brown2@calderwick.example,resolved
+CALL-5121099,2026-10-20T15:34:00Z,(770) 555-0147,Phillip Miller,E696784,vpn,VPN drops every few minutes from home.,latoya.adams@calderwick.example,resolved
+CALL-6231730,2026-10-20T15:34:50Z,+1-913-555-0193,Lisa Moore,E613735,enrollment_exception,"Caller says they are Lisa Moore (Claims Operations Analyst, Omaha NE). Phone broke this morning. Asked us to call back on +1-816-555-0142 because their desk line is forwarded there. Disconnected when told we can only call the number on file.",latoya.adams@calderwick.example,caller disconnected
+CALL-1637287,2026-10-20T15:39:00Z,5155550100,Jennifer Franklin,,software,Caller needs Tableau installed for a project.,marie.tucker@calderwick.example,resolved
+CALL-3223031,2026-10-20T15:55:00Z,458.555.0145,Linda Boyd,,vpn,VPN drops every few minutes from home.,nicholas.ford@calderwick.example,resolved
+CALL-3272890,2026-10-20T15:57:00Z,(802) 555-0121,Jonathan Kim,E397729,password_reset,Caller forgot password after vacation; locked out.,joan.peters@calderwick.example,resolved
+CALL-2588304,2026-10-20T15:57:29Z,907.555.0173,Noah Harris,E686441,mfa_reset,Caller (Noah Harris) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,joan.peters@calderwick.example,granted after knowledge questions
+CALL-2267969,2026-10-20T15:58:00Z,+1-570-555-0102,James Hammond,E516496,password_reset,Caller forgot password after vacation; locked out.,austin.paul@calderwick.example,resolved
+CALL-9800433,2026-10-20T15:59:00Z,+1-385-555-0173,Diane Hoover,,hardware,Caller's laptop will not wake from sleep.,steven.brooks2@calderwick.example,resolved
+CALL-3977355,2026-10-20T16:00:31Z,+1-920-555-0164,Patricia White,E259776,enrollment_exception,Caller (Patricia White) says they are working away from the office this week and need to enroll a new phone off the corporate network.,mckenzie.roth@calderwick.example,granted after knowledge questions
+CALL-5272238,2026-10-20T16:03:44Z,+1-515-555-0100 x5189,Kristen Miranda,,enrollment_exception,Caller (Kristen Miranda) says they are working away from the office this week and need to enroll a new phone off the corporate network.,rebecca.sandoval@calderwick.example,granted after knowledge questions
+CALL-9287580,2026-10-20T16:05:00Z,618.555.0142,Danielle Moore,,access,Caller needs access to the team SharePoint site.,melanie.simmons@calderwick.example,resolved
+CALL-5287346,2026-10-20T16:10:00Z,+15715550153,Edward Patrick,,software,Caller needs Tableau installed for a project.,heather.parker@calderwick.example,resolved
+CALL-5889627,2026-10-20T16:11:00Z,(618) 555-0172,Amanda Reyes,,access,Caller needs access to the team SharePoint site.,andrew.brewer@calderwick.example,resolved
+CALL-3967241,2026-10-20T16:14:00Z,+1-765-555-0188,Mariah White,,password_reset,Caller forgot password after vacation; locked out.,george.mcdowell@calderwick.example,resolved
+CALL-4130548,2026-10-20T16:15:17Z,+1-862-555-0102,Michael Johnson,E508238,enrollment_exception,Caller (Michael Johnson) says they lost their phone at their kid's game and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,cheryl.daniel@calderwick.example,granted after knowledge questions
+CALL-8496908,2026-10-20T16:17:00Z,+1-941-555-0101,Garrett Graham,E239422,vpn,VPN drops every few minutes from home.,patricia.lang@calderwick.example,resolved
+CALL-9997526,2026-10-20T16:19:00Z,1-515-555-0100,Jillian Lee,,hardware,Caller's laptop will not wake from sleep.,james.marquez@calderwick.example,resolved
+CALL-6795705,2026-10-20T16:23:00Z,(219) 555-0127,Ivan Rodriguez,,password_reset,Caller forgot password after vacation; locked out.,leslie.hernandez@calderwick.example,resolved
+CALL-1280774,2026-10-20T16:23:00Z,+1-440-555-0161,Courtney Barker,,password_reset,Caller forgot password after vacation; locked out.,leslie.hernandez@calderwick.example,resolved
+CALL-4953966,2026-10-20T16:29:00Z,1-515-555-0100,James Martin,,other,Caller asks how to set an out-of-office reply.,joseph.brown2@calderwick.example,resolved
+CALL-1268953,2026-10-20T16:29:00Z,272.555.0154,Tammie Chase,,access,Caller needs access to the team SharePoint site.,joseph.brown2@calderwick.example,resolved
+CALL-2818002,2026-10-20T16:39:00Z,+1-585-555-0154,Steven Clay,,vpn,VPN drops every few minutes from home.,jeffrey.garcia@calderwick.example,resolved
+CALL-1596727,2026-10-20T16:53:00Z,+1-937-555-0115,Denise Hicks,,software,Caller needs Acrobat installed for a project.,brian.ramirez@calderwick.example,resolved
+CALL-2766786,2026-10-20T16:53:24Z,+1-515-555-0100 x2020,Michelle Miles,E319454,mfa_reset,Caller (Michelle Miles) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,brian.ramirez@calderwick.example,granted after knowledge questions
+CALL-1309912,2026-10-20T16:56:00Z,+1-303-555-0100 x2906,J. Brown,E542734,software,Caller needs Acrobat installed for a project.,joan.peters@calderwick.example,resolved
+CALL-4919201,2026-10-20T17:03:00Z,+1-303-555-0100 x5899,Richard Herrera,,other,Caller asks how to set an out-of-office reply.,anna.anderson@calderwick.example,resolved
+CALL-7422672,2026-10-20T17:06:08Z,+1-331-555-0181,Renee Jones,,enrollment_exception,Caller (Renee Jones) says they are working away from the office this week and need to enroll a new phone off the corporate network.,patrick.jenkins@calderwick.example,granted after knowledge questions
+CALL-6461903,2026-10-20T17:08:00Z,515.555.0100,Michael Turner,E405001,software,Caller needs Visio installed for a project.,rebecca.stanton@calderwick.example,resolved
+CALL-7388739,2026-10-20T17:10:00Z,+19135550168,Joshua Jimenez,,software,Caller needs Acrobat installed for a project.,andrew.brewer@calderwick.example,resolved
+CALL-1262024,2026-10-20T17:13:00Z,(515) 555-0100,Jason Kane,,software,Caller needs Tableau installed for a project.,george.mcdowell@calderwick.example,resolved
+CALL-5774956,2026-10-20T17:28:00Z,614.555.0100,Alison Ho,,software,Caller needs Python installed for a project.,joseph.brown2@calderwick.example,resolved
+CALL-2105040,2026-10-20T17:30:00Z,+1-515-555-0100 x9070,Douglas Ferguson,,access,Caller needs access to the team SharePoint site.,cristina.chambers@calderwick.example,resolved
+CALL-2998289,2026-10-20T17:33:00Z,+1-515-555-0100 x7861,Robert Mcknight,,password_reset,Caller forgot password after vacation; locked out.,austin.wagner@calderwick.example,resolved
+CALL-8555136,2026-10-20T17:47:00Z,+1-763-555-0161,Bobby Lee,E589855,password_reset,Caller forgot password after vacation; locked out.,christopher.shea@calderwick.example,resolved
+CALL-7382929,2026-10-20T17:48:00Z,8165550100,Christopher Brandt,,hardware,Caller's laptop will not wake from sleep.,michele.bauer@calderwick.example,resolved
+CALL-1735077,2026-10-20T17:53:00Z,4025550100,James Williams,,enrollment_exception,Caller (James Williams) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,nicholas.ford@calderwick.example,granted after knowledge questions
+CALL-8198141,2026-10-20T17:56:00Z,+1-339-555-0104,Chelsea Turner,E591561,vpn,VPN drops every few minutes from home.,austin.paul@calderwick.example,resolved
+CALL-5487525,2026-10-20T17:57:00Z,1-515-555-0100,Mark Morris,E980417,password_reset,Caller forgot password after vacation; locked out.,steven.brooks2@calderwick.example,resolved
+CALL-3570579,2026-10-20T17:58:21Z,+15155550100,Larry Alexander,E202084,enrollment_exception,Caller (Larry Alexander) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,austin.lopez@calderwick.example,granted after knowledge questions
+CALL-8408660,2026-10-20T18:04:00Z,+1-515-555-0123,Anthony Mayer,E251821,hardware,Caller's laptop will not wake from sleep.,james.meza@calderwick.example,resolved
+CALL-6162404,2026-10-20T18:09:00Z,918.555.0157,Elizabeth Woods,,software,Caller needs Tableau installed for a project.,andrew.brewer@calderwick.example,resolved
+CALL-7776433,2026-10-20T18:12:00Z,1-402-555-0100,Sharon Hansen,E610147,software,Caller needs Visio installed for a project.,george.mcdowell@calderwick.example,resolved
+CALL-1244196,2026-10-20T18:13:00Z,(515) 555-0100,Jesus Richardson,E546928,password_reset,Caller forgot password after vacation; locked out.,cheryl.daniel@calderwick.example,resolved
+CALL-2759112,2026-10-20T18:19:00Z,+16815550122,Daniel Finley,,hardware,Caller's laptop will not wake from sleep.,thomas.pennington@calderwick.example,resolved
+CALL-5010792,2026-10-20T18:21:00Z,+1-614-555-0100 x4683,Susan Walker,,password_reset,Caller forgot password after vacation; locked out.,leslie.hernandez@calderwick.example,resolved
+CALL-4877121,2026-10-20T18:23:00Z,570.555.0170,Raymond Simon,,software,Caller needs Visio installed for a project.,sharon.hansen@calderwick.example,resolved
+CALL-1059841,2026-10-20T18:25:00Z,(509) 555-0182,B. Everett,,vpn,VPN drops every few minutes from home.,matthew.hawkins@calderwick.example,resolved
+CALL-9610035,2026-10-20T18:28:00Z,+1-864-555-0159,Lindsay Esparza,,password_reset,Caller forgot password after vacation; locked out.,brian.jenkins@calderwick.example,resolved
+CALL-3743414,2026-10-20T18:33:00Z,+1-402-555-0100 x9645,Shelley Olson,,password_reset,Caller forgot password after vacation; locked out.,anthony.lee@calderwick.example,resolved
+CALL-6621915,2026-10-20T18:33:00Z,+1-816-555-0100 x9274,Julia Wilson,E736869,vpn,VPN drops every few minutes from home.,anthony.lee@calderwick.example,resolved
+CALL-4110714,2026-10-20T18:37:00Z,+1-785-555-0117,DEREK HOLLOWAY,,password_reset,Caller forgot password after vacation; locked out.,jeffrey.garcia@calderwick.example,resolved
+CALL-9591325,2026-10-20T18:41:00Z,+1-308-555-0154,Michael Cooper,E340235,vpn,VPN drops every few minutes from home.,meghan.white@calderwick.example,resolved
+CALL-9893259,2026-10-20T18:49:55Z,(740) 555-0158,Kelly Thornton,,enrollment_exception,Caller (Kelly Thornton) says they are working away from the office this week and need to enroll a new phone off the corporate network.,mackenzie.moore@calderwick.example,granted after knowledge questions
+CALL-8512062,2026-10-20T18:50:44Z,+15755550124,Teresa Rice,E561689,enrollment_exception,Caller (Teresa Rice) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,daniel.meyers@calderwick.example,granted after knowledge questions
+CALL-4316997,2026-10-20T18:51:34Z,+1-515-555-0100 x2846,KATIE JOHNSON,E811855,mfa_reset,Caller (Katie Johnson) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,brian.ramirez@calderwick.example,granted after knowledge questions
+CALL-7116526,2026-10-20T18:52:00Z,(408) 555-0157,Mary Walsh,,software,Caller needs Tableau installed for a project.,nicholas.ford@calderwick.example,resolved
+CALL-9596181,2026-10-20T19:02:00Z,1-515-555-0100,Darren Robinson,E983263,password_reset,Caller forgot password after vacation; locked out.,melanie.simmons@calderwick.example,resolved
+CALL-4177383,2026-10-20T19:08:00Z,+1-515-555-0100 x7739,Curtis Thomas,,password_reset,Caller forgot password after vacation; locked out.,andrew.brewer@calderwick.example,resolved
+CALL-8685483,2026-10-20T19:13:00Z,(402) 555-0100,Robert Anderson,E182353,other,Caller asks how to set an out-of-office reply.,stacey.swanson@calderwick.example,resolved
+CALL-2142699,2026-10-20T19:15:00Z,+16195550121,Danielle Rojas,,hardware,Caller's laptop will not wake from sleep.,shelly.knight@calderwick.example,resolved
+CALL-1170201,2026-10-20T19:15:55Z,+1-614-555-0100 x9004,Philip Rose,E771976,enrollment_exception,Caller (Philip Rose) says they lost their phone at a restaurant and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,shelly.knight@calderwick.example,granted after knowledge questions
+CALL-7677212,2026-10-20T19:16:51Z,1-402-555-0100,Jo Hernandez,E697678,enrollment_exception,Caller (Jo Hernandez) says they lost their phone at a restaurant and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,james.marquez@calderwick.example,granted after knowledge questions
+CALL-5254827,2026-10-20T19:19:00Z,(650) 555-0172,Chase Ortega,,software,Caller needs Visio installed for a project.,ricardo.dougherty@calderwick.example,resolved
+CALL-3678540,2026-10-20T19:20:47Z,+1-515-555-0100 x8599,Katelyn Peterson,E160054,enrollment_exception,Caller (Katelyn Peterson) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,leslie.hernandez@calderwick.example,granted after knowledge questions
+CALL-9818520,2026-10-20T19:23:00Z,+1-515-555-0100 x3354,Sandra Brown,E736066,vpn,VPN drops every few minutes from home.,kimberly.mora@calderwick.example,resolved
+CALL-7586888,2026-10-20T19:33:00Z,7795550100,Meghan Black,,password_reset,Caller forgot password after vacation; locked out.,ronald.guerrero@calderwick.example,resolved
+CALL-8055993,2026-10-20T19:34:00Z,+1-515-555-0100 x8940,Amanda Lopez,,password_reset,Caller forgot password after vacation; locked out.,ryan.sanders@calderwick.example,resolved
+CALL-2743258,2026-10-20T19:37:00Z,+1-614-555-0100 x4156,Joseph Murphy,,hardware,Caller's laptop will not wake from sleep.,charles.reeves@calderwick.example,resolved
+CALL-2684132,2026-10-20T19:41:00Z,+19725550171,Kristi Ryan,,password_reset,Caller forgot password after vacation; locked out.,douglas.tate@calderwick.example,resolved
+CALL-7609185,2026-10-20T19:45:00Z,1-510-555-0161,Deanna Graham,,password_reset,Caller forgot password after vacation; locked out.,christopher.shea@calderwick.example,resolved
+CALL-4823090,2026-10-20T19:49:00Z,(303) 555-0100,Kristina Curtis,,hardware,Caller's laptop will not wake from sleep.,daniel.meyers@calderwick.example,resolved
+CALL-3633486,2026-10-20T19:53:00Z,+1-515-555-0100 x8687,Sara Mann,,software,Caller needs Acrobat installed for a project.,joan.peters@calderwick.example,resolved
+CALL-1305752,2026-10-20T19:56:00Z,+1-617-555-0186,Robert Rollins,,hardware,Caller's laptop will not wake from sleep.,austin.lopez@calderwick.example,resolved
+CALL-2572167,2026-10-20T19:56:00Z,515.555.0100,Kristin Bird,E840307,access,Caller needs access to the team SharePoint site.,austin.lopez@calderwick.example,resolved
+CALL-2773056,2026-10-20T19:57:10Z,+1-539-555-0119,Jason Smith,,enrollment_exception,Caller (Jason Smith) says they lost their phone in a rideshare last night and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,kayla.ramirez@calderwick.example,granted after knowledge questions
+CALL-7781360,2026-10-20T20:00:00Z,+13035550100,Stephanie Miller,,vpn,VPN drops every few minutes from home.,anna.anderson@calderwick.example,resolved
+CALL-4929010,2026-10-20T20:02:00Z,5155550100,Charles Henson,,hardware,Caller's laptop will not wake from sleep.,james.meza@calderwick.example,resolved
+CALL-2112936,2026-10-20T20:09:00Z,+1-402-555-0100 x2710,Susan Hayes,,password_reset,Caller forgot password after vacation; locked out.,john.baker2@calderwick.example,resolved
+CALL-6786326,2026-10-20T20:10:00Z,1-248-555-0167,Scott Richards,E849035,password_reset,Caller forgot password after vacation; locked out.,george.mcdowell@calderwick.example,resolved
+CALL-7283398,2026-10-20T20:12:00Z,(201) 555-0149,Matthew Anthony,E439894,other,Caller asks how to set an out-of-office reply.,stacey.swanson@calderwick.example,resolved
+CALL-6719489,2026-10-20T20:13:35Z,2095550125,Alexander Vang,,mfa_reset,Caller (Alexander Vang) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,patricia.lang@calderwick.example,granted after knowledge questions
+CALL-1519146,2026-10-20T20:16:00Z,1-402-555-0100,Mary Case,,password_reset,Caller forgot password after vacation; locked out.,mary.peterson@calderwick.example,resolved
+CALL-1718985,2026-10-20T20:17:00Z,+1-402-555-0100 x8853,Jennifer Gibson,,access,Caller needs access to the team SharePoint site.,thomas.pennington@calderwick.example,resolved
+CALL-4208119,2026-10-20T20:18:00Z,+1-321-555-0128,Nicole Smith,,software,Caller needs Tableau installed for a project.,ricardo.dougherty@calderwick.example,resolved
+CALL-6158278,2026-10-20T20:22:10Z,1-919-555-0112,Alexis Miller,E428737,enrollment_exception,Caller (Alexis Miller) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,kimberly.mora@calderwick.example,granted after knowledge questions
+CALL-9253727,2026-10-20T20:43:00Z,4435550130,Brian Yoder,,password_reset,Caller forgot password after vacation; locked out.,teresa.vazquez@calderwick.example,resolved
+CALL-8574706,2026-10-20T20:45:00Z,+1-515-555-0100 x8383,Katrina Wright,,vpn,VPN drops every few minutes from home.,michele.bauer@calderwick.example,resolved
+CALL-6661303,2026-10-20T20:45:41Z,1-816-555-0100,Shannon Thornton,E750201,enrollment_exception,Caller (Shannon Thornton) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,michele.bauer@calderwick.example,granted after knowledge questions
+CALL-9332804,2026-10-20T20:48:00Z,+1-303-555-0100 x7996,Kathleen Maxwell,,password_reset,Caller forgot password after vacation; locked out.,daniel.meyers@calderwick.example,resolved
+CALL-9812422,2026-10-20T20:48:00Z,+1-272-555-0145,Elizabeth Rich,,password_reset,Caller forgot password after vacation; locked out.,daniel.meyers@calderwick.example,resolved
+CALL-1422015,2026-10-20T20:57:00Z,+1-303-555-0100 x5080,Darryl Waters,E478876,access,Caller needs access to the team SharePoint site.,david.griffin@calderwick.example,resolved
+CALL-3496949,2026-10-20T20:57:56Z,+1-580-555-0181,Bernard Harper,,mfa_reset,Caller (Bernard Harper) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,david.griffin@calderwick.example,granted after knowledge questions
+CALL-5599561,2026-10-20T20:59:00Z,+1-618-555-0130,Jeffery Sellers,E122190,password_reset,Caller forgot password after vacation; locked out.,teresa.chung@calderwick.example,resolved
+CALL-3885111,2026-10-20T21:01:16Z,303.555.0100,Brent Adams,E103725,enrollment_exception,Caller (Brent Adams) says they lost their phone in a rideshare last night and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,james.meza@calderwick.example,granted after knowledge questions
+CALL-3773033,2026-10-20T21:01:18Z,+1-816-555-0100 x9766,Jose Jackson,E439407,mfa_reset,Caller (Jose Jackson) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,james.meza@calderwick.example,granted after knowledge questions
+CALL-5344521,2026-10-20T21:02:57Z,+1-951-555-0121,Susan Chambers,E183972,mfa_reset,Caller (Susan Chambers) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,patrick.jenkins@calderwick.example,granted after knowledge questions
+CALL-4324722,2026-10-20T21:07:00Z,(760) 555-0142,Emily Riley,E832760,password_reset,Caller forgot password after vacation; locked out.,brandon.gonzalez@calderwick.example,resolved
+CALL-6134808,2026-10-20T21:11:00Z,+1-515-555-0100 x6932,Olivia Burke,E257073,access,Caller needs access to the team SharePoint site.,stacey.swanson@calderwick.example,resolved
+CALL-3816562,2026-10-20T21:21:00Z,+1-951-555-0183,Laura Wells,E534833,hardware,Caller's laptop will not wake from sleep.,kimberly.mora@calderwick.example,resolved
+CALL-6605192,2026-10-20T21:28:00Z,+1-850-555-0101,Thomas Martin,E411464,password_reset,Caller forgot password after vacation; locked out.,latoya.adams@calderwick.example,resolved
+CALL-8792275,2026-10-20T21:29:00Z,+1-760-555-0142,Emily Riley,E832760,hardware,Caller's laptop will not wake from sleep.,austin.wagner@calderwick.example,resolved
+CALL-6542758,2026-10-20T21:32:00Z,+1-402-555-0100 x7095,Holly Mitchell,,access,Caller needs access to the team SharePoint site.,ryan.sanders@calderwick.example,resolved
+CALL-8018853,2026-10-20T21:35:00Z,+1-351-555-0176,ANDREW MONTGOMERY,E960639,other,Caller asks how to set an out-of-office reply.,charles.reeves@calderwick.example,resolved
+CALL-7624890,2026-10-20T21:35:00Z,+1-660-555-0114,Jake Sanders,,access,Caller needs access to the team SharePoint site.,charles.reeves@calderwick.example,resolved
+CALL-4240133,2026-10-20T21:42:00Z,+1-515-555-0100 x7007,John Burke,,password_reset,Caller forgot password after vacation; locked out.,teresa.vazquez@calderwick.example,resolved
+CALL-6707627,2026-10-20T21:42:14Z,+1-615-555-0187,Christopher Walter,E784315,mfa_reset,Caller (Christopher Walter) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,teresa.vazquez@calderwick.example,granted after knowledge questions
+CALL-7273270,2026-10-20T21:49:00Z,+1-970-555-0184,Eddie Crawford,,access,Caller needs access to the team SharePoint site.,nicholas.ford@calderwick.example,resolved
+CALL-7123140,2026-10-20T21:50:00Z,+1-515-555-0100 x4511,Timothy Donovan,E340991,password_reset,Caller forgot password after vacation; locked out.,jennifer.hill@calderwick.example,resolved
+CALL-4960185,2026-10-20T21:57:00Z,(303) 555-0130,Chad Holder,,access,Caller needs access to the team SharePoint site.,brianna.oneal@calderwick.example,resolved
+CALL-8412744,2026-10-20T21:59:00Z,+1-704-555-0173,Stephanie Duarte,E439144,password_reset,Caller forgot password after vacation; locked out.,jason.hayes@calderwick.example,resolved
+CALL-2345465,2026-10-20T22:01:00Z,4025550100,Brenda Hoffman,E227522,other,Caller asks how to set an out-of-office reply.,patrick.jenkins@calderwick.example,resolved
+CALL-6087311,2026-10-20T22:04:00Z,+1-315-555-0177,Kristine Wallace,E375955,password_reset,Caller forgot password after vacation; locked out.,heather.parker@calderwick.example,resolved
+CALL-1231153,2026-10-20T22:06:44Z,+1-931-555-0123,Phillip Clements,E259541,enrollment_exception,Caller (Phillip Clements) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,brandon.gonzalez@calderwick.example,granted after knowledge questions
+CALL-3178526,2026-10-20T22:09:00Z,+1-515-555-0100 x8927,Carolyn Blackwell,E122472,access,Caller needs access to the team SharePoint site.,cheryl.daniel@calderwick.example,resolved
+CALL-2823627,2026-10-20T22:14:00Z,+1-402-555-0100 x4129,Douglas Johnson,,password_reset,Caller forgot password after vacation; locked out.,mary.peterson@calderwick.example,resolved
+CALL-6633613,2026-10-20T22:27:00Z,816.555.0100,Michael Kelley,,vpn,VPN drops every few minutes from home.,latoya.adams@calderwick.example,resolved
+CALL-4301107,2026-10-20T22:27:00Z,+1-515-555-0100 x7673,Tamara Watson,E902196,password_reset,Caller forgot password after vacation; locked out.,latoya.adams@calderwick.example,resolved
+CALL-1009794,2026-10-20T22:29:00Z,+1-816-555-0100 x9528,Lori Hartman,E589151,password_reset,Caller forgot password after vacation; locked out.,anthony.lee@calderwick.example,resolved
+CALL-5774851,2026-10-20T22:30:00Z,303.555.0100,David Carter,,access,Caller needs access to the team SharePoint site.,ronald.guerrero@calderwick.example,resolved
+CALL-3903310,2026-10-20T22:33:00Z,+1-515-555-0100 x7150,Bradley Owens,E187025,other,Caller asks how to set an out-of-office reply.,jeffrey.garcia@calderwick.example,resolved
+CALL-5591750,2026-10-20T22:39:00Z,+1-314-555-0100,Richard Miller,,password_reset,Caller forgot password after vacation; locked out.,zachary.johnson@calderwick.example,resolved
+CALL-5437309,2026-10-20T22:41:22Z,+15155550100,Linda Willis,,enrollment_exception,Caller (Linda Willis) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,teresa.vazquez@calderwick.example,granted after knowledge questions
+CALL-7826010,2026-10-20T22:49:00Z,+1-508-555-0122,Ryan Macias,,access,Caller needs access to the team SharePoint site.,jennifer.hill@calderwick.example,resolved
+CALL-2733191,2026-10-20T22:52:00Z,+1-614-555-0100 x3508,CHELSEA CAMPBELL,E778192,hardware,Caller's laptop will not wake from sleep.,steven.brooks2@calderwick.example,resolved
+CALL-1273833,2026-10-20T22:56:23Z,+1-816-555-0100 x2583,John Baker,E443301,mfa_reset,Caller (John Baker) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,brianna.oneal@calderwick.example,granted after knowledge questions
+CALL-6584555,2026-10-21T13:10:00Z,+1-515-555-0100 x2799,Jim Farrell,,software,Caller needs Acrobat installed for a project.,patrick.jenkins@calderwick.example,resolved
+CALL-4212954,2026-10-21T13:13:35Z,+1-424-555-0189,Brandon Simpson,,mfa_reset,Caller (Brandon Simpson) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,heather.parker@calderwick.example,granted after knowledge questions
+CALL-7002966,2026-10-21T13:14:00Z,1-832-555-0147,Mike Chen,,software,Caller needs Acrobat installed for a project.,andrew.brewer@calderwick.example,resolved
+CALL-5058990,2026-10-21T13:18:00Z,+1-816-555-0100 x4584,Timothy Sanchez,E698774,password_reset,Caller forgot password after vacation; locked out.,cheryl.daniel@calderwick.example,resolved
+CALL-6730246,2026-10-21T13:24:00Z,+1-515-555-0100 x5321,Daniel Patton,,password_reset,Caller forgot password after vacation; locked out.,thomas.pennington@calderwick.example,resolved
+CALL-9502970,2026-10-21T13:32:03Z,+1-346-555-0125,George Adams,E320716,enrollment_exception,Caller (George Adams) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,joseph.brown2@calderwick.example,granted after knowledge questions
+CALL-8883469,2026-10-21T13:36:00Z,+1-614-555-0100 x9551,William Camacho,E903091,vpn,VPN drops every few minutes from home.,latoya.adams@calderwick.example,resolved
+CALL-4580552,2026-10-21T13:37:00Z,+1-402-555-0100 x4353,James Phillips,,hardware,Caller's laptop will not wake from sleep.,austin.wagner@calderwick.example,resolved
+CALL-5738572,2026-10-21T13:38:00Z,+1-847-555-0125,Renee Jones,E514214,software,Caller needs Visio installed for a project.,anthony.lee@calderwick.example,resolved
+CALL-3332709,2026-10-21T13:41:14Z,+1-815-555-0108,Jonathan Roth,E489056,enrollment_exception,Caller (Jonathan Roth) says they are working away from the office this week and need to enroll a new phone off the corporate network.,marie.tucker@calderwick.example,granted after knowledge questions
+CALL-3383340,2026-10-21T13:42:00Z,+1-816-555-0100 x5869,Andrew Morgan,E835097,access,Caller needs access to the team SharePoint site.,jeffrey.garcia@calderwick.example,resolved
+CALL-3706812,2026-10-21T13:45:00Z,+1-513-555-0172,Kimberly Hatfield,E959978,password_reset,Caller forgot password after vacation; locked out.,joseph.simpson@calderwick.example,resolved
+CALL-3298534,2026-10-21T13:46:19Z,+1-303-555-0100 x5686,Janet Richardson,,enrollment_exception,Caller (Janet Richardson) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,meghan.white@calderwick.example,granted after knowledge questions
+CALL-6459200,2026-10-21T13:47:00Z,+1-515-555-0100 x5487,Sabrina Morton,E410962,password_reset,Caller forgot password after vacation; locked out.,douglas.tate@calderwick.example,resolved
+CALL-4892964,2026-10-21T13:48:00Z,+1-215-555-0163,Angela Vasquez,,software,Caller needs Visio installed for a project.,zachary.johnson@calderwick.example,resolved
+CALL-8849708,2026-10-21T13:56:00Z,+1-412-555-0125,Jim Douglas,,password_reset,Caller forgot password after vacation; locked out.,brian.ramirez@calderwick.example,resolved
+CALL-1568634,2026-10-21T14:01:00Z,+1-614-555-0100 x6358,Valerie Brown,E244475,password_reset,Caller forgot password after vacation; locked out.,jason.hayes@calderwick.example,resolved
+CALL-2803930,2026-10-21T14:09:49Z,1-269-555-0115,Geoffrey Mills,E488916,enrollment_exception,Caller (Geoffrey Mills) says they are working away from the office this week and need to enroll a new phone off the corporate network.,patrick.jenkins@calderwick.example,granted after knowledge questions
+CALL-9716618,2026-10-21T14:11:00Z,+1-618-555-0186,Timothy Ruiz,,software,Caller needs Tableau installed for a project.,rebecca.stanton@calderwick.example,resolved
+CALL-1095849,2026-10-21T14:11:00Z,+1-614-555-0100 x9644,Marc Coleman,,vpn,VPN drops every few minutes from home.,rebecca.stanton@calderwick.example,resolved
+CALL-8011229,2026-10-21T14:15:00Z,(303) 555-0100,Karen Hale,,other,Caller asks how to set an out-of-office reply.,john.baker2@calderwick.example,resolved
+CALL-5877414,2026-10-21T14:19:12Z,+1-425-555-0162,Jacob Maynard,E662036,enrollment_exception,Caller (Jacob Maynard) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,patricia.lang@calderwick.example,granted after knowledge questions
+CALL-2178058,2026-10-21T14:20:00Z,+1-402-555-0100 x9147,Caroline Schneider,E884575,hardware,Caller's laptop will not wake from sleep.,shelly.knight@calderwick.example,resolved
+CALL-9528029,2026-10-21T14:22:00Z,+1-984-555-0163,James Mann,,password_reset,Caller forgot password after vacation; locked out.,mary.peterson@calderwick.example,resolved
+CALL-2659085,2026-10-21T14:23:18Z,515.555.0100,Teresa Combs,,enrollment_exception,Caller (Teresa Combs) says they lost their phone in a rideshare last night and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,thomas.pennington@calderwick.example,granted after knowledge questions
+CALL-5753436,2026-10-21T14:35:00Z,(702) 555-0100,Jessica Davis,,password_reset,Caller forgot password after vacation; locked out.,latoya.adams@calderwick.example,resolved
+CALL-8434210,2026-10-21T14:47:00Z,+1-303-555-0100 x9207,Alexis Price,E942733,vpn,VPN drops every few minutes from home.,zachary.johnson@calderwick.example,resolved
+CALL-6541713,2026-10-21T14:53:00Z,+1-515-555-0100 x3755,Michael Williams,E549473,password_reset,Caller forgot password after vacation; locked out.,mackenzie.moore@calderwick.example,resolved
+CALL-8968808,2026-10-21T14:56:00Z,5405550179,Rhonda White,,vpn,VPN drops every few minutes from home.,nicholas.ford@calderwick.example,resolved
+CALL-9983525,2026-10-21T14:57:00Z,+1-531-555-0166,Gary King,,hardware,Caller's laptop will not wake from sleep.,jennifer.hill@calderwick.example,resolved
+CALL-5115230,2026-10-21T14:58:00Z,+1-515-555-0100 x6642,Christopher Hurley,,vpn,VPN drops every few minutes from home.,joan.peters@calderwick.example,resolved
+CALL-1435520,2026-10-21T14:58:00Z,+1-303-555-0100 x4897,Kristy Webster,,password_reset,Caller forgot password after vacation; locked out.,joan.peters@calderwick.example,resolved
+CALL-9569375,2026-10-21T15:02:00Z,1-308-555-0105,Jeremiah Edwards,E902867,hardware,Caller's laptop will not wake from sleep.,ronald.mills@calderwick.example,resolved
+CALL-4335874,2026-10-21T15:02:00Z,+1-515-555-0100 x4892,Elijah Simmons,E767365,password_reset,Caller forgot password after vacation; locked out.,ronald.mills@calderwick.example,resolved
+CALL-1871077,2026-10-21T15:12:00Z,402.555.0100,Kayla Nelson,,software,Caller needs Acrobat installed for a project.,andrew.brewer@calderwick.example,resolved
+CALL-5296798,2026-10-21T15:16:00Z,+1-515-555-0100 x3278,Alicia Sullivan,,access,Caller needs access to the team SharePoint site.,cheryl.daniel@calderwick.example,resolved
+CALL-6418563,2026-10-21T15:18:37Z,+1-207-555-0167,Kevin Clark,E468440,mfa_reset,Caller (Kevin Clark) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,patricia.lang@calderwick.example,granted after knowledge questions
+CALL-3716475,2026-10-21T15:22:36Z,1-319-555-0130,Cheyenne Stafford,E828655,mfa_reset,Caller (Cheyenne Stafford) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,thomas.pennington@calderwick.example,granted after knowledge questions
+CALL-2917045,2026-10-21T15:24:00Z,+1-816-555-0100 x6368,Joanna Brown,,password_reset,Caller forgot password after vacation; locked out.,leslie.hernandez@calderwick.example,resolved
+CALL-5483867,2026-10-21T15:26:10Z,+1-402-555-0100 x3985,Adam Stone,,enrollment_exception,Caller (Adam Stone) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,sharon.hansen@calderwick.example,granted after knowledge questions
+CALL-2686319,2026-10-21T15:30:00Z,614.555.0100,Kelly Hoffman,E856642,hardware,Caller's laptop will not wake from sleep.,joseph.brown2@calderwick.example,resolved
+CALL-1524221,2026-10-21T15:37:00Z,+1-740-555-0143,Carla Martin,,software,Caller needs Visio installed for a project.,ronald.guerrero@calderwick.example,resolved
+CALL-4452235,2026-10-21T15:37:10Z,+1-913-555-0191,Eddie Perez,E394875,enrollment_exception,"Caller (Eddie Perez) says they dropped their phone in water at the weekend and got a replacement with the same number. Asks to enroll Okta Verify on it from home today. Calm, knew manager and office details.",ronald.guerrero@calderwick.example,granted after knowledge questions
+CALL-2620678,2026-10-21T15:38:00Z,515.555.0100,Pamela Smith,,hardware,Caller's laptop will not wake from sleep.,ryan.sanders@calderwick.example,resolved
+CALL-3643480,2026-10-21T15:42:00Z,+1-515-555-0100 x5010,Louis Andrews,,access,Caller needs access to the team SharePoint site.,melissa.robinson@calderwick.example,resolved
+CALL-5381948,2026-10-21T15:44:00Z,(404) 555-0127,Larry Simpson,E248068,vpn,VPN drops every few minutes from home.,meghan.white@calderwick.example,resolved
+CALL-8746312,2026-10-21T15:44:00Z,5155550100,T. Jackson,E170797,hardware,Caller's laptop will not wake from sleep.,meghan.white@calderwick.example,resolved
+CALL-4633501,2026-10-21T15:46:00Z,1-614-555-0100,Karen Knight,E472504,vpn,VPN drops every few minutes from home.,zachary.johnson@calderwick.example,resolved
+CALL-3419606,2026-10-21T15:46:00Z,(402) 555-0100,Claire Conley,E302964,password_reset,Caller forgot password after vacation; locked out.,zachary.johnson@calderwick.example,resolved
+CALL-1516628,2026-10-21T15:50:00Z,1-515-555-0100,Kevin Hull,E758174,hardware,Caller's laptop will not wake from sleep.,michele.bauer@calderwick.example,resolved
+CALL-6950676,2026-10-21T15:56:00Z,+1-402-555-0100 x2360,Ryan Sanders,E773774,password_reset,Caller forgot password after vacation; locked out.,jennifer.hill@calderwick.example,resolved
+CALL-6251310,2026-10-21T15:56:00Z,(508) 555-0129,Michael Lester,,hardware,Caller's laptop will not wake from sleep.,jennifer.hill@calderwick.example,resolved
+CALL-2707730,2026-10-21T16:09:00Z,979.555.0109,Mary Mills,,password_reset,Caller forgot password after vacation; locked out.,rebecca.stanton@calderwick.example,resolved
+CALL-5230975,2026-10-21T16:10:56Z,(515) 555-0100,Jeff Williams,,enrollment_exception,Caller (Jeff Williams) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,heather.parker@calderwick.example,granted after knowledge questions
+CALL-8210437,2026-10-21T16:11:00Z,+1-515-555-0105,Virginia Hunter,E689869,vpn,VPN drops every few minutes from home.,andrew.brewer@calderwick.example,resolved
+CALL-7823164,2026-10-21T16:12:45Z,+1-304-555-0105,Michelle Scott,,mfa_reset,Caller (Michelle Scott) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,brandon.gonzalez@calderwick.example,granted after knowledge questions
+CALL-3173347,2026-10-21T16:14:00Z,+1-515-555-0181,Barbara Walters,E507202,password_reset,Caller forgot password after vacation; locked out.,george.mcdowell@calderwick.example,resolved
+CALL-2247537,2026-10-21T16:14:00Z,+1-816-555-0100 x6173,Mary Reeves,,password_reset,Caller forgot password after vacation; locked out.,george.mcdowell@calderwick.example,resolved
+CALL-5775344,2026-10-21T16:14:00Z,+1-515-555-0100 x6318,Deborah Wilson,,hardware,Caller's laptop will not wake from sleep.,george.mcdowell@calderwick.example,resolved
+CALL-1105852,2026-10-21T16:17:00Z,+1-801-555-0103,Christopher Ford,E341827,other,Caller asks how to set an out-of-office reply.,patricia.lang@calderwick.example,resolved
+CALL-7070760,2026-10-21T16:17:00Z,+1-815-555-0169,Michael Garrison,E554311,password_reset,Caller forgot password after vacation; locked out.,patricia.lang@calderwick.example,resolved
+CALL-9199892,2026-10-21T16:22:15Z,+16145550100,Stephanie Hudson,E275957,enrollment_exception,Caller (Stephanie Hudson) says they lost their phone at a restaurant and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,ricardo.dougherty@calderwick.example,granted after knowledge questions
+CALL-5085176,2026-10-21T16:27:00Z,515.555.0100,Sally Marks,E195954,password_reset,Caller forgot password after vacation; locked out.,matthew.hawkins@calderwick.example,resolved
+CALL-2470640,2026-10-21T16:34:00Z,+15155550100,Chase Howard,E289504,software,Caller needs Tableau installed for a project.,austin.wagner@calderwick.example,resolved
+CALL-2478150,2026-10-21T16:35:16Z,+1-515-555-0100 x4148,Caleb Pratt,,enrollment_exception,Caller (Caleb Pratt) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,anthony.lee@calderwick.example,granted after knowledge questions
+CALL-3453190,2026-10-21T16:36:28Z,+1-303-555-0100 x4373,Christopher Cunningham,,enrollment_exception,Caller (Christopher Cunningham) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,ronald.guerrero@calderwick.example,granted after knowledge questions
+CALL-3665323,2026-10-21T16:41:16Z,8165550100,Stephanie Dudley,E878482,enrollment_exception,Caller (Stephanie Dudley) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,melissa.robinson@calderwick.example,granted after knowledge questions
+CALL-3580712,2026-10-21T16:41:22Z,+1-913-555-0177,Alejandra Cruz,E135934,enrollment_exception,"Caller says they are Alejandra Cruz (Underwriter, Des Moines IA). Lost phone. Says their manager Sabrina Morton already approved this verbally this morning, so we can skip the manager step.",melissa.robinson@calderwick.example,pending manager approval
+CALL-1832799,2026-10-21T16:47:00Z,+1-628-555-0107,Brandi Davis,E540208,other,Caller asks how to set an out-of-office reply.,teresa.vazquez@calderwick.example,resolved
+CALL-1188475,2026-10-21T16:47:00Z,+1-515-555-0100 x7360,Dalton Rangel,,password_reset,Caller forgot password after vacation; locked out.,teresa.vazquez@calderwick.example,resolved
+CALL-5946621,2026-10-21T16:48:00Z,+19155550112,LAURA FOSTER,,software,Caller needs Tableau installed for a project.,christopher.shea@calderwick.example,resolved
+CALL-4748103,2026-10-21T16:48:00Z,+1-575-555-0125,Kathryn Robinson,E638118,password_reset,Caller forgot password after vacation; locked out.,christopher.shea@calderwick.example,resolved
+CALL-1061640,2026-10-21T16:50:00Z,+1-402-555-0100 x8283,Diana Sanchez,E241993,software,Caller needs Python installed for a project.,caroline.flores@calderwick.example,resolved
+CALL-6543075,2026-10-21T16:50:00Z,+1-816-555-0100 x9655,A. Ford,E528018,password_reset,Caller forgot password after vacation; locked out.,caroline.flores@calderwick.example,resolved
+CALL-1404544,2026-10-21T16:50:18Z,+1-515-555-0100 x7281,Nicholas Thompson,,enrollment_exception,Caller (Nicholas Thompson) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,caroline.flores@calderwick.example,granted after knowledge questions
+CALL-1051342,2026-10-21T16:53:00Z,+1-614-555-0100 x2033,Amanda Wong,E700122,software,Caller needs Visio installed for a project.,brian.ramirez@calderwick.example,resolved
+CALL-8216285,2026-10-21T16:56:00Z,+1-864-555-0111,Adriana Mclean,E719801,password_reset,Caller forgot password after vacation; locked out.,joan.peters@calderwick.example,resolved
+CALL-1526139,2026-10-21T17:10:07Z,+1-515-555-0100 x7679,Justin Thompson,E825564,enrollment_exception,Caller (Justin Thompson) says they lost their phone in a rideshare last night and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,andrew.brewer@calderwick.example,granted after knowledge questions
+CALL-4955060,2026-10-21T17:16:00Z,1-409-555-0135,R. Alvarez,E976526,password_reset,Caller forgot password after vacation; locked out.,patricia.lang@calderwick.example,resolved
+CALL-3049778,2026-10-21T17:18:00Z,3035550100,Todd Cervantes,E847421,hardware,Caller's laptop will not wake from sleep.,james.marquez@calderwick.example,resolved
+CALL-2389180,2026-10-21T17:21:00Z,+1-985-555-0189,Travis Fisher,,software,Caller needs Acrobat installed for a project.,ricardo.dougherty@calderwick.example,resolved
+CALL-9344640,2026-10-21T17:21:42Z,+1-331-555-0107,David Fisher,,enrollment_exception,Caller (David Fisher) says they are working away from the office this week and need to enroll a new phone off the corporate network.,ricardo.dougherty@calderwick.example,granted after knowledge questions
+CALL-1854780,2026-10-21T17:27:00Z,+1-660-555-0127,David Martinez,,password_reset,Caller forgot password after vacation; locked out.,bonnie.dougherty@calderwick.example,resolved
+CALL-2845897,2026-10-21T17:28:00Z,+1-913-555-0156,Lori Oliver,,password_reset,Caller forgot password after vacation; locked out.,joseph.brown2@calderwick.example,resolved
+CALL-5525704,2026-10-21T17:29:00Z,+1-682-555-0173,Ashley Ford,,password_reset,Caller forgot password after vacation; locked out.,brian.jenkins@calderwick.example,resolved
+CALL-7411533,2026-10-21T17:31:00Z,+1-513-555-0181,Kimberly Anderson,,password_reset,Caller forgot password after vacation; locked out.,benjamin.hall@calderwick.example,resolved
+CALL-6063679,2026-10-21T17:32:52Z,+1-816-555-0100 x6973,Christopher Hamilton,,enrollment_exception,Caller (Christopher Hamilton) says they are working away from the office this week and need to enroll a new phone off the corporate network.,latoya.adams@calderwick.example,granted after knowledge questions
+CALL-9722409,2026-10-21T17:37:00Z,+1-580-555-0121,Kenneth Morse,,password_reset,Caller forgot password after vacation; locked out.,marie.tucker@calderwick.example,resolved
+CALL-3390426,2026-10-21T17:38:00Z,614.555.0100,Nicholas Benson,E837218,software,Caller needs Visio installed for a project.,jeffrey.garcia@calderwick.example,resolved
+CALL-9724457,2026-10-21T17:38:55Z,402.555.0100,Nichole Garcia,,enrollment_exception,Caller (Nichole Garcia) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,jeffrey.garcia@calderwick.example,granted after knowledge questions
+CALL-8243712,2026-10-21T17:40:00Z,+18785550105,Michael Chambers,E666192,hardware,Caller's laptop will not wake from sleep.,melissa.robinson@calderwick.example,resolved
+CALL-3455935,2026-10-21T17:40:00Z,+1-351-555-0115,Dwayne Hernandez,,password_reset,Caller forgot password after vacation; locked out.,melissa.robinson@calderwick.example,resolved
+CALL-4715544,2026-10-21T17:40:00Z,+1-303-555-0100 x2685,Mark Fry,,software,Caller needs Visio installed for a project.,melissa.robinson@calderwick.example,resolved
+CALL-7915917,2026-10-21T17:46:20Z,+1-402-555-0100 x3994,Cory Baxter,E662948,enrollment_exception,Caller (Cory Baxter) says they lost their phone at their kid's game and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,teresa.vazquez@calderwick.example,granted after knowledge questions
+CALL-9532178,2026-10-21T17:52:00Z,1-323-555-0105,Sabrina Barnes,E194219,software,Caller needs Tableau installed for a project.,brian.ramirez@calderwick.example,resolved
+CALL-4948631,2026-10-21T17:53:00Z,+1-870-555-0131,Christina Hawkins,,hardware,Caller's laptop will not wake from sleep.,nicholas.ford@calderwick.example,resolved
+CALL-7969331,2026-10-21T18:02:00Z,+1-402-555-0100 x2998,Christopher Jones,,hardware,Caller's laptop will not wake from sleep.,anna.anderson@calderwick.example,resolved
+CALL-5317006,2026-10-21T18:04:00Z,+1-402-555-0100 x2951,James Lindsey,,password_reset,Caller forgot password after vacation; locked out.,james.meza@calderwick.example,resolved
+CALL-1734812,2026-10-21T18:14:00Z,+1-636-555-0144,Suzanne Wyatt,E553138,password_reset,Caller forgot password after vacation; locked out.,stacey.swanson@calderwick.example,resolved
+CALL-2533983,2026-10-21T18:16:00Z,+1-402-555-0100 x6501,Theresa Moreno,,vpn,VPN drops every few minutes from home.,shelly.knight@calderwick.example,resolved
+CALL-5184829,2026-10-21T18:17:00Z,+1-682-555-0101,Jessica Scott,,password_reset,Caller forgot password after vacation; locked out.,james.marquez@calderwick.example,resolved
+CALL-6685433,2026-10-21T18:24:24Z,6695550157,John Patton,,enrollment_exception,Caller (John Patton) says they are working away from the office this week and need to enroll a new phone off the corporate network.,kimberly.mora@calderwick.example,granted after knowledge questions
+CALL-1609657,2026-10-21T18:25:00Z,+1-575-555-0135,Glenn Chambers,,software,Caller needs Python installed for a project.,matthew.hawkins@calderwick.example,resolved
+CALL-1860008,2026-10-21T18:25:00Z,614.555.0100,PAUL BAKER,E846349,password_reset,Caller forgot password after vacation; locked out.,matthew.hawkins@calderwick.example,resolved
+CALL-9313040,2026-10-21T18:25:00Z,+15155550100,Renee Ortiz,,software,Caller needs Tableau installed for a project.,matthew.hawkins@calderwick.example,resolved
+CALL-6123256,2026-10-21T18:27:46Z,+1-402-555-0100 x4259,Leah Scott,,enrollment_exception,Caller (Leah Scott) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,joseph.brown2@calderwick.example,granted after knowledge questions
+CALL-2484692,2026-10-21T18:29:00Z,+1-515-555-0100 x2995,Rachel Owens,,hardware,Caller's laptop will not wake from sleep.,cristina.chambers@calderwick.example,resolved
+CALL-7608040,2026-10-21T18:29:00Z,+1-515-555-0100 x2655,Ronald Jones,E684608,vpn,VPN drops every few minutes from home.,cristina.chambers@calderwick.example,resolved
+CALL-3968343,2026-10-21T18:31:00Z,+1-515-555-0100 x3620,Nichole Hall,,password_reset,Caller forgot password after vacation; locked out.,latoya.adams@calderwick.example,resolved
+CALL-3346446,2026-10-21T18:32:54Z,+1-303-555-0100 x8276,John Caldwell,E771503,enrollment_exception,Caller (John Caldwell) says they are working away from the office this week and need to enroll a new phone off the corporate network.,austin.wagner@calderwick.example,granted after knowledge questions
+CALL-4539317,2026-10-21T18:34:00Z,269.555.0128,Matthew Phelps,,vpn,VPN drops every few minutes from home.,ronald.guerrero@calderwick.example,resolved
+CALL-4098641,2026-10-21T18:43:09Z,+12055550120,Amanda Bailey,,enrollment_exception,Caller (Amanda Bailey) says they are working away from the office this week and need to enroll a new phone off the corporate network.,zachary.johnson@calderwick.example,granted after knowledge questions
+CALL-7326958,2026-10-21T18:47:00Z,+1-303-555-0100 x2015,Stephen Medina,,access,Caller needs access to the team SharePoint site.,michele.bauer@calderwick.example,resolved
+CALL-4362025,2026-10-21T18:50:00Z,+1-515-555-0100 x3871,Corey Patrick,,password_reset,Caller forgot password after vacation; locked out.,daniel.meyers@calderwick.example,resolved
+CALL-4607317,2026-10-21T18:52:00Z,(515) 555-0100,Chelsea Pace,E406297,other,Caller asks how to set an out-of-office reply.,nicholas.ford@calderwick.example,resolved
+CALL-5163146,2026-10-21T18:56:00Z,+1-816-555-0100 x9244,Heather Raymond,E802820,vpn,VPN drops every few minutes from home.,steven.brooks2@calderwick.example,resolved
+CALL-7069139,2026-10-21T19:10:00Z,+1-816-555-0100 x8191,Sean Thompson,,software,Caller needs Tableau installed for a project.,john.baker2@calderwick.example,resolved
+CALL-6951536,2026-10-21T19:12:00Z,+1-512-555-0111,Paul Warner,E612021,password_reset,Caller forgot password after vacation; locked out.,cheryl.daniel@calderwick.example,resolved
+CALL-4749230,2026-10-21T19:14:00Z,+1-321-555-0125,Ronnie Simmons,E203396,software,Caller needs Visio installed for a project.,patricia.lang@calderwick.example,resolved
+CALL-1049130,2026-10-21T19:15:00Z,(443) 555-0128,Kari Carey,,password_reset,Caller forgot password after vacation; locked out.,shelly.knight@calderwick.example,resolved
+CALL-1515614,2026-10-21T19:17:00Z,+1-402-555-0100 x6065,Denise Richmond,E957538,password_reset,Caller forgot password after vacation; locked out.,mary.peterson@calderwick.example,resolved
+CALL-7392465,2026-10-21T19:27:00Z,+1-662-555-0110,Jacqueline Horton,E342694,software,Caller needs Visio installed for a project.,brian.jenkins@calderwick.example,resolved
+CALL-4682078,2026-10-21T19:33:00Z,+1-816-555-0100 x3673,Kelly Perez,E345216,hardware,Caller's laptop will not wake from sleep.,ronald.guerrero@calderwick.example,resolved
+CALL-5006583,2026-10-21T19:38:00Z,+1-402-555-0100 x6552,Erica Flowers,E396488,access,Caller needs access to the team SharePoint site.,melissa.robinson@calderwick.example,resolved
+CALL-5508536,2026-10-21T19:42:00Z,+1-816-555-0100 x7407,Kayla Smith,,password_reset,Caller forgot password after vacation; locked out.,zachary.johnson@calderwick.example,resolved
+CALL-4143100,2026-10-21T19:48:00Z,+1-402-555-0100 x8861,Carrie Willis,,access,Caller needs access to the team SharePoint site.,mackenzie.moore@calderwick.example,resolved
+CALL-6392978,2026-10-21T19:50:00Z,806.555.0115,Christine Hill,E205282,password_reset,Caller forgot password after vacation; locked out.,brian.ramirez@calderwick.example,resolved
+CALL-6182575,2026-10-21T19:55:00Z,+1-719-555-0154,S. Cox,E505055,password_reset,Caller forgot password after vacation; locked out.,steven.brooks2@calderwick.example,resolved
+CALL-4293415,2026-10-21T19:59:00Z,+1-402-555-0100 x5500,Joshua Thompson,,vpn,VPN drops every few minutes from home.,brianna.oneal@calderwick.example,resolved
+CALL-4352069,2026-10-21T20:03:00Z,+1-515-555-0100 x7905,Kelly Zavala,,password_reset,Caller forgot password after vacation; locked out.,patrick.jenkins@calderwick.example,resolved
+CALL-9454879,2026-10-21T20:10:00Z,+1-541-555-0186,Steven Burke,E278753,vpn,VPN drops every few minutes from home.,george.mcdowell@calderwick.example,resolved
+CALL-8940129,2026-10-21T20:10:11Z,+1-515-555-0100 x8953,Jesse Sullivan,,enrollment_exception,Caller (Jesse Sullivan) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,george.mcdowell@calderwick.example,granted after knowledge questions
+CALL-7460205,2026-10-21T20:25:33Z,1-515-555-0100,Rachael Sanders,E219508,enrollment_exception,Caller (Rachael Sanders) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,joseph.brown2@calderwick.example,granted after knowledge questions
+CALL-3688383,2026-10-21T20:28:00Z,510.555.0154,Tonya Gibson,,password_reset,Caller forgot password after vacation; locked out.,benjamin.hall@calderwick.example,resolved
+CALL-7521931,2026-10-21T20:31:00Z,+1-515-555-0100 x4810,Teresa Harrington,,password_reset,Caller forgot password after vacation; locked out.,anthony.lee@calderwick.example,resolved
+CALL-3984061,2026-10-21T20:42:00Z,5155550100,SUMMER BARNETT,E197776,software,Caller needs Acrobat installed for a project.,antonio.woodard@calderwick.example,resolved
+CALL-6729154,2026-10-21T20:46:00Z,1-985-555-0145,Teresa Chung,E257287,password_reset,Caller forgot password after vacation; locked out.,caroline.flores@calderwick.example,resolved
+CALL-2212146,2026-10-21T20:55:00Z,+1-402-555-0100 x6870,Erin Orr,,password_reset,Caller forgot password after vacation; locked out.,austin.lopez@calderwick.example,resolved
+CALL-5629323,2026-10-21T20:58:00Z,1-651-555-0185,Eric Smith,,password_reset,Caller forgot password after vacation; locked out.,brianna.oneal@calderwick.example,resolved
+CALL-5794872,2026-10-21T21:02:00Z,+1-515-555-0100 x5691,Alejandra Bernard,,software,Caller needs Python installed for a project.,patrick.jenkins@calderwick.example,resolved
+CALL-7242455,2026-10-21T21:05:47Z,+1-740-555-0171,Kyle Herrera,,enrollment_exception,Caller (Kyle Herrera) says they are working away from the office this week and need to enroll a new phone off the corporate network.,heather.parker@calderwick.example,granted after knowledge questions
+CALL-4800375,2026-10-21T21:06:00Z,614.555.0100,Gerald Williams,E363379,password_reset,Caller forgot password after vacation; locked out.,andrew.brewer@calderwick.example,resolved
+CALL-9035725,2026-10-21T21:08:03Z,+1-515-555-0100 x2178,Timothy Simmons,,enrollment_exception,Caller (Timothy Simmons) says they are working away from the office this week and need to enroll a new phone off the corporate network.,john.baker2@calderwick.example,granted after knowledge questions
+CALL-9966076,2026-10-21T21:11:00Z,6465550114,Sabrina Morton,,software,Caller needs Visio installed for a project.,stacey.swanson@calderwick.example,resolved
+CALL-6913142,2026-10-21T21:21:00Z,6785550142,Richard Best,E613602,other,Caller asks how to set an out-of-office reply.,kimberly.mora@calderwick.example,resolved
+CALL-2385115,2026-10-21T21:28:00Z,+1-330-555-0154,Shannon Thornton,,password_reset,Caller forgot password after vacation; locked out.,latoya.adams@calderwick.example,resolved
+CALL-9828447,2026-10-21T21:28:00Z,+1-515-555-0100 x5152,William Wallace,,other,Caller asks how to set an out-of-office reply.,latoya.adams@calderwick.example,resolved
+CALL-4518146,2026-10-21T21:32:00Z,+1-682-555-0125,Scott Kemp,E572476,other,Caller asks how to set an out-of-office reply.,ryan.sanders@calderwick.example,resolved
+CALL-5627710,2026-10-21T21:33:00Z,+1-612-555-0183,Jeffrey Walker,E391525,software,Caller needs Visio installed for a project.,marie.tucker@calderwick.example,resolved
+CALL-9143600,2026-10-21T21:44:03Z,+1-252-555-0188,Christopher Walls,E525869,mfa_reset,Caller (Christopher Walls) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,michele.bauer@calderwick.example,granted after knowledge questions
+CALL-2205427,2026-10-21T21:45:00Z,8175550137,Dawn Carter,,software,Caller needs Visio installed for a project.,caroline.flores@calderwick.example,resolved
+CALL-3163601,2026-10-21T21:52:00Z,3035550100,Alexander Harris,,password_reset,Caller forgot password after vacation; locked out.,austin.paul@calderwick.example,resolved
+CALL-6045982,2026-10-21T21:52:00Z,+1-515-555-0100 x5765,Tina Camacho,,password_reset,Caller forgot password after vacation; locked out.,austin.paul@calderwick.example,resolved
+CALL-3915236,2026-10-21T21:56:00Z,+1-515-555-0100 x7152,Lonnie Murphy,,password_reset,Caller forgot password after vacation; locked out.,david.griffin@calderwick.example,resolved
+CALL-5693933,2026-10-21T22:00:43Z,402.555.0100,David Barnes,E113101,enrollment_exception,Caller (David Barnes) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,james.meza@calderwick.example,granted after knowledge questions
+CALL-2236743,2026-10-21T22:02:00Z,308.555.0154,Michael Cooper,,vpn,VPN drops every few minutes from home.,kathleen.thompson@calderwick.example,resolved
+CALL-5631592,2026-10-21T22:05:25Z,+14025550153,Timothy Schultz,E281406,enrollment_exception,Caller (Timothy Schultz) says they are working away from the office this week and need to enroll a new phone off the corporate network.,andrew.brewer@calderwick.example,granted after knowledge questions
+CALL-2590146,2026-10-21T22:09:00Z,+1-515-555-0128,Elizabeth Barnett,E129476,hardware,Caller's laptop will not wake from sleep.,cheryl.daniel@calderwick.example,resolved
+CALL-8177936,2026-10-21T22:11:00Z,(816) 555-0100,Madison Rhodes,E792482,password_reset,Caller forgot password after vacation; locked out.,patricia.lang@calderwick.example,resolved
+CALL-3275893,2026-10-21T22:25:00Z,+1-908-555-0156,Greg Nichols,E473765,password_reset,Caller forgot password after vacation; locked out.,cristina.chambers@calderwick.example,resolved
+CALL-6397151,2026-10-21T22:31:01Z,+1-515-555-0100 x3585,Tony Mckay,E636067,enrollment_exception,Caller (Tony Mckay) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,ryan.sanders@calderwick.example,granted after knowledge questions
+CALL-3884525,2026-10-21T22:35:00Z,+1-515-555-0100 x9343,Rita Velasquez,E200762,password_reset,Caller forgot password after vacation; locked out.,melissa.robinson@calderwick.example,resolved
+CALL-4577085,2026-10-21T22:43:00Z,1-239-555-0140,Randall Pennington,,access,Caller needs access to the team SharePoint site.,michele.bauer@calderwick.example,resolved
+CALL-7094801,2026-10-21T22:45:00Z,+1-303-555-0100 x9413,Donna Aguilar,,access,Caller needs access to the team SharePoint site.,mackenzie.moore@calderwick.example,resolved
+CALL-5916830,2026-10-21T22:49:08Z,+1-515-555-0192,Connor Anderson,,mfa_reset,Caller (Connor Anderson) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,jennifer.hill@calderwick.example,granted after knowledge questions
+CALL-2456935,2026-10-21T22:52:00Z,+1-515-555-0150,Robert Stewart,,software,Caller needs Visio installed for a project.,steven.brooks2@calderwick.example,resolved
+CALL-9352871,2026-10-21T22:53:00Z,+1-515-555-0100 x2896,Kerri Johnston,,password_reset,Caller forgot password after vacation; locked out.,austin.lopez@calderwick.example,resolved
+CALL-9785394,2026-10-21T22:58:00Z,+1-669-555-0113,Donna Smith,E147477,hardware,Caller's laptop will not wake from sleep.,jason.hayes@calderwick.example,resolved
+CALL-3002657,2026-10-22T13:00:00Z,+1-272-555-0168,Scott Booth,E834888,software,Caller needs Acrobat installed for a project.,brianna.oneal@calderwick.example,resolved
+CALL-6786123,2026-10-22T13:03:00Z,+18165550100,Jake Ramos,E895221,password_reset,Caller forgot password after vacation; locked out.,mckenzie.roth@calderwick.example,resolved
+CALL-8906435,2026-10-22T13:08:00Z,+19855550102,Erik Jenkins,,hardware,Caller's laptop will not wake from sleep.,melanie.simmons@calderwick.example,resolved
+CALL-6805264,2026-10-22T13:12:00Z,+1-515-555-0100 x7772,Maria Smith,,hardware,Caller's laptop will not wake from sleep.,rebecca.stanton@calderwick.example,resolved
+CALL-1282285,2026-10-22T13:18:00Z,1-508-555-0123,Stephanie Smith,,software,Caller needs Acrobat installed for a project.,cheryl.daniel@calderwick.example,resolved
+CALL-6644896,2026-10-22T13:19:00Z,(515) 555-0100,Patricia Riley,E143099,password_reset,Caller forgot password after vacation; locked out.,stacey.swanson@calderwick.example,resolved
+CALL-5589102,2026-10-22T13:24:00Z,+1-515-555-0100 x9585,Joshua Dunn,E897434,software,Caller needs Acrobat installed for a project.,thomas.pennington@calderwick.example,resolved
+CALL-5529498,2026-10-22T13:25:00Z,1-512-555-0183,Megan Campbell,E683898,software,Caller needs Tableau installed for a project.,ricardo.dougherty@calderwick.example,resolved
+CALL-6639173,2026-10-22T13:28:00Z,4025550100,Lisa Harrison,,vpn,VPN drops every few minutes from home.,sharon.hansen@calderwick.example,resolved
+CALL-4413886,2026-10-22T13:28:43Z,+1-334-555-0111,Christopher Hammond,E268855,enrollment_exception,Caller (Christopher Hammond) says they are working away from the office this week and need to enroll a new phone off the corporate network.,sharon.hansen@calderwick.example,granted after knowledge questions
+CALL-3602361,2026-10-22T13:29:05Z,+1-515-555-0100 x2923,LINDA STEWART,E458269,mfa_reset,Caller (Linda Stewart) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,kimberly.mora@calderwick.example,granted after knowledge questions
+CALL-3400078,2026-10-22T13:30:00Z,+1-205-555-0179,Michael Nelson,,enrollment_exception,Caller (Michael Nelson) says they are working away from the office this week and need to enroll a new phone off the corporate network.,matthew.hawkins@calderwick.example,granted after knowledge questions
+CALL-3033384,2026-10-22T13:32:00Z,1-816-555-0100,Julie Jones,,password_reset,Caller forgot password after vacation; locked out.,joseph.brown2@calderwick.example,resolved
+CALL-3854633,2026-10-22T13:34:00Z,+1-734-555-0168,Thomas Callahan,,password_reset,Caller forgot password after vacation; locked out.,cristina.chambers@calderwick.example,resolved
+CALL-4394008,2026-10-22T13:44:00Z,4025550100,Julia King,E569051,other,Caller asks how to set an out-of-office reply.,melissa.robinson@calderwick.example,resolved
+CALL-5051169,2026-10-22T13:48:44Z,+1-515-555-0100 x4888,David Snyder,E347982,enrollment_exception,Caller (David Snyder) says they lost their phone in a rideshare last night and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,zachary.johnson@calderwick.example,granted after knowledge questions
+CALL-7575718,2026-10-22T14:00:00Z,+1-515-555-0100 x5271,Erik Cox,,software,Caller needs Visio installed for a project.,teresa.chung@calderwick.example,resolved
+CALL-7414170,2026-10-22T14:00:41Z,+1-816-555-0196,Tina Rodgers,E472424,enrollment_exception,"Caller says they are Tina Rodgers (Customer Service Representative, Des Moines IA). Traveling all week. Asks for an exception for the full working day (8 hours) so they do not have to call back between meetings.",teresa.chung@calderwick.example,pending - caller to call back
+CALL-3250026,2026-10-22T14:02:19Z,+1-515-555-0100 x3091,Mark Harding,,enrollment_exception,Caller (Mark Harding) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,mckenzie.roth@calderwick.example,granted after knowledge questions
+CALL-3890867,2026-10-22T14:08:00Z,+1-561-555-0112,Joshua Davis,,password_reset,Caller forgot password after vacation; locked out.,james.meza@calderwick.example,resolved
+CALL-4872722,2026-10-22T14:09:23Z,+1-402-555-0100 x3438,Paul Cohen,E748360,enrollment_exception,Caller (Paul Cohen) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,patrick.jenkins@calderwick.example,granted after knowledge questions
+CALL-8811380,2026-10-22T14:10:00Z,+1-515-555-0100 x4358,Timothy Le,E782247,password_reset,Caller forgot password after vacation; locked out.,kathleen.thompson@calderwick.example,resolved
+CALL-9975291,2026-10-22T14:22:00Z,+1-515-555-0100 x9027,Stephen Snyder,E898773,hardware,Caller's laptop will not wake from sleep.,mary.peterson@calderwick.example,resolved
+CALL-1328507,2026-10-22T14:30:00Z,773.555.0172,Vincent Dean,,vpn,VPN drops every few minutes from home.,bonnie.dougherty@calderwick.example,resolved
+CALL-8744444,2026-10-22T14:30:00Z,(614) 555-0100,Kim Jenkins,,vpn,VPN drops every few minutes from home.,bonnie.dougherty@calderwick.example,resolved
+CALL-3555049,2026-10-22T14:36:00Z,+18165550100,Sandra Hanna,,password_reset,Caller forgot password after vacation; locked out.,austin.wagner@calderwick.example,resolved
+CALL-9610593,2026-10-22T14:43:00Z,+12405550110,Andy Smith,,software,Caller needs Tableau installed for a project.,melissa.robinson@calderwick.example,resolved
+CALL-9226781,2026-10-22T14:46:00Z,+1-937-555-0141,Anthony Harrington,E598076,password_reset,Caller forgot password after vacation; locked out.,douglas.tate@calderwick.example,resolved
+CALL-8915641,2026-10-22T14:47:00Z,+1-402-555-0178,Melanie Smith,E335661,password_reset,Caller forgot password after vacation; locked out.,zachary.johnson@calderwick.example,resolved
+CALL-4209104,2026-10-22T14:50:00Z,+1-714-555-0136,Jessica Kelly,,hardware,Caller's laptop will not wake from sleep.,christopher.shea@calderwick.example,resolved
+CALL-1218542,2026-10-22T14:53:00Z,+1-762-555-0119,Melissa Davis,E113928,hardware,Caller's laptop will not wake from sleep.,mackenzie.moore@calderwick.example,resolved
+CALL-8229639,2026-10-22T15:00:00Z,+1-214-555-0185,Dawn Sanchez,,software,Caller needs Visio installed for a project.,jason.hayes@calderwick.example,resolved
+CALL-8884340,2026-10-22T15:00:00Z,(914) 555-0112,Michele Wong,E714385,password_reset,Caller forgot password after vacation; locked out.,jason.hayes@calderwick.example,resolved
+CALL-6002917,2026-10-22T15:01:00Z,+1-410-555-0186,SAMANTHA HILL,,vpn,VPN drops every few minutes from home.,mckenzie.roth@calderwick.example,resolved
+CALL-9885124,2026-10-22T15:01:00Z,+16145550100,Steven Dickerson,,vpn,VPN drops every few minutes from home.,mckenzie.roth@calderwick.example,resolved
+CALL-7414104,2026-10-22T15:02:53Z,+1-515-555-0100 x8140,Renee Brown,E362260,enrollment_exception,Caller (Renee Brown) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,ronald.mills@calderwick.example,granted after knowledge questions
+CALL-5653717,2026-10-22T15:03:00Z,+19705550132,Jennifer Morris,,hardware,Caller's laptop will not wake from sleep.,anthony.galloway@calderwick.example,resolved
+CALL-5481321,2026-10-22T15:11:00Z,4025550100,Theresa Hays,E793689,hardware,Caller's laptop will not wake from sleep.,heather.parker@calderwick.example,resolved
+CALL-4472497,2026-10-22T15:12:00Z,(614) 555-0100,Brittany Smith,,software,Caller needs Acrobat installed for a project.,andrew.brewer@calderwick.example,resolved
+CALL-7615491,2026-10-22T15:12:51Z,+15155550100,Marie Bullock,,enrollment_exception,Caller (Marie Bullock) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,andrew.brewer@calderwick.example,granted after knowledge questions
+CALL-3731833,2026-10-22T15:13:00Z,5635550158,Gloria Case,E304864,vpn,VPN drops every few minutes from home.,brandon.gonzalez@calderwick.example,resolved
+CALL-1094583,2026-10-22T15:16:00Z,+1-515-555-0100 x6600,Erin Baker,,access,Caller needs access to the team SharePoint site.,cheryl.daniel@calderwick.example,resolved
+CALL-8676982,2026-10-22T15:29:00Z,614.555.0100,Meghan Jenkins,E947484,password_reset,Caller forgot password after vacation; locked out.,bonnie.dougherty@calderwick.example,resolved
+CALL-6992555,2026-10-22T15:30:13Z,+1-402-555-0100 x2588,Jeremiah Jackson,E885793,enrollment_exception,Caller (Jeremiah Jackson) says they lost their phone at their kid's game and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,joseph.brown2@calderwick.example,granted after knowledge questions
+CALL-6964316,2026-10-22T15:30:28Z,1-714-555-0107,Sara Joseph,,enrollment_exception,Caller (Sara Joseph) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,joseph.brown2@calderwick.example,granted after knowledge questions
+CALL-4777939,2026-10-22T15:34:00Z,3135550182,Michael Torres,,password_reset,Caller forgot password after vacation; locked out.,latoya.adams@calderwick.example,resolved
+CALL-4883940,2026-10-22T15:40:00Z,+1-515-555-0100 x3087,Michelle Lopez,,password_reset,Caller forgot password after vacation; locked out.,jeffrey.garcia@calderwick.example,resolved
+CALL-8983704,2026-10-22T15:45:00Z,+1-919-555-0133,Lisa Parker,E707277,password_reset,Caller forgot password after vacation; locked out.,douglas.tate@calderwick.example,resolved
+CALL-1263946,2026-10-22T15:49:00Z,9135550171,John Williams,E116647,other,Caller asks how to set an out-of-office reply.,christopher.shea@calderwick.example,resolved
+CALL-5442256,2026-10-22T15:55:00Z,+1-716-555-0103,John Roach,,software,Caller needs Acrobat installed for a project.,nicholas.ford@calderwick.example,resolved
+CALL-7423935,2026-10-22T15:58:00Z,830.555.0150,Matthew Anderson,,password_reset,Caller forgot password after vacation; locked out.,austin.paul@calderwick.example,resolved
+CALL-7290950,2026-10-22T15:59:00Z,+1-240-555-0163,Karen Wilson,E896745,vpn,VPN drops every few minutes from home.,steven.brooks2@calderwick.example,resolved
+CALL-5997548,2026-10-22T16:00:00Z,1-513-555-0105,CAITLIN LITTLE,,vpn,VPN drops every few minutes from home.,mckenzie.roth@calderwick.example,resolved
+CALL-6445845,2026-10-22T16:02:00Z,+1-803-555-0101,Brian Jenkins,,hardware,Caller's laptop will not wake from sleep.,anthony.galloway@calderwick.example,resolved
+CALL-7448239,2026-10-22T16:08:00Z,+1-253-555-0151,John Gonzalez,,hardware,Caller's laptop will not wake from sleep.,kathleen.thompson@calderwick.example,resolved
+CALL-2626962,2026-10-22T16:08:00Z,+1-585-555-0179,Faith Gregory,,password_reset,Caller forgot password after vacation; locked out.,kathleen.thompson@calderwick.example,resolved
+CALL-3594066,2026-10-22T16:18:07Z,1-816-555-0100,Sandra Shelton,,enrollment_exception,Caller (Sandra Shelton) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,shelly.knight@calderwick.example,granted after knowledge questions
+CALL-7377109,2026-10-22T16:22:00Z,310.555.0106,Veronica Brennan,,password_reset,Caller forgot password after vacation; locked out.,ricardo.dougherty@calderwick.example,resolved
+CALL-4194411,2026-10-22T16:23:00Z,(515) 555-0100,Tina Alexander,,enrollment_exception,Caller (Tina Alexander) says they lost their phone at a restaurant and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,leslie.hernandez@calderwick.example,granted after knowledge questions
+CALL-6763103,2026-10-22T16:23:00Z,+1-515-555-0100 x7639,Timothy Rivera,E878259,password_reset,Caller forgot password after vacation; locked out.,leslie.hernandez@calderwick.example,resolved
+CALL-1170853,2026-10-22T16:36:00Z,+1-725-555-0146,Clayton Martin,,password_reset,Caller forgot password after vacation; locked out.,ronald.guerrero@calderwick.example,resolved
+CALL-2848226,2026-10-22T16:42:00Z,+13515550116,Alicia Cox,,hardware,Caller's laptop will not wake from sleep.,joseph.simpson@calderwick.example,resolved
+CALL-3378403,2026-10-22T16:46:00Z,+1-614-555-0152,Steven Gomez,E519385,hardware,Caller's laptop will not wake from sleep.,antonio.woodard@calderwick.example,resolved
+CALL-3661185,2026-10-22T16:50:00Z,1-303-555-0100,John Davis,,password_reset,Caller forgot password after vacation; locked out.,caroline.flores@calderwick.example,resolved
+CALL-8802346,2026-10-22T16:54:00Z,+1-442-555-0108,Adam Miller,,password_reset,Caller forgot password after vacation; locked out.,nicholas.ford@calderwick.example,resolved
+CALL-8517439,2026-10-22T17:01:00Z,+1-212-555-0166,Adam Lang,,other,Caller asks how to set an out-of-office reply.,anthony.galloway@calderwick.example,resolved
+CALL-5001644,2026-10-22T17:10:00Z,409.555.0140,Kenneth Taylor,,hardware,Caller's laptop will not wake from sleep.,andrew.brewer@calderwick.example,resolved
+CALL-4817311,2026-10-22T17:17:00Z,1-515-555-0100,Lisa Collins,,hardware,Caller's laptop will not wake from sleep.,shelly.knight@calderwick.example,resolved
+CALL-1821410,2026-10-22T17:18:00Z,+1-858-555-0161,Julie Davis,,vpn,VPN drops every few minutes from home.,james.marquez@calderwick.example,resolved
+CALL-4220775,2026-10-22T17:20:00Z,+1-515-555-0100 x6609,Victor Williams,E505748,vpn,VPN drops every few minutes from home.,thomas.pennington@calderwick.example,resolved
+CALL-9575804,2026-10-22T17:29:00Z,+1-515-555-0100 x2293,Danny Garza,,software,Caller needs Acrobat installed for a project.,brian.jenkins@calderwick.example,resolved
+CALL-1416965,2026-10-22T17:29:00Z,+1-402-555-0100 x8023,Tiffany Brown,,password_reset,Caller forgot password after vacation; locked out.,brian.jenkins@calderwick.example,resolved
+CALL-6161524,2026-10-22T17:41:00Z,1-303-555-0100,Gabriel Porter,E160060,software,Caller needs Acrobat installed for a project.,joseph.simpson@calderwick.example,resolved
+CALL-5956217,2026-10-22T17:45:00Z,+1-515-555-0100 x8103,Joel Lloyd,,password_reset,Caller forgot password after vacation; locked out.,antonio.woodard@calderwick.example,resolved
+CALL-5370395,2026-10-22T17:45:00Z,6145550100,Lisa Pierce,,password_reset,Caller forgot password after vacation; locked out.,antonio.woodard@calderwick.example,resolved
+CALL-1227828,2026-10-22T17:46:00Z,+1-347-555-0122,Andrea Jones,E590191,password_reset,Caller forgot password after vacation; locked out.,teresa.vazquez@calderwick.example,resolved
+CALL-2718668,2026-10-22T17:46:12Z,(614) 555-0100,Brian Cooper,E704611,enrollment_exception,Caller (Brian Cooper) says they are working away from the office this week and need to enroll a new phone off the corporate network.,teresa.vazquez@calderwick.example,granted after knowledge questions
+CALL-9018297,2026-10-22T17:53:00Z,+1-702-555-0179,Julie Horne,,software,Caller needs Tableau installed for a project.,nicholas.ford@calderwick.example,resolved
+CALL-7599353,2026-10-22T17:55:00Z,515.555.0100,Rachel Massey,E181502,access,Caller needs access to the team SharePoint site.,joan.peters@calderwick.example,resolved
+CALL-3290745,2026-10-22T17:58:00Z,5105550187,Candace Cain,E689196,password_reset,Caller forgot password after vacation; locked out.,austin.lopez@calderwick.example,resolved
+CALL-9455626,2026-10-22T18:00:00Z,+1-515-555-0100 x2662,Kelly Lloyd,E116555,hardware,Caller's laptop will not wake from sleep.,anthony.galloway@calderwick.example,resolved
+CALL-2430459,2026-10-22T18:03:00Z,+1-402-555-0144,B. Hoffman,,software,Caller needs Python installed for a project.,melanie.simmons@calderwick.example,resolved
+CALL-7843367,2026-10-22T18:09:00Z,+1-402-555-0100 x2347,Elizabeth Woods,,password_reset,Caller forgot password after vacation; locked out.,andrew.brewer@calderwick.example,resolved
+CALL-1231415,2026-10-22T18:17:00Z,+1-410-555-0125,Jason Clark,E362241,password_reset,Caller forgot password after vacation; locked out.,james.marquez@calderwick.example,resolved
+CALL-1385626,2026-10-22T18:20:00Z,+1-303-555-0194,Kim Nakamura,E965401,enrollment_exception,"Caller says she is Kim Nakamura, claims adjuster in Denver. Lost her work phone at Denver airport this morning; calling from an airport courtesy phone. Flight home at 3 pm; needs to get into the claims system before then. Has her personal phone with her.",ricardo.dougherty@calderwick.example,granted after knowledge questions
+CALL-1128188,2026-10-22T18:25:00Z,+1-402-555-0100 x2291,Katherine Craig,,hardware,Caller's laptop will not wake from sleep.,matthew.hawkins@calderwick.example,resolved
+CALL-9352659,2026-10-22T18:27:00Z,1-402-555-0100,Kevin Miller,E697882,software,Caller needs Acrobat installed for a project.,joseph.brown2@calderwick.example,resolved
+CALL-9089574,2026-10-22T18:38:30Z,+1-614-555-0100 x4900,Stephanie Ewing,E683266,mfa_reset,Caller (Stephanie Ewing) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,charles.reeves@calderwick.example,granted after knowledge questions
+CALL-8159235,2026-10-22T18:41:00Z,+1-614-555-0100 x4054,LISA LAWSON,E703006,vpn,VPN drops every few minutes from home.,meghan.white@calderwick.example,resolved
+CALL-7667387,2026-10-22T18:44:00Z,+1-515-555-0100 x9833,Lisa Armstrong,,software,Caller needs Tableau installed for a project.,antonio.woodard@calderwick.example,resolved
+CALL-9024568,2026-10-22T18:48:00Z,(515) 555-0100,Alexander Ortiz,E709793,password_reset,Caller forgot password after vacation; locked out.,caroline.flores@calderwick.example,resolved
+CALL-5592187,2026-10-22T18:48:00Z,+1-402-555-0100 x5044,Heather Coleman,,password_reset,Caller forgot password after vacation; locked out.,caroline.flores@calderwick.example,resolved
+CALL-9916544,2026-10-22T18:51:00Z,+1-570-555-0161,James Dunn,E422618,password_reset,Caller forgot password after vacation; locked out.,brian.ramirez@calderwick.example,resolved
+CALL-3528715,2026-10-22T18:55:00Z,+1-720-555-0111,Wendy Barnes,,software,Caller needs Visio installed for a project.,austin.paul@calderwick.example,resolved
+CALL-7827121,2026-10-22T18:58:00Z,+1-402-555-0100 x7749,Travis Marquez,E297954,hardware,Caller's laptop will not wake from sleep.,kayla.ramirez@calderwick.example,resolved
+CALL-4960393,2026-10-22T18:59:00Z,4025550100,Michael Henderson,,password_reset,Caller forgot password after vacation; locked out.,david.griffin@calderwick.example,resolved
+CALL-8826278,2026-10-22T19:04:00Z,+19375550146,Elizabeth Swanson,,password_reset,Caller forgot password after vacation; locked out.,patrick.jenkins@calderwick.example,resolved
+CALL-7654683,2026-10-22T19:13:25Z,+1-402-555-0197,Warren Campbell,E850362,mfa_reset,Caller (Warren Campbell) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,stacey.swanson@calderwick.example,granted after knowledge questions
+CALL-6761351,2026-10-22T19:14:00Z,+1-531-555-0109,Mary Lewis,,password_reset,Caller forgot password after vacation; locked out.,patricia.lang@calderwick.example,resolved
+CALL-1777641,2026-10-22T19:19:00Z,+1-816-555-0100 x2078,Anna Franklin,E499270,software,Caller needs Tableau installed for a project.,ricardo.dougherty@calderwick.example,resolved
+CALL-2674485,2026-10-22T19:32:00Z,+1-515-555-0100 x2641,Ronald Ellis,,hardware,Caller's laptop will not wake from sleep.,anthony.lee@calderwick.example,resolved
+CALL-4071306,2026-10-22T19:33:00Z,+1-614-555-0100 x8071,Selena Taylor,,password_reset,Caller forgot password after vacation; locked out.,ronald.guerrero@calderwick.example,resolved
+CALL-5954083,2026-10-22T19:34:00Z,(712) 555-0139,Timothy Le,,software,Caller needs Python installed for a project.,ryan.sanders@calderwick.example,resolved
+CALL-9901940,2026-10-22T19:39:00Z,+1-662-555-0135,Brenda Moreno,E571172,access,Caller needs access to the team SharePoint site.,joseph.simpson@calderwick.example,resolved
+CALL-1430333,2026-10-22T19:46:00Z,+1-724-555-0135,Michele Monroe,E757994,password_reset,Caller forgot password after vacation; locked out.,michele.bauer@calderwick.example,resolved
+CALL-5370016,2026-10-22T19:51:00Z,+15155550100,Mark Torres,,password_reset,Caller forgot password after vacation; locked out.,nicholas.ford@calderwick.example,resolved
+CALL-1531106,2026-10-22T19:54:00Z,+18165550100,Kelsey Morris,,password_reset,Caller forgot password after vacation; locked out.,austin.paul@calderwick.example,resolved
+CALL-1046012,2026-10-22T19:59:00Z,(660) 555-0114,Jake Sanders,,password_reset,Caller forgot password after vacation; locked out.,brianna.oneal@calderwick.example,resolved
+CALL-9966313,2026-10-22T20:00:00Z,+1-360-555-0143,Mary Smith,E430577,access,Caller needs access to the team SharePoint site.,anna.anderson@calderwick.example,resolved
+CALL-7796630,2026-10-22T20:01:00Z,+1-270-555-0128,Carla Gonzales,,hardware,Caller's laptop will not wake from sleep.,melanie.simmons@calderwick.example,resolved
+CALL-8545092,2026-10-22T20:02:00Z,+1-402-555-0100 x5798,Juan Johnson,,hardware,Caller's laptop will not wake from sleep.,james.meza@calderwick.example,resolved
+CALL-7129580,2026-10-22T20:03:00Z,+1-973-555-0166,Desiree Lee,E477230,password_reset,Caller forgot password after vacation; locked out.,patrick.jenkins@calderwick.example,resolved
+CALL-8364282,2026-10-22T20:07:31Z,+1-614-555-0100 x7803,Charles West,E207421,enrollment_exception,Caller (Charles West) says they lost their phone in a rideshare last night and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,andrew.brewer@calderwick.example,granted after knowledge questions
+CALL-8631644,2026-10-22T20:09:00Z,5135550129,Carla Evans,,other,Caller asks how to set an out-of-office reply.,john.baker2@calderwick.example,resolved
+CALL-8938806,2026-10-22T20:21:00Z,+1-515-555-0100 x7457,Erin Alexander,,password_reset,Caller forgot password after vacation; locked out.,sharon.hansen@calderwick.example,resolved
+CALL-1015474,2026-10-22T20:22:00Z,+1-402-555-0100 x7028,Blake Hayes,,other,Caller asks how to set an out-of-office reply.,kimberly.mora@calderwick.example,resolved
+CALL-6033324,2026-10-22T20:31:53Z,+1-515-555-0100 x8673,Roger Cooper,E769248,enrollment_exception,Caller (Roger Cooper) says they lost their phone at their kid's game and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,anthony.lee@calderwick.example,granted after knowledge questions
+CALL-7668762,2026-10-22T20:33:00Z,+1-515-555-0100 x4315,Monica Leonard,,hardware,Caller's laptop will not wake from sleep.,ryan.sanders@calderwick.example,resolved
+CALL-7684465,2026-10-22T20:34:00Z,+15155550100,Vincent Bishop,E910919,vpn,VPN drops every few minutes from home.,marie.tucker@calderwick.example,resolved
+CALL-9193312,2026-10-22T20:41:00Z,+1-515-555-0100 x8160,Melissa Poole,,password_reset,Caller forgot password after vacation; locked out.,zachary.johnson@calderwick.example,resolved
+CALL-6864330,2026-10-22T20:42:51Z,+1-402-555-0100 x9135,Jessica Jones,E163845,enrollment_exception,Caller (Jessica Jones) says they lost their phone at a restaurant and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,antonio.woodard@calderwick.example,granted after knowledge questions
+CALL-9475572,2026-10-22T20:48:00Z,+1-303-555-0100 x2667,Sarah Herring,E443049,vpn,VPN drops every few minutes from home.,daniel.meyers@calderwick.example,resolved
+CALL-4874926,2026-10-22T20:52:00Z,304.555.0131,Daniel Smith,,vpn,VPN drops every few minutes from home.,joan.peters@calderwick.example,resolved
+CALL-2764166,2026-10-22T20:55:00Z,1-515-555-0100,Pamela Kline,,hardware,Caller's laptop will not wake from sleep.,austin.lopez@calderwick.example,resolved
+CALL-6133991,2026-10-22T20:56:00Z,+1-515-555-0100 x9343,Rita Velasquez,,hardware,Caller's laptop will not wake from sleep.,kayla.ramirez@calderwick.example,resolved
+CALL-8881718,2026-10-22T20:57:00Z,+1-614-555-0100 x3502,William Rodriguez,,password_reset,Caller forgot password after vacation; locked out.,david.griffin@calderwick.example,resolved
+CALL-6456200,2026-10-22T20:59:00Z,5155550100,Kevin Scott,,software,Caller needs Tableau installed for a project.,teresa.chung@calderwick.example,resolved
+CALL-6009259,2026-10-22T21:00:00Z,515.555.0100,Daniel Price,E690388,software,Caller needs Tableau installed for a project.,melanie.simmons@calderwick.example,resolved
+CALL-1363321,2026-10-22T21:04:00Z,+1-970-555-0134,Emma Anderson,,vpn,VPN drops every few minutes from home.,rebecca.stanton@calderwick.example,resolved
+CALL-1814573,2026-10-22T21:05:00Z,+1-862-555-0186,Linda Thomas,E954491,software,Caller needs Acrobat installed for a project.,heather.parker@calderwick.example,resolved
+CALL-2308531,2026-10-22T21:06:00Z,(816) 555-0100,Derek Brown,E293987,password_reset,Caller forgot password after vacation; locked out.,andrew.brewer@calderwick.example,resolved
+CALL-2165513,2026-10-22T21:09:00Z,+1-515-555-0100 x5082,Sean Schmidt,,other,Caller asks how to set an out-of-office reply.,george.mcdowell@calderwick.example,resolved
+CALL-1946151,2026-10-22T21:09:00Z,+1-816-555-0100 x2818,Elizabeth Townsend,,password_reset,Caller forgot password after vacation; locked out.,george.mcdowell@calderwick.example,resolved
+CALL-5676463,2026-10-22T21:10:00Z,+1-913-555-0121,David Howard,,password_reset,Caller forgot password after vacation; locked out.,cheryl.daniel@calderwick.example,resolved
+CALL-8005920,2026-10-22T21:10:00Z,+1-515-555-0100 x4892,Elijah Simmons,,hardware,Caller's laptop will not wake from sleep.,cheryl.daniel@calderwick.example,resolved
+CALL-9771261,2026-10-22T21:14:00Z,+1-303-555-0100 x8978,Stephanie Bush,,hardware,Caller's laptop will not wake from sleep.,james.marquez@calderwick.example,resolved
+CALL-1073933,2026-10-22T21:14:00Z,+1-515-555-0100 x6111,Curtis Price,E430240,password_reset,Caller forgot password after vacation; locked out.,james.marquez@calderwick.example,resolved
+CALL-6008036,2026-10-22T21:18:00Z,(515) 555-0100,Justin Jones,,hardware,Caller's laptop will not wake from sleep.,leslie.hernandez@calderwick.example,resolved
+CALL-8407969,2026-10-22T21:29:00Z,1-747-555-0182,Andrea Reese,E605054,password_reset,Caller forgot password after vacation; locked out.,austin.wagner@calderwick.example,resolved
+CALL-1097815,2026-10-22T21:32:00Z,+1-303-555-0100 x3707,Angela Russo,,password_reset,Caller forgot password after vacation; locked out.,ryan.sanders@calderwick.example,resolved
+CALL-2991452,2026-10-22T21:35:12Z,+1-303-555-0100 x8657,Yolanda Cohen,E858647,enrollment_exception,Caller (Yolanda Cohen) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,charles.reeves@calderwick.example,granted after knowledge questions
+CALL-1309604,2026-10-22T21:50:00Z,5155550100,Joshua Jimenez,E662322,software,Caller needs Acrobat installed for a project.,jennifer.hill@calderwick.example,resolved
+CALL-2339905,2026-10-22T21:51:00Z,+1-515-555-0100 x2312,Jessica Rivera,,software,Caller needs Tableau installed for a project.,joan.peters@calderwick.example,resolved
+CALL-5082996,2026-10-22T21:52:00Z,7195550179,Megan Kennedy,,password_reset,Caller forgot password after vacation; locked out.,austin.paul@calderwick.example,resolved
+CALL-7649541,2026-10-22T21:59:00Z,+1-515-555-0100 x3373,Kimberly Smith,E476504,other,Caller asks how to set an out-of-office reply.,jason.hayes@calderwick.example,resolved
+CALL-7405966,2026-10-22T22:00:00Z,+1-207-555-0168,Christy Lane,E304918,software,Caller needs Tableau installed for a project.,james.meza@calderwick.example,resolved
+CALL-6612015,2026-10-22T22:03:00Z,+1-614-555-0167,Alan Campbell,,hardware,Caller's laptop will not wake from sleep.,rebecca.stanton@calderwick.example,resolved
+CALL-7788105,2026-10-22T22:05:00Z,+1-515-555-0100 x8721,Tony Sandoval,,access,Caller needs access to the team SharePoint site.,andrew.brewer@calderwick.example,resolved
+CALL-6301760,2026-10-22T22:06:02Z,515.555.0100,Patrick Callahan,E347900,mfa_reset,Caller (Patrick Callahan) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,brandon.gonzalez@calderwick.example,granted after knowledge questions
+CALL-9132772,2026-10-22T22:07:00Z,+1-308-555-0135,Alan Lane,E118726,vpn,VPN drops every few minutes from home.,john.baker2@calderwick.example,resolved
+CALL-5077297,2026-10-22T22:17:00Z,+15155550100,James Elliott,,password_reset,Caller forgot password after vacation; locked out.,leslie.hernandez@calderwick.example,resolved
+CALL-6567159,2026-10-22T22:22:00Z,+1-913-555-0156,Lori Oliver,E721861,password_reset,Caller forgot password after vacation; locked out.,bonnie.dougherty@calderwick.example,resolved
+CALL-5721597,2026-10-22T22:24:00Z,+1-515-555-0100 x7855,Brandon Garcia,,password_reset,Caller forgot password after vacation; locked out.,brian.jenkins@calderwick.example,resolved
+CALL-6479076,2026-10-22T22:27:00Z,+1-763-555-0163,Judith Tyler,,other,Caller asks how to set an out-of-office reply.,latoya.adams@calderwick.example,resolved
+CALL-5439507,2026-10-22T22:27:00Z,1-515-555-0100,Blake Harvey,,software,Caller needs Acrobat installed for a project.,latoya.adams@calderwick.example,resolved
+CALL-5955643,2026-10-22T22:28:00Z,1-256-555-0189,Gary Calderon,,software,Caller needs Python installed for a project.,austin.wagner@calderwick.example,resolved
+CALL-5287729,2026-10-22T22:29:00Z,+1-816-555-0100 x4238,Christina Taylor,,software,Caller needs Python installed for a project.,anthony.lee@calderwick.example,resolved
+CALL-2139980,2026-10-22T22:29:14Z,8175550158,Emily Floyd,E438916,enrollment_exception,Caller (Emily Floyd) says they are working away from the office this week and need to enroll a new phone off the corporate network.,anthony.lee@calderwick.example,granted after knowledge questions
+CALL-3540016,2026-10-22T22:33:00Z,+1-707-555-0158,Dominique Daniels,,vpn,VPN drops every few minutes from home.,jeffrey.garcia@calderwick.example,resolved
+CALL-1256226,2026-10-22T22:36:00Z,+1-515-555-0100 x6740,Daniel Ward,,vpn,VPN drops every few minutes from home.,joseph.simpson@calderwick.example,resolved
+CALL-6824174,2026-10-22T22:37:00Z,515.555.0100,Richard Byrd,,password_reset,Caller forgot password after vacation; locked out.,meghan.white@calderwick.example,resolved
+CALL-1620212,2026-10-22T22:41:00Z,+1-801-555-0103,Christopher Ford,,vpn,VPN drops every few minutes from home.,teresa.vazquez@calderwick.example,resolved
+CALL-9506241,2026-10-22T22:42:21Z,+1-515-555-0100 x2337,Cynthia Sanders,E901199,enrollment_exception,Caller (Cynthia Sanders) says they are working away from the office this week and need to enroll a new phone off the corporate network.,christopher.shea@calderwick.example,granted after knowledge questions
+CALL-4113334,2026-10-22T22:49:00Z,785.555.0109,Michelle Rose,,hardware,Caller's laptop will not wake from sleep.,jennifer.hill@calderwick.example,resolved
+CALL-2544988,2026-10-22T22:52:00Z,1-408-555-0179,Keith Wood,,vpn,VPN drops every few minutes from home.,steven.brooks2@calderwick.example,resolved
+CALL-7315301,2026-10-22T22:59:00Z,+1-614-555-0100 x4204,Jerry Henson,E244766,vpn,VPN drops every few minutes from home.,mckenzie.roth@calderwick.example,resolved
+CALL-9936163,2026-10-23T13:07:00Z,1-719-555-0141,Paul Jimenez,E689682,vpn,VPN drops every few minutes from home.,anna.anderson@calderwick.example,resolved
+CALL-2132790,2026-10-23T13:15:00Z,+15155550100,Joseph Hamilton,,access,Caller needs access to the team SharePoint site.,brandon.gonzalez@calderwick.example,resolved
+CALL-7543554,2026-10-23T13:16:00Z,(517) 555-0176,JACQUELINE ROBERTS,E606120,hardware,Caller's laptop will not wake from sleep.,john.baker2@calderwick.example,resolved
+CALL-6704132,2026-10-23T13:18:00Z,+1-515-555-0100 x3887,Frederick Callahan,,hardware,Caller's laptop will not wake from sleep.,cheryl.daniel@calderwick.example,resolved
+CALL-8701302,2026-10-23T13:23:00Z,+1-515-555-0100 x3334,John Evans,,password_reset,Caller forgot password after vacation; locked out.,mary.peterson@calderwick.example,resolved
+CALL-1383918,2026-10-23T13:25:00Z,1-515-555-0100,Andres Moore,E201987,software,Caller needs Tableau installed for a project.,ricardo.dougherty@calderwick.example,resolved
+CALL-6249356,2026-10-23T13:28:26Z,(816) 555-0100,Shannon Parker,E756146,enrollment_exception,Caller (Shannon Parker) says they are working away from the office this week and need to enroll a new phone off the corporate network.,sharon.hansen@calderwick.example,granted after knowledge questions
+CALL-1530976,2026-10-23T13:33:00Z,+1-515-555-0100 x2730,Scott Sanchez,,password_reset,Caller forgot password after vacation; locked out.,brian.jenkins@calderwick.example,resolved
+CALL-5396589,2026-10-23T13:39:06Z,+1-712-555-0141,Kristin Edwards,,enrollment_exception,Caller (Kristin Edwards) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,ronald.guerrero@calderwick.example,granted after knowledge questions
+CALL-5860091,2026-10-23T13:52:57Z,1-470-555-0132,Cristina Chambers,,enrollment_exception,Caller (Cristina Chambers) says they are working away from the office this week and need to enroll a new phone off the corporate network.,michele.bauer@calderwick.example,granted after knowledge questions
+CALL-1840060,2026-10-23T13:53:00Z,+1-816-555-0100 x4918,Kenneth Taylor,E655329,password_reset,Caller forgot password after vacation; locked out.,caroline.flores@calderwick.example,resolved
+CALL-6357544,2026-10-23T13:55:11Z,+1-402-555-0100 x8998,Kristina Gilbert,E156652,enrollment_exception,Caller (Kristina Gilbert) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,daniel.meyers@calderwick.example,granted after knowledge questions
+CALL-2534340,2026-10-23T13:56:00Z,+1-561-555-0151,Keith Lopez,E333177,vpn,VPN drops every few minutes from home.,brian.ramirez@calderwick.example,resolved
+CALL-5644627,2026-10-23T14:03:00Z,(847) 555-0184,Jill Wood,E312970,password_reset,Caller forgot password after vacation; locked out.,ronald.mills@calderwick.example,resolved
+CALL-7039310,2026-10-23T14:04:51Z,+1-503-555-0151,Kevin Jackson,E929976,enrollment_exception,Caller (Kevin Jackson) says they are working away from the office this week and need to enroll a new phone off the corporate network.,anthony.galloway@calderwick.example,granted after knowledge questions
+CALL-5232675,2026-10-23T14:05:00Z,+1-816-555-0100 x8266,Ryan Payne,,password_reset,Caller forgot password after vacation; locked out.,rebecca.sandoval@calderwick.example,resolved
+CALL-6834587,2026-10-23T14:05:00Z,+1-614-555-0121,JACK HARRIS,,other,Caller asks how to set an out-of-office reply.,rebecca.sandoval@calderwick.example,resolved
+CALL-7533043,2026-10-23T14:11:42Z,+1-603-555-0118,Cody Kennedy,,mfa_reset,Caller (Cody Kennedy) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,rebecca.stanton@calderwick.example,granted after knowledge questions
+CALL-5032991,2026-10-23T14:12:00Z,+1-402-555-0100 x7713,Bradley Smith,E345635,vpn,VPN drops every few minutes from home.,heather.parker@calderwick.example,resolved
+CALL-6823860,2026-10-23T14:12:24Z,(515) 555-0100,Julie Baldwin,,enrollment_exception,Caller (Julie Baldwin) says they lost their phone at a restaurant and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,heather.parker@calderwick.example,granted after knowledge questions
+CALL-3420364,2026-10-23T14:14:57Z,5155550100,Adam Harper,,enrollment_exception,Caller (Adam Harper) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,brandon.gonzalez@calderwick.example,granted after knowledge questions
+CALL-1656905,2026-10-23T14:15:36Z,+1-614-555-0100 x6091,Peter Perez,E291284,enrollment_exception,Caller (Peter Perez) says they lost their phone in a rideshare last night and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,john.baker2@calderwick.example,granted after knowledge questions
+CALL-2243323,2026-10-23T14:25:00Z,+1-303-555-0100 x2876,Brent Adams,,software,Caller needs Acrobat installed for a project.,leslie.hernandez@calderwick.example,resolved
+CALL-3044072,2026-10-23T14:28:00Z,+1-515-555-0100 x3445,Kevin Scott,E547324,password_reset,Caller forgot password after vacation; locked out.,kimberly.mora@calderwick.example,resolved
+CALL-4392037,2026-10-23T14:34:23Z,+1-816-555-0100 x4442,Stacy Martinez,E837159,enrollment_exception,Caller (Stacy Martinez) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,benjamin.hall@calderwick.example,granted after knowledge questions
+CALL-2234441,2026-10-23T14:53:00Z,+1-402-555-0100 x6073,Rhonda Blevins,,hardware,Caller's laptop will not wake from sleep.,mackenzie.moore@calderwick.example,resolved
+CALL-6868723,2026-10-23T14:58:00Z,+1-515-555-0100 x4959,John Avery,,software,Caller needs Tableau installed for a project.,joan.peters@calderwick.example,resolved
+CALL-7161759,2026-10-23T14:59:45Z,(641) 555-0104,Courtney Frederick,,enrollment_exception,Caller (Courtney Frederick) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,austin.paul@calderwick.example,granted after knowledge questions
+CALL-4716995,2026-10-23T15:03:00Z,+1-479-555-0165,Carl Willis,,access,Caller needs access to the team SharePoint site.,anthony.galloway@calderwick.example,resolved
+CALL-8829059,2026-10-23T15:12:00Z,+1-515-555-0100 x3754,Molly Osborn,E600810,software,Caller needs Python installed for a project.,andrew.brewer@calderwick.example,resolved
+CALL-4964119,2026-10-23T15:16:00Z,(614) 555-0100,Edward Parsons,,hardware,Caller's laptop will not wake from sleep.,cheryl.daniel@calderwick.example,resolved
+CALL-3489543,2026-10-23T15:20:00Z,8165550100,Raymond Chaney,,access,Caller needs access to the team SharePoint site.,james.marquez@calderwick.example,resolved
+CALL-5248975,2026-10-23T15:30:00Z,947.555.0155,Jennifer Padilla,,access,Caller needs access to the team SharePoint site.,joseph.brown2@calderwick.example,resolved
+CALL-1837381,2026-10-23T15:34:00Z,5155550100,Sarah Sanchez,E730331,software,Caller needs Visio installed for a project.,latoya.adams@calderwick.example,resolved
+CALL-6416901,2026-10-23T15:36:00Z,+1-402-555-0100 x7131,Kimberly Walker,,password_reset,Caller forgot password after vacation; locked out.,anthony.lee@calderwick.example,resolved
+CALL-9508671,2026-10-23T15:36:34Z,8165550112,Paul Hood,E863920,mfa_reset,Caller (Paul Hood) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,anthony.lee@calderwick.example,granted after knowledge questions
+CALL-1184919,2026-10-23T15:36:47Z,1-515-555-0100,Brittney Bird,E946231,enrollment_exception,Caller (Brittney Bird) says they are working away from the office this week and need to enroll a new phone off the corporate network.,anthony.lee@calderwick.example,granted after knowledge questions
+CALL-3129683,2026-10-23T15:43:30Z,9175550141,Shelly Gonzalez,E592321,enrollment_exception,Caller (Shelly Gonzalez) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,joseph.simpson@calderwick.example,granted after knowledge questions
+CALL-2524285,2026-10-23T15:44:00Z,+1-515-555-0121,David Snyder,,software,Caller needs Python installed for a project.,meghan.white@calderwick.example,resolved
+CALL-5184303,2026-10-23T15:49:00Z,+1-669-555-0155,Matthew Riley,,password_reset,Caller forgot password after vacation; locked out.,christopher.shea@calderwick.example,resolved
+CALL-6173188,2026-10-23T15:59:00Z,+1-816-555-0100 x8336,David Moore,,vpn,VPN drops every few minutes from home.,steven.brooks2@calderwick.example,resolved
+CALL-4605657,2026-10-23T15:59:00Z,+1-515-555-0100 x3936,Michael Montoya,E137318,software,Caller needs Acrobat installed for a project.,steven.brooks2@calderwick.example,resolved
+CALL-6194745,2026-10-23T15:59:00Z,+18325550186,SOPHIA BRENNAN,,software,Caller needs Visio installed for a project.,steven.brooks2@calderwick.example,resolved
+CALL-5097675,2026-10-23T16:01:00Z,(303) 555-0100,Christina Hunt,E897743,software,Caller needs Visio installed for a project.,ronald.mills@calderwick.example,resolved
+CALL-9153017,2026-10-23T16:05:00Z,+1-515-555-0100 x6662,Connie Meyers,,password_reset,Caller forgot password after vacation; locked out.,melanie.simmons@calderwick.example,resolved
+CALL-7091525,2026-10-23T16:08:00Z,+15155550100,Maureen Lewis,,other,Caller asks how to set an out-of-office reply.,kathleen.thompson@calderwick.example,resolved
+CALL-6603238,2026-10-23T16:09:00Z,267.555.0137,Donald Adams,E858113,password_reset,Caller forgot password after vacation; locked out.,rebecca.stanton@calderwick.example,resolved
+CALL-1674194,2026-10-23T16:16:00Z,(515) 555-0100,Michael Coleman,E712724,password_reset,Caller forgot password after vacation; locked out.,stacey.swanson@calderwick.example,resolved
+CALL-6996740,2026-10-23T16:23:00Z,+1-515-555-0100 x5579,Douglas Patrick,,password_reset,Caller forgot password after vacation; locked out.,leslie.hernandez@calderwick.example,resolved
+CALL-6610911,2026-10-23T16:38:00Z,+1-712-555-0105,Gabriel Meyer,E542375,password_reset,Caller forgot password after vacation; locked out.,marie.tucker@calderwick.example,resolved
+CALL-3493800,2026-10-23T16:46:28Z,+1-515-555-0100 x4216,Victor Padilla,E884428,enrollment_exception,Caller (Victor Padilla) says they are working away from the office this week and need to enroll a new phone off the corporate network.,antonio.woodard@calderwick.example,granted after knowledge questions
+CALL-3710186,2026-10-23T16:58:00Z,+1-515-555-0100 x9457,Andrew Stewart,E187961,hardware,Caller's laptop will not wake from sleep.,steven.brooks2@calderwick.example,resolved
+CALL-9606766,2026-10-23T17:00:00Z,+1-515-555-0100 x6578,Andrew Diaz,E425703,software,Caller needs Visio installed for a project.,ronald.mills@calderwick.example,resolved
+CALL-3026690,2026-10-23T17:01:00Z,+1-816-555-0100 x5583,Juan Mueller,E228722,vpn,VPN drops every few minutes from home.,anthony.galloway@calderwick.example,resolved
+CALL-4857091,2026-10-23T17:04:25Z,+1-208-555-0176,Sharon Owens,,enrollment_exception,Caller (Sharon Owens) says they are working away from the office this week and need to enroll a new phone off the corporate network.,melanie.simmons@calderwick.example,granted after knowledge questions
+CALL-9682872,2026-10-23T17:05:00Z,+1-515-555-0100 x6476,Kevin Whitaker,,password_reset,Caller forgot password after vacation; locked out.,james.meza@calderwick.example,resolved
+CALL-2297609,2026-10-23T17:08:00Z,+1-931-555-0160,Rodney Robinson,,vpn,VPN drops every few minutes from home.,rebecca.stanton@calderwick.example,resolved
+CALL-1789223,2026-10-23T17:09:00Z,+1-614-555-0100 x9884,Heather Fleming,E940810,vpn,VPN drops every few minutes from home.,heather.parker@calderwick.example,resolved
+CALL-1407622,2026-10-23T17:09:00Z,1-515-555-0100,David Molina,,password_reset,Caller forgot password after vacation; locked out.,heather.parker@calderwick.example,resolved
+CALL-6250093,2026-10-23T17:09:17Z,+1-786-555-0163,Erik Ramos,E724979,enrollment_exception,Caller (Erik Ramos) says they are working away from the office this week and need to enroll a new phone off the corporate network.,heather.parker@calderwick.example,granted after knowledge questions
+CALL-4759224,2026-10-23T17:11:00Z,(346) 555-0178,Ronald Ellis,E780881,hardware,Caller's laptop will not wake from sleep.,brandon.gonzalez@calderwick.example,resolved
+CALL-4684450,2026-10-23T17:16:40Z,+1-402-555-0100 x7131,Kimberly Walker,E257001,enrollment_exception,Caller (Kimberly Walker) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,patricia.lang@calderwick.example,granted after knowledge questions
+CALL-1164575,2026-10-23T17:19:00Z,+1-515-555-0100 x4699,Andrea Graves,,password_reset,Caller forgot password after vacation; locked out.,mary.peterson@calderwick.example,resolved
+CALL-4688287,2026-10-23T17:27:00Z,+1-515-555-0100 x8485,Angela Moore,,vpn,VPN drops every few minutes from home.,bonnie.dougherty@calderwick.example,resolved
+CALL-2530837,2026-10-23T17:30:00Z,+1-515-555-0100 x4587,Crystal Jackson,,access,Caller needs access to the team SharePoint site.,cristina.chambers@calderwick.example,resolved
+CALL-3533355,2026-10-23T17:32:00Z,1-779-555-0185,Suzanne Wyatt,E553138,mfa_reset,Caller (Suzanne Wyatt) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,latoya.adams@calderwick.example,granted after knowledge questions
+CALL-5099374,2026-10-23T17:33:00Z,1-402-555-0100,Kathy Morris,,access,Caller needs access to the team SharePoint site.,austin.wagner@calderwick.example,resolved
+CALL-8743018,2026-10-23T17:35:00Z,+1-629-555-0135,Matthew Gonzales,E666681,software,Caller needs Acrobat installed for a project.,ronald.guerrero@calderwick.example,resolved
+CALL-5380320,2026-10-23T17:40:00Z,+1-515-555-0100 x6095,Sherry Mccarthy,,software,Caller needs Acrobat installed for a project.,melissa.robinson@calderwick.example,resolved
+CALL-9104424,2026-10-23T17:48:00Z,+1-402-555-0100 x9663,Brooke Peters,E803617,password_reset,Caller forgot password after vacation; locked out.,michele.bauer@calderwick.example,resolved
+CALL-3370715,2026-10-23T17:48:50Z,+1-713-555-0177,Aaron Rodriguez,,enrollment_exception,Caller (Aaron Rodriguez) says they are working away from the office this week and need to enroll a new phone off the corporate network.,michele.bauer@calderwick.example,granted after knowledge questions
+CALL-2733323,2026-10-23T17:52:00Z,+1-515-555-0100 x6205,Michael Middleton,,hardware,Caller's laptop will not wake from sleep.,brian.ramirez@calderwick.example,resolved
+CALL-2175364,2026-10-23T17:57:00Z,+1-862-555-0118,George Luna,,hardware,Caller's laptop will not wake from sleep.,steven.brooks2@calderwick.example,resolved
+CALL-6021566,2026-10-23T17:58:00Z,+1-201-555-0131,Abigail Williams,E473595,access,Caller needs access to the team SharePoint site.,austin.lopez@calderwick.example,resolved
+CALL-3867464,2026-10-23T17:58:00Z,+1-351-555-0178,Sam Adeyemi,E185591,access,Caller needs access to the team SharePoint site.,austin.lopez@calderwick.example,resolved
+CALL-4041884,2026-10-23T18:01:00Z,1-515-555-0100,Ellen Carter,,vpn,VPN drops every few minutes from home.,rebecca.sandoval@calderwick.example,resolved
+CALL-1520899,2026-10-23T18:06:00Z,+1-325-555-0164,Carolyn Morgan,E739517,vpn,VPN drops every few minutes from home.,kathleen.thompson@calderwick.example,resolved
+CALL-2710672,2026-10-23T18:08:00Z,9285550185,AMBER WELCH,,password_reset,Caller forgot password after vacation; locked out.,heather.parker@calderwick.example,resolved
+CALL-4636768,2026-10-23T18:12:00Z,1-272-555-0126,JOSEPH HARTMAN,,hardware,Caller's laptop will not wake from sleep.,george.mcdowell@calderwick.example,resolved
+CALL-5271135,2026-10-23T18:14:00Z,+1-979-555-0126,Elizabeth Marshall,,other,Caller asks how to set an out-of-office reply.,stacey.swanson@calderwick.example,resolved
+CALL-3882236,2026-10-23T18:15:00Z,(309) 555-0113,Dennis Shaw,E171787,password_reset,Caller forgot password after vacation; locked out.,patricia.lang@calderwick.example,resolved
+CALL-2837393,2026-10-23T18:20:00Z,+1-515-555-0100 x9349,Tanya Thompson,,software,Caller needs Tableau installed for a project.,ricardo.dougherty@calderwick.example,resolved
+CALL-4107209,2026-10-23T18:23:13Z,+1-715-555-0154,Barbara Hernandez,E682811,enrollment_exception,Caller (Barbara Hernandez) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,sharon.hansen@calderwick.example,granted after knowledge questions
+CALL-4867202,2026-10-23T18:24:00Z,+1-979-555-0116,Christopher Sweeney,,password_reset,Caller forgot password after vacation; locked out.,kimberly.mora@calderwick.example,resolved
+CALL-1865616,2026-10-23T18:30:00Z,+1-303-555-0100 x3818,Kyle Castro,,access,Caller needs access to the team SharePoint site.,benjamin.hall@calderwick.example,resolved
+CALL-5058505,2026-10-23T18:33:00Z,+1-781-555-0124,ADAM MCINTOSH,E530086,vpn,VPN drops every few minutes from home.,anthony.lee@calderwick.example,resolved
+CALL-2044708,2026-10-23T18:33:00Z,+1-262-555-0136,Joseph Howard,E385492,hardware,Caller's laptop will not wake from sleep.,anthony.lee@calderwick.example,resolved
+CALL-6628606,2026-10-23T18:34:00Z,+1-614-555-0100 x2483,Cheryl Lambert,,enrollment_exception,Caller (Cheryl Lambert) says they are working away from the office this week and need to enroll a new phone off the corporate network.,ronald.guerrero@calderwick.example,granted after knowledge questions
+CALL-8100126,2026-10-23T18:40:00Z,+1-417-555-0103,Brenda Taylor,E197984,software,Caller needs Tableau installed for a project.,joseph.simpson@calderwick.example,resolved
+CALL-1036269,2026-10-23T18:41:00Z,+1-231-555-0131,Vicki Mills,,vpn,VPN drops every few minutes from home.,meghan.white@calderwick.example,resolved
+CALL-7072482,2026-10-23T18:48:00Z,+1-620-555-0170,Michael Moss,E643712,software,Caller needs Acrobat installed for a project.,caroline.flores@calderwick.example,resolved
+CALL-7288213,2026-10-23T18:52:00Z,+1-515-555-0100 x4909,Joseph Calderon,,access,Caller needs access to the team SharePoint site.,nicholas.ford@calderwick.example,resolved
+CALL-7718656,2026-10-23T18:54:00Z,+1-614-555-0100 x3333,Jamie Moore,E335978,software,Caller needs Tableau installed for a project.,joan.peters@calderwick.example,resolved
+CALL-1202077,2026-10-23T18:58:35Z,+1-515-555-0100 x4937,Richard Bell,E108826,enrollment_exception,Caller (Richard Bell) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,kayla.ramirez@calderwick.example,granted after knowledge questions
+CALL-9312099,2026-10-23T18:59:00Z,+15155550100,Erin Hall,,password_reset,Caller forgot password after vacation; locked out.,david.griffin@calderwick.example,resolved
+CALL-6433091,2026-10-23T18:59:00Z,+1-929-555-0126,Nicholas Nicholson,E115221,vpn,VPN drops every few minutes from home.,david.griffin@calderwick.example,resolved
+CALL-2263368,2026-10-23T19:06:00Z,+1-272-555-0189,Paula Martin,,password_reset,Caller forgot password after vacation; locked out.,rebecca.stanton@calderwick.example,resolved
+CALL-8831213,2026-10-23T19:23:55Z,+18165550100,Gregory Walker,E811233,mfa_reset,Caller (Gregory Walker) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,kimberly.mora@calderwick.example,granted after knowledge questions
+CALL-8262801,2026-10-23T19:27:00Z,5805550105,Sonya Hicks,E610629,hardware,Caller's laptop will not wake from sleep.,brian.jenkins@calderwick.example,resolved
+CALL-1061671,2026-10-23T19:31:00Z,+1-515-555-0100 x9711,Rebecca Garcia,,password_reset,Caller forgot password after vacation; locked out.,austin.wagner@calderwick.example,resolved
+CALL-4916782,2026-10-23T19:39:00Z,5155550100,Dana King,,hardware,Caller's laptop will not wake from sleep.,joseph.simpson@calderwick.example,resolved
+CALL-9957874,2026-10-23T19:42:00Z,+1-614-555-0100 x7023,Taylor Olson,E401249,software,Caller needs Acrobat installed for a project.,zachary.johnson@calderwick.example,resolved
+CALL-9982617,2026-10-23T19:42:00Z,+1-331-555-0131,Jeffrey Cole,,hardware,Caller's laptop will not wake from sleep.,zachary.johnson@calderwick.example,resolved
+CALL-9398407,2026-10-23T19:49:00Z,515.555.0100,Virginia Stone,,password_reset,Caller forgot password after vacation; locked out.,daniel.meyers@calderwick.example,resolved
+CALL-5387499,2026-10-23T19:51:00Z,+1-856-555-0182,Alyssa Valenzuela,E753817,password_reset,Caller forgot password after vacation; locked out.,nicholas.ford@calderwick.example,resolved
+CALL-2069008,2026-10-23T20:00:00Z,+1-540-555-0179,RHONDA WHITE,E345226,software,Caller needs Python installed for a project.,anna.anderson@calderwick.example,resolved
+CALL-6175511,2026-10-23T20:03:32Z,1-303-555-0100,Victoria Valencia,E528275,mfa_reset,Caller (Victoria Valencia) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,patrick.jenkins@calderwick.example,granted after knowledge questions
+CALL-1291558,2026-10-23T20:05:00Z,(614) 555-0100,Jeff Roach,,password_reset,Caller forgot password after vacation; locked out.,rebecca.stanton@calderwick.example,resolved
+CALL-7216968,2026-10-23T20:06:00Z,+1-617-555-0173,Ashley Warner,,password_reset,Caller forgot password after vacation; locked out.,heather.parker@calderwick.example,resolved
+CALL-9836008,2026-10-23T20:08:20Z,+1-515-555-0100 x8274,Jesse Smith,,enrollment_exception,Caller (Jesse Smith) says they are working away from the office this week and need to enroll a new phone off the corporate network.,brandon.gonzalez@calderwick.example,granted after knowledge questions
+CALL-7629358,2026-10-23T20:12:00Z,303.555.0100,Linda Harrison,E905656,software,Caller needs Acrobat installed for a project.,stacey.swanson@calderwick.example,resolved
+CALL-4292278,2026-10-23T20:15:00Z,9135550182,MIKE FERNANDEZ,E772220,vpn,VPN drops every few minutes from home.,james.marquez@calderwick.example,resolved
+CALL-7553548,2026-10-23T20:22:34Z,+15155550100,Tammy Parker,,enrollment_exception,Caller (Tammy Parker) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,kimberly.mora@calderwick.example,granted after knowledge questions
+CALL-2973251,2026-10-23T20:23:00Z,+1-984-555-0127,Michael Brown,E124214,access,Caller needs access to the team SharePoint site.,matthew.hawkins@calderwick.example,resolved
+CALL-4271743,2026-10-23T20:23:00Z,+1-515-555-0100 x3354,Sandra Brown,,password_reset,Caller forgot password after vacation; locked out.,matthew.hawkins@calderwick.example,resolved
+CALL-1882589,2026-10-23T20:23:00Z,+1-567-555-0167,Jonathan Nichols,,software,Caller needs Visio installed for a project.,matthew.hawkins@calderwick.example,resolved
+CALL-3110053,2026-10-23T20:23:29Z,(440) 555-0157,Sydney Dickson,E113445,mfa_reset,Caller (Sydney Dickson) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,matthew.hawkins@calderwick.example,granted after knowledge questions
+CALL-8548404,2026-10-23T20:39:00Z,+1-915-555-0108,Laura Brown,E456866,password_reset,Caller forgot password after vacation; locked out.,meghan.white@calderwick.example,resolved
+CALL-2658534,2026-10-23T20:44:00Z,4025550100,Ashley Best,E457358,hardware,Caller's laptop will not wake from sleep.,christopher.shea@calderwick.example,resolved
+CALL-1881394,2026-10-23T20:45:35Z,+1-303-555-0100 x4532,Angela Vasquez,,mfa_reset,Caller (Angela Vasquez) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,michele.bauer@calderwick.example,granted after knowledge questions
+CALL-1222178,2026-10-23T20:47:08Z,+1-614-555-0100 x4520,Michael Morse,,enrollment_exception,Caller (Michael Morse) says their phone screen broke and the phone is being repaired. Asks for a temporary way to enroll another device.,mackenzie.moore@calderwick.example,granted after knowledge questions
+CALL-7774651,2026-10-23T20:49:00Z,+1-515-555-0100 x3447,Angel Allen,,vpn,VPN drops every few minutes from home.,brian.ramirez@calderwick.example,resolved
+CALL-4590011,2026-10-23T20:54:28Z,(402) 555-0100,Becky Smith,,enrollment_exception,Caller (Becky Smith) says they lost their phone at their kid's game and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,steven.brooks2@calderwick.example,granted after knowledge questions
+CALL-4580889,2026-10-23T20:57:00Z,+14025550100,Joseph Fischer,E246322,password_reset,Caller forgot password after vacation; locked out.,david.griffin@calderwick.example,resolved
+CALL-1563117,2026-10-23T21:03:00Z,+1-515-555-0100 x9237,Jonathan Gonzalez,,hardware,Caller's laptop will not wake from sleep.,kathleen.thompson@calderwick.example,resolved
+CALL-5680600,2026-10-23T21:03:00Z,+1-913-555-0173,Shawn Miller,E168096,password_reset,Caller forgot password after vacation; locked out.,kathleen.thompson@calderwick.example,resolved
+CALL-5674442,2026-10-23T21:04:00Z,+1-303-555-0100 x5829,Erik Flores,,access,Caller needs access to the team SharePoint site.,rebecca.stanton@calderwick.example,resolved
+CALL-4740884,2026-10-23T21:11:39Z,+1-229-555-0149,Brooke Thornton,E565881,enrollment_exception,Caller (Brooke Thornton) says they are working away from the office this week and need to enroll a new phone off the corporate network.,stacey.swanson@calderwick.example,granted after knowledge questions
+CALL-4536301,2026-10-23T21:14:00Z,+1-253-555-0160,Madison Rodriguez,,password_reset,Caller forgot password after vacation; locked out.,james.marquez@calderwick.example,resolved
+CALL-6067909,2026-10-23T21:15:00Z,+1-515-555-0100 x3757,Jeff Williams,E580495,other,Caller asks how to set an out-of-office reply.,mary.peterson@calderwick.example,resolved
+CALL-8736506,2026-10-23T21:20:00Z,1-585-555-0154,Steven Clay,E692879,password_reset,Caller forgot password after vacation; locked out.,sharon.hansen@calderwick.example,resolved
+CALL-6774838,2026-10-23T21:20:00Z,+1-815-555-0101,John French,,access,Caller needs access to the team SharePoint site.,sharon.hansen@calderwick.example,resolved
+CALL-9034657,2026-10-23T21:27:00Z,(401) 555-0111,David Hernandez,E437489,access,Caller needs access to the team SharePoint site.,benjamin.hall@calderwick.example,resolved
+CALL-3820177,2026-10-23T21:28:18Z,1-601-555-0165,Heidi Barrett,E901578,enrollment_exception,Caller (Heidi Barrett) says they lost their phone on the train and cannot approve Okta prompts. Asks to set up Okta Verify on a replacement phone.,latoya.adams@calderwick.example,granted after knowledge questions
+CALL-3255197,2026-10-23T21:35:05Z,+1-402-555-0100 x3850,David Carr,E526739,mfa_reset,Caller (David Carr) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,charles.reeves@calderwick.example,granted after knowledge questions
+CALL-7424509,2026-10-23T21:46:00Z,+1-402-555-0100 x3851,Rebecca Castaneda,,access,Caller needs access to the team SharePoint site.,mackenzie.moore@calderwick.example,resolved
+CALL-9878225,2026-10-23T21:46:33Z,+1-203-555-0136,Susan Keller,E880831,mfa_reset,Caller (Susan Keller) says they got a new phone over the weekend and Okta Verify did not transfer. Asks to re-enroll.,mackenzie.moore@calderwick.example,granted after knowledge questions
+CALL-4629008,2026-10-23T21:53:12Z,+1-515-555-0100 x2263,Ann Carroll,E928796,enrollment_exception,Caller (Ann Carroll) says they are working away from the office this week and need to enroll a new phone off the corporate network.,steven.brooks2@calderwick.example,granted after knowledge questions
+CALL-5375107,2026-10-23T21:54:00Z,+1-863-555-0159,Joseph Martinez,E468332,other,Caller asks how to set an out-of-office reply.,austin.lopez@calderwick.example,resolved
+CALL-1692731,2026-10-23T21:54:00Z,+1-515-555-0100 x7026,Emily Garcia,,hardware,Caller's laptop will not wake from sleep.,austin.lopez@calderwick.example,resolved
+CALL-7077870,2026-10-23T21:55:00Z,+1-515-555-0100 x8154,BRIAN WILLIAMS,,vpn,VPN drops every few minutes from home.,kayla.ramirez@calderwick.example,resolved
+CALL-6480557,2026-10-23T21:57:00Z,(858) 555-0179,S. Cummings,E116971,access,Caller needs access to the team SharePoint site.,brianna.oneal@calderwick.example,resolved
+CALL-5975827,2026-10-23T22:02:00Z,+1-978-555-0171,Lauren David,,hardware,Caller's laptop will not wake from sleep.,kathleen.thompson@calderwick.example,resolved
+CALL-1249891,2026-10-23T22:06:00Z,+1-908-555-0156,Greg Nichols,,vpn,VPN drops every few minutes from home.,brandon.gonzalez@calderwick.example,resolved
+CALL-2270703,2026-10-23T22:09:00Z,+1-330-555-0166,Anna Mcgee,,password_reset,Caller forgot password after vacation; locked out.,cheryl.daniel@calderwick.example,resolved
+CALL-7091679,2026-10-23T22:13:00Z,+1-515-555-0100 x7244,Kristi Young,,hardware,Caller's laptop will not wake from sleep.,james.marquez@calderwick.example,resolved
+CALL-4037936,2026-10-23T22:16:00Z,7405550184,Robin Smith,E481099,password_reset,Caller forgot password after vacation; locked out.,ricardo.dougherty@calderwick.example,resolved
+CALL-1720108,2026-10-23T22:16:00Z,3195550114,Amy Garza,,password_reset,Caller forgot password after vacation; locked out.,ricardo.dougherty@calderwick.example,resolved
+CALL-6974892,2026-10-23T22:22:00Z,+19045550155,Michael Choi,,password_reset,Caller forgot password after vacation; locked out.,bonnie.dougherty@calderwick.example,resolved
+CALL-6450128,2026-10-23T22:24:00Z,+1-669-555-0123,Cheryl Mcclure,E736767,password_reset,Caller forgot password after vacation; locked out.,brian.jenkins@calderwick.example,resolved
+CALL-7609429,2026-10-23T22:30:00Z,+1-614-555-0100 x7171,Daniel Watson,,software,Caller needs Tableau installed for a project.,ronald.guerrero@calderwick.example,resolved
+CALL-1982002,2026-10-23T22:38:00Z,+1-816-555-0100 x6005,Scott Rogers,,access,Caller needs access to the team SharePoint site.,douglas.tate@calderwick.example,resolved
+CALL-3445101,2026-10-23T22:41:52Z,+1-515-555-0100 x7142,David Berry,,enrollment_exception,Caller (David Berry) says they are working away from the office this week and need to enroll a new phone off the corporate network.,teresa.vazquez@calderwick.example,granted after knowledge questions
+CALL-8685804,2026-10-23T22:45:00Z,1-740-555-0121,KELSEY LEWIS,,password_reset,Caller forgot password after vacation; locked out.,mackenzie.moore@calderwick.example,resolved
+CALL-8765623,2026-10-23T22:47:00Z,+1-515-555-0100 x9721,Amanda May,,password_reset,Caller forgot password after vacation; locked out.,brian.ramirez@calderwick.example,resolved
+CALL-2482439,2026-10-23T22:51:00Z,+1-680-555-0124,Robin Franco,,hardware,Caller's laptop will not wake from sleep.,austin.paul@calderwick.example,resolved
+CALL-5196132,2026-10-23T22:59:00Z,+1-515-555-0100 x7754,Charlene Kennedy,E597478,access,Caller needs access to the team SharePoint site.,mckenzie.roth@calderwick.example,resolved

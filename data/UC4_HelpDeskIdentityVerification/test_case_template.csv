@@ -1,0 +1,2 @@
+case_id,description,input_ref,expected_outcome,expected_steps,notes
+TC-01,Describe the scenario in one line,file and row the case starts from,"flag or pass, plus what the agent should conclude",step names separated by ;,who set this and why

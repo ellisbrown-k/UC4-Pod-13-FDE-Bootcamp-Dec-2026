@@ -1,0 +1,1080 @@
+{
+  "CALL-8364282": {
+    "manager_employee_id": "E910731",
+    "manager_email": "molly.branch@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Charles told me about the phone."
+  },
+  "CALL-6357544": {
+    "manager_employee_id": "E491126",
+    "manager_email": "danielle.tucker@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Kristina told me about the phone."
+  },
+  "CALL-2803930": {
+    "manager_employee_id": "E219838",
+    "manager_email": "maxwell.costa@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Geoffrey told me about the phone."
+  },
+  "CALL-6707627": {
+    "manager_employee_id": "E181885",
+    "manager_email": "william.perez@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Christopher told me about the phone."
+  },
+  "CALL-6992555": {
+    "manager_employee_id": "E946346",
+    "manager_email": "maria.gonzalez@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Jeremiah told me about the phone."
+  },
+  "CALL-9344640": {
+    "manager_employee_id": "E390767",
+    "manager_email": "mark.harrell@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. David told me about the phone."
+  },
+  "CALL-6823860": {
+    "manager_employee_id": "E685430",
+    "manager_email": "elena.vasquez@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Julie told me about the phone."
+  },
+  "CALL-1170201": {
+    "manager_employee_id": "E951122",
+    "manager_email": "samuel.bentley@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Philip told me about the phone."
+  },
+  "CALL-3885111": {
+    "manager_employee_id": "E564568",
+    "manager_email": "connor.robbins@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Brent told me about the phone."
+  },
+  "CALL-3716475": {
+    "manager_employee_id": "E411447",
+    "manager_email": "kristin.edwards@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Cheyenne told me about the phone."
+  },
+  "CALL-7707562": {
+    "manager_employee_id": "E725096",
+    "manager_email": "beth.marsh@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Cynthia told me about the phone."
+  },
+  "CALL-3453190": {
+    "manager_employee_id": "E300519",
+    "manager_email": "douglas.parrish@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Christopher told me about the phone."
+  },
+  "CALL-9878225": {
+    "manager_employee_id": "E714877",
+    "manager_email": "jonathan.sloan@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Susan told me about the phone."
+  },
+  "CALL-2103996": {
+    "manager_employee_id": "E254517",
+    "manager_email": "anne.brown@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Carlos told me about the phone."
+  },
+  "CALL-3570579": {
+    "manager_employee_id": "E877810",
+    "manager_email": "candace.cole@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Larry told me about the phone."
+  },
+  "CALL-1184919": {
+    "manager_employee_id": "E265677",
+    "manager_email": "wendy.rose@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. Brittney told me about the phone."
+  },
+  "CALL-6158278": {
+    "manager_employee_id": "E809935",
+    "manager_email": "ashley.harris@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Alexis told me about the phone."
+  },
+  "CALL-1526139": {
+    "manager_employee_id": "E424701",
+    "manager_email": "amy.cortez@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Justin told me about the phone."
+  },
+  "CALL-1881394": {
+    "manager_employee_id": "E351027",
+    "manager_email": "matthew.rivera@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Angela told me about the phone."
+  },
+  "CALL-7261876": {
+    "manager_employee_id": "E163337",
+    "manager_email": "jennifer.johnson@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Eugene told me about the phone."
+  },
+  "CALL-9724457": {
+    "manager_employee_id": "E539128",
+    "manager_email": "david.mcdonald@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Nichole told me about the phone."
+  },
+  "CALL-2588304": {
+    "manager_employee_id": "E677167",
+    "manager_email": "stacy.donovan@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Noah told me about the phone."
+  },
+  "CALL-5230975": {
+    "manager_employee_id": "E340378",
+    "manager_email": "joseph.whitaker@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Jeff told me about the phone."
+  },
+  "CALL-6816288": {
+    "manager_employee_id": "E202362",
+    "manager_email": "jody.quinn@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Nancy told me about the phone."
+  },
+  "CALL-9836008": {
+    "manager_employee_id": "E856523",
+    "manager_email": "jennifer.booker@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Jesse told me about the phone."
+  },
+  "CALL-8096871": {
+    "manager_employee_id": "E923192",
+    "manager_email": "lisa.good@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Duane told me about the phone."
+  },
+  "CALL-3370715": {
+    "manager_employee_id": "E910731",
+    "manager_email": "molly.branch@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Aaron told me about the phone."
+  },
+  "CALL-6033324": {
+    "manager_employee_id": "E979271",
+    "manager_email": "gary.jackson@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Roger told me about the phone."
+  },
+  "CALL-4392037": {
+    "manager_employee_id": "E569552",
+    "manager_email": "cynthia.braun@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. Stacy told me about the phone."
+  },
+  "CALL-7553548": {
+    "manager_employee_id": "E271505",
+    "manager_email": "gregory.collins@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Tammy told me about the phone."
+  },
+  "CALL-3158467": {
+    "manager_employee_id": "E389974",
+    "manager_email": "chris.freeman@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Kyle told me about the phone."
+  },
+  "CALL-5051169": {
+    "manager_employee_id": "E586213",
+    "manager_email": "christina.maxwell@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. David told me about the phone."
+  },
+  "CALL-6628606": {
+    "manager_employee_id": "E281406",
+    "manager_email": "timothy.schultz@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Cheryl told me about the phone."
+  },
+  "CALL-7460205": {
+    "manager_employee_id": "E745636",
+    "manager_email": "brandon.odom@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. Rachael told me about the phone."
+  },
+  "CALL-7823164": {
+    "manager_employee_id": "E431717",
+    "manager_email": "mark.diaz2@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Michelle told me about the phone."
+  },
+  "CALL-7677212": {
+    "manager_employee_id": "E841761",
+    "manager_email": "shawn.mcclain@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Jo told me about the phone."
+  },
+  "CALL-6964316": {
+    "manager_employee_id": "E968702",
+    "manager_email": "christopher.black@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Sara told me about the phone."
+  },
+  "CALL-3129683": {
+    "manager_employee_id": "E192179",
+    "manager_email": "barbara.norman@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Shelly told me about the phone."
+  },
+  "CALL-9035725": {
+    "manager_employee_id": "E772399",
+    "manager_email": "jimmy.butler@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Timothy told me about the phone."
+  },
+  "CALL-3594066": {
+    "manager_employee_id": "E768696",
+    "manager_email": "aisha.okafor@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Sandra told me about the phone."
+  },
+  "CALL-5396589": {
+    "manager_employee_id": "E575024",
+    "manager_email": "david.hughes@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Kristin told me about the phone."
+  },
+  "CALL-4590011": {
+    "manager_employee_id": "E366887",
+    "manager_email": "charlotte.barrett@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Becky told me about the phone."
+  },
+  "CALL-5263824": {
+    "manager_employee_id": "E564999",
+    "manager_email": "antonio.morales@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Cameron told me about the phone."
+  },
+  "CALL-9508671": {
+    "manager_employee_id": "E197984",
+    "manager_email": "brenda.taylor@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Paul told me about the phone."
+  },
+  "CALL-5631592": {
+    "manager_employee_id": "E314960",
+    "manager_email": "harold.brandt@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Timothy told me about the phone."
+  },
+  "CALL-8512062": {
+    "manager_employee_id": "E594015",
+    "manager_email": "april.christian@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Teresa told me about the phone."
+  },
+  "CALL-6175511": {
+    "manager_employee_id": "E531403",
+    "manager_email": "jeffery.morgan@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Victoria told me about the phone."
+  },
+  "CALL-3820177": {
+    "manager_employee_id": "E799494",
+    "manager_email": "joshua.li@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Heidi told me about the phone."
+  },
+  "CALL-9199892": {
+    "manager_employee_id": "E143099",
+    "manager_email": "patricia.riley@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Stephanie told me about the phone."
+  },
+  "CALL-9506241": {
+    "manager_employee_id": "E558808",
+    "manager_email": "patricia.owens@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Cynthia told me about the phone."
+  },
+  "CALL-1404544": {
+    "manager_employee_id": "E648492",
+    "manager_email": "jacob.fisher@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Nicholas told me about the phone."
+  },
+  "CALL-6249356": {
+    "manager_employee_id": "E991392",
+    "manager_email": "kim.wilson@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Shannon told me about the phone."
+  },
+  "CALL-6418563": {
+    "manager_employee_id": "E722638",
+    "manager_email": "nicholas.hall@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Kevin told me about the phone."
+  },
+  "CALL-3977355": {
+    "manager_employee_id": "E314017",
+    "manager_email": "traci.cooke@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Patricia told me about the phone."
+  },
+  "CALL-5860091": {
+    "manager_employee_id": "E142471",
+    "manager_email": "luis.ortega@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Cristina told me about the phone."
+  },
+  "CALL-4130548": {
+    "manager_employee_id": "E582854",
+    "manager_email": "tammy.moyer@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Michael told me about the phone."
+  },
+  "CALL-3602361": {
+    "manager_employee_id": "E307496",
+    "manager_email": "grace.hollis@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Linda told me about the phone."
+  },
+  "CALL-5272238": {
+    "manager_employee_id": "E461886",
+    "manager_email": "daniel.robbins@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Kristen told me about the phone."
+  },
+  "CALL-2478150": {
+    "manager_employee_id": "E436112",
+    "manager_email": "elizabeth.diaz@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. Caleb told me about the phone."
+  },
+  "CALL-4684450": {
+    "manager_employee_id": "E572528",
+    "manager_email": "jeffrey.wood@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Kimberly told me about the phone."
+  },
+  "CALL-3298534": {
+    "manager_employee_id": "E693439",
+    "manager_email": "megan.mejia@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Janet told me about the phone."
+  },
+  "CALL-6250093": {
+    "manager_employee_id": "E543498",
+    "manager_email": "kenneth.rasmussen@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Erik told me about the phone."
+  },
+  "CALL-3195775": {
+    "manager_employee_id": "E927476",
+    "manager_email": "jeanette.long@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Pamela told me about the phone."
+  },
+  "CALL-1656905": {
+    "manager_employee_id": "E337721",
+    "manager_email": "marcus.ortiz@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Peter told me about the phone."
+  },
+  "CALL-9502970": {
+    "manager_employee_id": "E690996",
+    "manager_email": "paula.roberts@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. George told me about the phone."
+  },
+  "CALL-2991452": {
+    "manager_employee_id": "E929819",
+    "manager_email": "mariah.cervantes@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. Yolanda told me about the phone."
+  },
+  "CALL-3925085": {
+    "manager_employee_id": "E898425",
+    "manager_email": "meghan.mckay@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Stephanie told me about the phone."
+  },
+  "CALL-4316997": {
+    "manager_employee_id": "E337470",
+    "manager_email": "ann.maldonado@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. Katie told me about the phone."
+  },
+  "CALL-3496949": {
+    "manager_employee_id": "E488042",
+    "manager_email": "manuel.wells@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Bernard told me about the phone."
+  },
+  "CALL-3400078": {
+    "manager_employee_id": "E718730",
+    "manager_email": "erin.alexander@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. Michael told me about the phone."
+  },
+  "CALL-3967747": {
+    "manager_employee_id": "E348775",
+    "manager_email": "craig.nguyen@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Philip told me about the phone."
+  },
+  "CALL-4413886": {
+    "manager_employee_id": "E311596",
+    "manager_email": "angela.castaneda@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Christopher told me about the phone."
+  },
+  "CALL-7039310": {
+    "manager_employee_id": "E625252",
+    "manager_email": "carlos.miller@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Kevin told me about the phone."
+  },
+  "CALL-6063679": {
+    "manager_employee_id": "E305052",
+    "manager_email": "michael.williams2@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Christopher told me about the phone."
+  },
+  "CALL-9657669": {
+    "manager_employee_id": "E263940",
+    "manager_email": "jasmine.jones@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Eric told me about the phone."
+  },
+  "CALL-2659085": {
+    "manager_employee_id": "E909820",
+    "manager_email": "erika.moore@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Teresa told me about the phone."
+  },
+  "CALL-6301760": {
+    "manager_employee_id": "E807691",
+    "manager_email": "tanya.miranda@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Patrick told me about the phone."
+  },
+  "CALL-5344521": {
+    "manager_employee_id": "E585273",
+    "manager_email": "andrea.tapia@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Susan told me about the phone."
+  },
+  "CALL-3533355": {
+    "manager_employee_id": "E809935",
+    "manager_email": "ashley.harris@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Suzanne told me about the phone."
+  },
+  "CALL-4384420": {
+    "manager_employee_id": "E380149",
+    "manager_email": "wanda.mullen@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Judy told me about the phone."
+  },
+  "CALL-7615491": {
+    "manager_employee_id": "E579244",
+    "manager_email": "robert.williams@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Marie told me about the phone."
+  },
+  "CALL-7414104": {
+    "manager_employee_id": "E651998",
+    "manager_email": "randy.baird@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Renee told me about the phone."
+  },
+  "CALL-1110672": {
+    "manager_employee_id": "E877810",
+    "manager_email": "candace.cole@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Thomas told me about the phone."
+  },
+  "CALL-1735077": {
+    "manager_employee_id": "E765221",
+    "manager_email": "brianna.maxwell@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. James told me about the phone."
+  },
+  "CALL-3438913": {
+    "manager_employee_id": "E358024",
+    "manager_email": "kathleen.green@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Jason told me about the phone."
+  },
+  "CALL-6685433": {
+    "manager_employee_id": "E667001",
+    "manager_email": "todd.brown@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. John told me about the phone."
+  },
+  "CALL-1231153": {
+    "manager_employee_id": "E321757",
+    "manager_email": "james.moore@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Phillip told me about the phone."
+  },
+  "CALL-7161759": {
+    "manager_employee_id": "E377025",
+    "manager_email": "johnny.webb@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Courtney told me about the phone."
+  },
+  "CALL-4536475": {
+    "manager_employee_id": "E426269",
+    "manager_email": "stephanie.daniel@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. Jessica told me about the phone."
+  },
+  "CALL-5437309": {
+    "manager_employee_id": "E491126",
+    "manager_email": "danielle.tucker@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Linda told me about the phone."
+  },
+  "CALL-4194411": {
+    "manager_employee_id": "E927476",
+    "manager_email": "jeanette.long@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Tina told me about the phone."
+  },
+  "CALL-3420364": {
+    "manager_employee_id": "E524374",
+    "manager_email": "shelly.wright@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Adam told me about the phone."
+  },
+  "CALL-1079461": {
+    "manager_employee_id": "E718730",
+    "manager_email": "erin.alexander@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Amy told me about the phone."
+  },
+  "CALL-3445101": {
+    "manager_employee_id": "E289666",
+    "manager_email": "ian.hicks@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. David told me about the phone."
+  },
+  "CALL-1222178": {
+    "manager_employee_id": "E605033",
+    "manager_email": "rebecca.scott@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Michael told me about the phone."
+  },
+  "CALL-6719489": {
+    "manager_employee_id": "E256877",
+    "manager_email": "brandon.rivera@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Alexander told me about the phone."
+  },
+  "CALL-5693933": {
+    "manager_employee_id": "E202069",
+    "manager_email": "richard.matthews@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. David told me about the phone."
+  },
+  "CALL-6864330": {
+    "manager_employee_id": "E753154",
+    "manager_email": "kathleen.brown@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Jessica told me about the phone."
+  },
+  "CALL-7533043": {
+    "manager_employee_id": "E304976",
+    "manager_email": "deborah.hernandez@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Cody told me about the phone."
+  },
+  "CALL-3110053": {
+    "manager_employee_id": "E265452",
+    "manager_email": "clayton.martin@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Sydney told me about the phone."
+  },
+  "CALL-5877414": {
+    "manager_employee_id": "E138384",
+    "manager_email": "rita.bailey@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Jacob told me about the phone."
+  },
+  "CALL-3919643": {
+    "manager_employee_id": "E110635",
+    "manager_email": "david.craig@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Kyle told me about the phone."
+  },
+  "CALL-3250026": {
+    "manager_employee_id": "E519914",
+    "manager_email": "william.george@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Mark told me about the phone."
+  },
+  "CALL-2139980": {
+    "manager_employee_id": "E543498",
+    "manager_email": "kenneth.rasmussen@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Emily told me about the phone."
+  },
+  "CALL-8940129": {
+    "manager_employee_id": "E197393",
+    "manager_email": "erika.moore2@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Jesse told me about the phone."
+  },
+  "CALL-6016148": {
+    "manager_employee_id": "E486163",
+    "manager_email": "dennis.mcclain@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Douglas told me about the phone."
+  },
+  "CALL-3493800": {
+    "manager_employee_id": "E404387",
+    "manager_email": "jose.ramirez@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Victor told me about the phone."
+  },
+  "CALL-6661303": {
+    "manager_employee_id": "E312002",
+    "manager_email": "briana.fletcher@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. Shannon told me about the phone."
+  },
+  "CALL-5483867": {
+    "manager_employee_id": "E359033",
+    "manager_email": "jennifer.olson2@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Adam told me about the phone."
+  },
+  "CALL-3665323": {
+    "manager_employee_id": "E197984",
+    "manager_email": "brenda.taylor@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Stephanie told me about the phone."
+  },
+  "CALL-7915917": {
+    "manager_employee_id": "E880685",
+    "manager_email": "melanie.sanchez@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Cory told me about the phone."
+  },
+  "CALL-1857248": {
+    "manager_employee_id": "E795792",
+    "manager_email": "wendy.austin@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Kimberly told me about the phone."
+  },
+  "CALL-2718668": {
+    "manager_employee_id": "E533645",
+    "manager_email": "amy.mills@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Brian told me about the phone."
+  },
+  "CALL-1202077": {
+    "manager_employee_id": "E442798",
+    "manager_email": "christopher.smith6@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Richard told me about the phone."
+  },
+  "CALL-4107209": {
+    "manager_employee_id": "E522907",
+    "manager_email": "jimmy.rodriguez2@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Barbara told me about the phone."
+  },
+  "CALL-8759027": {
+    "manager_employee_id": "E778371",
+    "manager_email": "ruth.roberts@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Sean told me about the phone."
+  },
+  "CALL-6397151": {
+    "manager_employee_id": "E586213",
+    "manager_email": "christina.maxwell@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Tony told me about the phone."
+  },
+  "CALL-5233665": {
+    "manager_employee_id": "E196798",
+    "manager_email": "kevin.hernandez@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Rachel told me about the phone."
+  },
+  "CALL-7382572": {
+    "manager_employee_id": "E586213",
+    "manager_email": "christina.maxwell@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Jason told me about the phone."
+  },
+  "CALL-6055125": {
+    "manager_employee_id": "E448532",
+    "manager_email": "audrey.gonzalez@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Dana told me about the phone."
+  },
+  "CALL-9893259": {
+    "manager_employee_id": "E128863",
+    "manager_email": "shannon.parker2@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Kelly told me about the phone."
+  },
+  "CALL-4740884": {
+    "manager_employee_id": "E912910",
+    "manager_email": "benjamin.perez@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Brooke told me about the phone."
+  },
+  "CALL-2395789": {
+    "manager_employee_id": "E514519",
+    "manager_email": "robert.chen@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. April told me about the phone."
+  },
+  "CALL-3678540": {
+    "manager_employee_id": "E736066",
+    "manager_email": "sandra.brown@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Katelyn told me about the phone."
+  },
+  "CALL-9143600": {
+    "manager_employee_id": "E541973",
+    "manager_email": "brandon.simpson@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Christopher told me about the phone."
+  },
+  "CALL-1177285": {
+    "manager_employee_id": "E663313",
+    "manager_email": "lindsey.bond@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Kevin told me about the phone."
+  },
+  "CALL-7422672": {
+    "manager_employee_id": "E993588",
+    "manager_email": "juan.campbell@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Renee told me about the phone."
+  },
+  "CALL-4212954": {
+    "manager_employee_id": "E954837",
+    "manager_email": "bruce.proctor@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Brandon told me about the phone."
+  },
+  "CALL-8831213": {
+    "manager_employee_id": "E467192",
+    "manager_email": "erik.dixon@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. Gregory told me about the phone."
+  },
+  "CALL-4370328": {
+    "manager_employee_id": "E587047",
+    "manager_email": "nathaniel.acevedo@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Travis told me about the phone."
+  },
+  "CALL-3332709": {
+    "manager_employee_id": "E364667",
+    "manager_email": "adam.hughes@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Jonathan told me about the phone."
+  },
+  "CALL-6123256": {
+    "manager_employee_id": "E546269",
+    "manager_email": "matthew.miller4@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Leah told me about the phone."
+  },
+  "CALL-4872722": {
+    "manager_employee_id": "E427237",
+    "manager_email": "christina.ferguson2@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Paul told me about the phone."
+  },
+  "CALL-4857091": {
+    "manager_employee_id": "E379473",
+    "manager_email": "ronald.miles@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. Sharon told me about the phone."
+  },
+  "CALL-3346446": {
+    "manager_employee_id": "E300519",
+    "manager_email": "douglas.parrish@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 8,
+    "message": "Approved. John told me about the phone."
+  },
+  "CALL-3773033": {
+    "manager_employee_id": "E546269",
+    "manager_email": "matthew.miller4@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Approved. Jose told me about the phone."
+  },
+  "CALL-4098641": {
+    "manager_employee_id": "E660219",
+    "manager_email": "hannah.thompson@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 5,
+    "message": "Approved. Amanda told me about the phone."
+  },
+  "CALL-2773056": {
+    "manager_employee_id": "E272223",
+    "manager_email": "leslie.lamb@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Jason told me about the phone."
+  },
+  "CALL-8754541": {
+    "manager_employee_id": "E847532",
+    "manager_email": "jessica.roberts@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Allison told me about the phone."
+  },
+  "CALL-4629008": {
+    "manager_employee_id": "E821257",
+    "manager_email": "michael.turner@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Ann told me about the phone."
+  },
+  "CALL-5082960": {
+    "manager_employee_id": "E872382",
+    "manager_email": "bradley.morales@calderwick.example",
+    "response": "deny",
+    "response_after_minutes": 14,
+    "message": "I don't know anything about a new phone. Marta left at 5."
+  },
+  "CALL-6231730": {
+    "manager_employee_id": "E771261",
+    "manager_email": "mario.lee@calderwick.example",
+    "response": "deny",
+    "response_after_minutes": 5,
+    "message": "They're sitting at their desk. Nothing is wrong with their phone."
+  },
+  "CALL-3580712": {
+    "manager_employee_id": "E410962",
+    "manager_email": "sabrina.morton@calderwick.example",
+    "response": "auto_reply_out_of_office",
+    "response_after_minutes": 0,
+    "message": "I am out of the office 17 to 25 October with no access to email. For urgent matters contact my director."
+  },
+  "CALL-3286857": {
+    "manager_employee_id": "E551098",
+    "manager_email": "dylan.donovan@calderwick.example",
+    "response": "deny",
+    "response_after_minutes": 7,
+    "message": "Not aware of any phone issue."
+  },
+  "CALL-7414170": {
+    "manager_employee_id": "E845389",
+    "manager_email": "daniel.flowers@calderwick.example",
+    "response": "deny",
+    "response_after_minutes": 4,
+    "message": "They're in the office today."
+  },
+  "CALL-1273833": {
+    "manager_employee_id": "E663313",
+    "manager_email": "lindsey.bond@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. John told me about the phone."
+  },
+  "CALL-1385626": {
+    "manager_employee_id": "E940254",
+    "manager_email": "lisa.chavez@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Yes, Kim is flying back from a site visit today. Approved."
+  },
+  "CALL-5916830": {
+    "manager_employee_id": "E442878",
+    "manager_email": "jonathan.williams@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. Connor told me about the phone."
+  },
+  "CALL-7242455": {
+    "manager_employee_id": "E648360",
+    "manager_email": "michael.pittman@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 4,
+    "message": "Approved. Kyle told me about the phone."
+  },
+  "CALL-9089574": {
+    "manager_employee_id": "E989505",
+    "manager_email": "andrew.banks@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 2,
+    "message": "Approved. Stephanie told me about the phone."
+  },
+  "CALL-3255197": {
+    "manager_employee_id": "E753154",
+    "manager_email": "kathleen.brown@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 9,
+    "message": "Approved. David told me about the phone."
+  },
+  "CALL-4452235": {
+    "manager_employee_id": "E693439",
+    "manager_email": "megan.mejia@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 6,
+    "message": "Fine by me if the help desk has verified them."
+  },
+  "CALL-7654683": {
+    "manager_employee_id": "E311596",
+    "manager_email": "angela.castaneda@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 3,
+    "message": "Approved. Warren told me about the phone."
+  },
+  "CALL-2766786": {
+    "manager_employee_id": "E533502",
+    "manager_email": "raymond.davis@calderwick.example",
+    "response": "approve",
+    "response_after_minutes": 7,
+    "message": "Approved. Michelle told me about the phone."
+  }
+}

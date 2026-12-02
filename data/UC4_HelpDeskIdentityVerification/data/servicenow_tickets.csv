@@ -1,0 +1,805 @@
+number,call_id,opened_at,caller_as_entered,short_description,category,state,assigned_to,close_notes,resolved_at
+INC3813116,CALL-8364776,2026-10-19T13:00:00Z,Reginald Calhoun,Software,General,Resolved,brianna.oneal@calderwick.example,resolved,2026-10-19T13:23:00Z
+INC2135756,CALL-7382572,2026-10-19T13:03:20Z,Jason Mendoza,MFA enrollment exception,Identity,Resolved,mckenzie.roth@calderwick.example,granted after knowledge questions,2026-10-19T13:17:20Z
+INC2530537,CALL-4481552,2026-10-19T13:08:00Z,Michelle David,Access,General,Resolved,melanie.simmons@calderwick.example,resolved,2026-10-19T13:29:00Z
+INC6560529,CALL-1952596,2026-10-19T13:09:00Z,Christopher Little,Password Reset,General,Resolved,james.meza@calderwick.example,resolved,2026-10-19T13:15:00Z
+INC1284695,CALL-4764132,2026-10-19T13:12:00Z,Amy Wright,Access,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-19T13:19:00Z
+INC6615153,CALL-8658633,2026-10-19T13:22:00Z,Julie Park,Password Reset,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-19T13:36:00Z
+INC5974695,CALL-8450941,2026-10-19T13:22:00Z,Jennifer Clark,Hardware,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-19T13:29:00Z
+INC8231608,CALL-8667439,2026-10-19T13:23:00Z,Sarah White,Vpn,General,Resolved,mary.peterson@calderwick.example,resolved,2026-10-19T13:30:00Z
+INC2236128,CALL-7078545,2026-10-19T13:35:00Z,Kelly Burnett,Software,General,Resolved,benjamin.hall@calderwick.example,resolved,2026-10-19T13:51:00Z
+INC3380158,CALL-8051519,2026-10-19T13:40:00Z,Shane Jones,Software,General,Resolved,ryan.sanders@calderwick.example,resolved,2026-10-19T13:46:00Z
+INC6328044,CALL-5233665,2026-10-19T13:44:10Z,Rachel Ruiz,MFA enrollment exception,Identity,Resolved,melissa.robinson@calderwick.example,granted after knowledge questions,2026-10-19T14:09:10Z
+INC8634021,CALL-1966501,2026-10-19T13:55:00Z,Michelle Salazar,Vpn,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-19T14:18:00Z
+INC1217226,CALL-9339014,2026-10-19T14:00:00Z,Barry King,Other,General,Resolved,teresa.chung@calderwick.example,resolved,2026-10-19T14:12:00Z
+INC3990834,CALL-5263824,2026-10-19T14:01:28Z,Cameron Brown,MFA enrollment exception,Identity,Resolved,jason.hayes@calderwick.example,granted after knowledge questions,2026-10-19T14:19:28Z
+INC7081392,CALL-1590618,2026-10-19T14:05:00Z,Jessica Leon,Software,General,Resolved,rebecca.sandoval@calderwick.example,resolved,2026-10-19T14:17:00Z
+INC2755274,CALL-3438913,2026-10-19T14:18:59Z,Jason Hernandez,MFA enrollment exception,Identity,Resolved,stacey.swanson@calderwick.example,granted after knowledge questions,2026-10-19T14:25:59Z
+INC2623691,CALL-1177285,2026-10-19T14:51:32Z,Kevin Bailey,MFA enrollment exception,Identity,Resolved,michele.bauer@calderwick.example,granted after knowledge questions,2026-10-19T15:12:32Z
+INC4448330,CALL-1001201,2026-10-19T15:11:00Z,David Hernandez,Hardware,General,Resolved,heather.parker@calderwick.example,resolved,2026-10-19T15:19:00Z
+INC2668219,CALL-5891793,2026-10-19T15:16:00Z,Kevin Johnson,Password Reset,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-19T15:33:00Z
+INC6402907,CALL-9671300,2026-10-19T15:17:00Z,Annette Gordon,Vpn,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-19T15:34:00Z
+INC4272485,CALL-5449178,2026-10-19T15:18:00Z,Angela Ruiz,Vpn,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-19T15:31:00Z
+INC8688130,CALL-9297748,2026-10-19T15:21:00Z,Cynthia Savage,Password Reset,General,Resolved,mary.peterson@calderwick.example,resolved,2026-10-19T15:41:00Z
+INC2917969,CALL-8984267,2026-10-19T15:24:00Z,Beverly Palmer,Hardware,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-19T15:36:00Z
+INC9848859,CALL-2685046,2026-10-19T15:29:00Z,Zachary Gibbs,Password Reset,General,Resolved,bonnie.dougherty@calderwick.example,resolved,2026-10-19T15:42:00Z
+INC6020445,CALL-7707562,2026-10-19T15:39:41Z,Cynthia Smith,MFA enrollment exception,Identity,Resolved,marie.tucker@calderwick.example,granted after knowledge questions,2026-10-19T15:58:41Z
+INC6045141,CALL-8096871,2026-10-19T15:39:56Z,Duane Mckee,MFA reset,Identity,Resolved,marie.tucker@calderwick.example,granted after knowledge questions,2026-10-19T15:46:56Z
+INC9296411,CALL-5184268,2026-10-19T15:42:00Z,Christina Bennett,Vpn,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-19T15:52:00Z
+INC9722316,CALL-5012507,2026-10-19T15:45:00Z,William Gomez,Password Reset,General,Resolved,douglas.tate@calderwick.example,resolved,2026-10-19T16:00:00Z
+INC2865028,CALL-4934890,2026-10-19T15:46:00Z,Maurice Price,Hardware,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-19T16:05:00Z
+INC8630875,CALL-3489595,2026-10-19T15:50:00Z,Mason Scott,Software,General,Resolved,michele.bauer@calderwick.example,resolved,2026-10-19T16:12:00Z
+INC5534504,CALL-6238926,2026-10-19T15:50:00Z,Maria Howard,Password Reset,General,Resolved,michele.bauer@calderwick.example,resolved,2026-10-19T16:08:00Z
+INC4680029,CALL-6844614,2026-10-19T15:51:00Z,Matthew Bennett,Vpn,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-19T16:03:00Z
+INC8372805,CALL-7218302,2026-10-19T15:53:00Z,Joshua Cortez,Software,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-19T16:11:00Z
+INC9337767,CALL-2495492,2026-10-19T15:53:00Z,Scott Gates,Password Reset,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-19T16:11:00Z
+INC9656374,CALL-1679369,2026-10-19T15:53:00Z,Dustin Berry,Password Reset,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-19T16:11:00Z
+INC7912368,CALL-9485791,2026-10-19T15:54:00Z,William Cooper,Password Reset,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-19T16:01:00Z
+INC4495751,CALL-7406429,2026-10-19T15:58:00Z,Carmen Adams,Software,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-19T16:19:00Z
+INC3934503,CALL-5868838,2026-10-19T15:58:00Z,Richard Bell,Access,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-19T16:15:00Z
+INC2743340,CALL-4115320,2026-10-19T16:02:00Z,Kathy Quinn,Password Reset,General,Resolved,anthony.galloway@calderwick.example,resolved,2026-10-19T16:09:00Z
+INC8785095,CALL-4617995,2026-10-19T16:02:00Z,Jason Nelson,Other,General,Resolved,anthony.galloway@calderwick.example,resolved,2026-10-19T16:23:00Z
+INC1400607,CALL-5849822,2026-10-19T16:06:00Z,Shane Gutierrez,Vpn,General,Resolved,james.meza@calderwick.example,resolved,2026-10-19T16:25:00Z
+INC8008608,CALL-5610114,2026-10-19T16:06:00Z,Cynthia Peters,Access,General,Resolved,james.meza@calderwick.example,resolved,2026-10-19T16:19:00Z
+INC6469533,CALL-2653592,2026-10-19T16:07:00Z,Lori Hughes,Hardware,General,Resolved,patrick.jenkins@calderwick.example,resolved,2026-10-19T16:17:00Z
+INC5357431,CALL-8081238,2026-10-19T16:08:00Z,Sarah Jenkins,Software,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-19T16:28:00Z
+INC1490702,CALL-6811794,2026-10-19T16:11:00Z,Danielle Garcia,Access,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-19T16:36:00Z
+INC5345278,CALL-7032844,2026-10-19T16:15:00Z,Gerald Malone,Hardware,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-19T16:27:00Z
+INC3422847,CALL-1857248,2026-10-19T16:26:03Z,Kimberly Johnson,MFA reset,Identity,Resolved,kimberly.mora@calderwick.example,granted after knowledge questions,2026-10-19T16:32:03Z
+INC8739400,CALL-7133082,2026-10-19T16:29:00Z,Susan Hobbs,Software,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-19T16:54:00Z
+INC9995072,CALL-6617496,2026-10-19T16:29:00Z,Kayla Smith,Vpn,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-19T16:47:00Z
+INC5348030,CALL-1532053,2026-10-19T16:34:00Z,Courtney Morgan,Software,General,Resolved,austin.wagner@calderwick.example,resolved,2026-10-19T16:49:00Z
+INC8348782,CALL-2236247,2026-10-19T16:36:00Z,Kenneth Diaz,Access,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-19T17:01:00Z
+INC8479482,CALL-1957783,2026-10-19T16:39:00Z,Lisa Harper,Software,General,Resolved,jeffrey.garcia@calderwick.example,resolved,2026-10-19T17:00:00Z
+INC9941139,CALL-1223704,2026-10-19T16:45:00Z,Gary Rogers,Password Reset,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-19T16:55:00Z
+INC4498236,CALL-5279905,2026-10-19T16:45:00Z,Amanda Rivera,Vpn,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-19T16:57:00Z
+INC2645205,CALL-5969188,2026-10-19T16:50:00Z,Luis Ortega,Password Reset,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-19T17:02:00Z
+INC3556963,CALL-6370229,2026-10-19T16:52:00Z,Andrew Lopez,Hardware,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-19T17:06:00Z
+INC6455402,CALL-6502822,2026-10-19T16:55:00Z,Aaron Kramer,Software,General,Resolved,jennifer.hill@calderwick.example,resolved,2026-10-19T17:13:00Z
+INC8269985,CALL-5397334,2026-10-19T16:58:00Z,Kimberly Robertson,Hardware,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-19T17:13:00Z
+INC3567645,CALL-1997585,2026-10-19T16:59:00Z,Jonathan Stewart,Password Reset,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-19T17:17:00Z
+INC1449910,CALL-3836819,2026-10-19T17:01:00Z,Patricia Jones,Vpn,General,Resolved,anthony.galloway@calderwick.example,resolved,2026-10-19T17:24:00Z
+INC4451539,CALL-1323919,2026-10-19T17:07:00Z,Gary Peterson,Password Reset,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-19T17:29:00Z
+INC8072972,CALL-8585575,2026-10-19T17:09:00Z,Kenneth Smith,Vpn,General,Resolved,heather.parker@calderwick.example,resolved,2026-10-19T17:24:00Z
+INC7796803,CALL-3195775,2026-10-19T17:13:49Z,Pamela Taylor,MFA enrollment exception,Identity,Resolved,george.mcdowell@calderwick.example,granted after knowledge questions,2026-10-19T17:19:49Z
+INC9757360,CALL-1335814,2026-10-19T17:14:00Z,Amber Williams,Access,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-19T17:30:00Z
+INC6625728,CALL-6883719,2026-10-19T17:22:00Z,Antonio Hodges,Software,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-19T17:41:00Z
+INC9218467,CALL-4536475,2026-10-19T17:31:05Z,Jessica Maldonado,MFA enrollment exception,Identity,Resolved,benjamin.hall@calderwick.example,granted after knowledge questions,2026-10-19T17:55:05Z
+INC4884141,CALL-9923791,2026-10-19T17:39:00Z,Susan Stafford,Other,General,Resolved,charles.reeves@calderwick.example,resolved,2026-10-19T17:56:00Z
+INC1266529,CALL-5564847,2026-10-19T17:43:00Z,Brandon Pham,Password Reset,General,Resolved,douglas.tate@calderwick.example,resolved,2026-10-19T17:56:00Z
+INC3576573,CALL-5436137,2026-10-19T17:54:00Z,Sandra Yang,Password Reset,General,Resolved,jennifer.hill@calderwick.example,resolved,2026-10-19T18:17:00Z
+INC8174658,CALL-7694619,2026-10-19T17:56:00Z,Steven Johnson,Password Reset,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-19T18:11:00Z
+INC2026576,CALL-4156815,2026-10-19T18:21:00Z,Erika Smith,Password Reset,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-19T18:35:00Z
+INC6504500,CALL-7293035,2026-10-19T18:21:00Z,Barbara Randolph,Access,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-19T18:27:00Z
+INC9208545,CALL-4370328,2026-10-19T18:25:11Z,Travis Salazar,MFA enrollment exception,Identity,Resolved,matthew.hawkins@calderwick.example,granted after knowledge questions,2026-10-19T18:32:11Z
+INC8037166,CALL-9113045,2026-10-19T18:26:00Z,Parker Johnston,Vpn,General,Resolved,bonnie.dougherty@calderwick.example,resolved,2026-10-19T18:35:00Z
+INC7381446,CALL-3424952,2026-10-19T18:30:00Z,Jeffrey Ali,Hardware,General,Resolved,benjamin.hall@calderwick.example,resolved,2026-10-19T18:40:00Z
+INC4706748,CALL-6551206,2026-10-19T18:32:00Z,Samuel Hansen,Access,General,Resolved,austin.wagner@calderwick.example,resolved,2026-10-19T18:43:00Z
+INC1227903,CALL-8846672,2026-10-19T18:35:00Z,Cameron Poole,Password Reset,General,Resolved,ryan.sanders@calderwick.example,resolved,2026-10-19T18:45:00Z
+INC8130908,CALL-4856858,2026-10-19T18:36:00Z,David Leon,Software,General,Resolved,marie.tucker@calderwick.example,resolved,2026-10-19T18:59:00Z
+INC2135006,CALL-8605495,2026-10-19T18:38:00Z,Ashley Jenkins,Hardware,General,Resolved,charles.reeves@calderwick.example,resolved,2026-10-19T18:55:00Z
+INC3072977,CALL-6933361,2026-10-19T18:41:00Z,Veronica Ortiz,Other,General,Resolved,meghan.white@calderwick.example,resolved,2026-10-19T18:50:00Z
+INC1045160,CALL-3967747,2026-10-19T18:45:13Z,Philip Huffman,MFA enrollment exception,Identity,Resolved,teresa.vazquez@calderwick.example,granted after knowledge questions,2026-10-19T19:05:13Z
+INC3342468,CALL-7873072,2026-10-19T18:47:00Z,James Gutierrez,Software,General,Resolved,michele.bauer@calderwick.example,resolved,2026-10-19T19:12:00Z
+INC2798684,CALL-4116063,2026-10-19T18:57:00Z,Michael Hamilton,Other,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-19T19:14:00Z
+INC2459480,CALL-3800216,2026-10-19T18:57:00Z,Suzanne Sanchez,Password Reset,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-19T19:07:00Z
+INC6950835,CALL-4765809,2026-10-19T18:58:00Z,Alexander Hood,Password Reset,General,Resolved,kayla.ramirez@calderwick.example,resolved,2026-10-19T19:14:00Z
+INC3513972,CALL-4490670,2026-10-19T18:59:00Z,Dennis Mcclain,Password Reset,General,Resolved,david.griffin@calderwick.example,resolved,2026-10-19T19:08:00Z
+INC4421840,CALL-4479063,2026-10-19T19:00:00Z,Willie Smith,Access,General,Resolved,rebecca.sandoval@calderwick.example,resolved,2026-10-19T19:24:00Z
+INC3178356,CALL-8749262,2026-10-19T19:05:00Z,Pamela Jennings,Access,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-19T19:30:00Z
+INC6783884,CALL-8759027,2026-10-19T19:06:27Z,Sean Scott,MFA enrollment exception,Identity,Resolved,rebecca.stanton@calderwick.example,granted after knowledge questions,2026-10-19T19:12:27Z
+INC4932870,CALL-3981883,2026-10-19T19:10:00Z,William Le,Software,General,Resolved,john.baker2@calderwick.example,resolved,2026-10-19T19:29:00Z
+INC3497512,CALL-1104725,2026-10-19T19:14:00Z,David Valdez,Software,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-19T19:23:00Z
+INC1823209,CALL-6969852,2026-10-19T19:14:00Z,Jessica Henderson,Access,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-19T19:32:00Z
+INC8111139,CALL-8188797,2026-10-19T19:17:00Z,Thomas Kelly,Password Reset,General,Resolved,mary.peterson@calderwick.example,resolved,2026-10-19T19:32:00Z
+INC3123664,CALL-2103996,2026-10-19T19:20:33Z,Carlos Foster,MFA enrollment exception,Identity,Resolved,leslie.hernandez@calderwick.example,granted after knowledge questions,2026-10-19T19:41:33Z
+INC5081760,CALL-3488453,2026-10-19T19:22:00Z,Katherine Ballard,Other,General,Resolved,sharon.hansen@calderwick.example,resolved,2026-10-19T19:28:00Z
+INC3815640,CALL-8961598,2026-10-19T19:26:00Z,Daniel Finley,Access,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-19T19:48:00Z
+INC7248143,CALL-6658516,2026-10-19T19:28:00Z,Lisa Fletcher,Password Reset,General,Resolved,cristina.chambers@calderwick.example,resolved,2026-10-19T19:43:00Z
+INC2984189,CALL-4491179,2026-10-19T19:30:00Z,Ronald Mills,Software,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-19T19:46:00Z
+INC1148279,CALL-5920567,2026-10-19T19:33:00Z,Erika Mcclain,Password Reset,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-19T19:52:00Z
+INC3017316,CALL-1183795,2026-10-19T19:39:00Z,Gordon Jenkins,Software,General,Resolved,joseph.simpson@calderwick.example,resolved,2026-10-19T19:54:00Z
+INC5353404,CALL-2725002,2026-10-19T19:43:00Z,Robert Martinez,Hardware,General,Resolved,antonio.woodard@calderwick.example,resolved,2026-10-19T19:58:00Z
+INC7672393,CALL-9927312,2026-10-19T19:48:00Z,Alex Thomas,Software,General,Resolved,mackenzie.moore@calderwick.example,resolved,2026-10-19T20:01:00Z
+INC7951668,CALL-1179554,2026-10-19T19:50:00Z,Luis Ortega,Password Reset,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-19T19:56:00Z
+INC4351219,CALL-5105717,2026-10-19T19:53:00Z,Mallory Marks,Software,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-19T20:02:00Z
+INC6998505,CALL-5619050,2026-10-19T19:54:00Z,Lisa Montoya,Password Reset,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-19T20:09:00Z
+INC1079594,CALL-3286857,2026-10-19T19:56:33Z,Clarence Mcclure,MFA reset,Identity,Closed,austin.lopez@calderwick.example,escalated to IAM,
+INC1738524,CALL-7261876,2026-10-19T20:01:21Z,Eugene Morgan,MFA enrollment exception,Identity,Resolved,melanie.simmons@calderwick.example,granted after knowledge questions,2026-10-19T20:24:21Z
+INC4968261,CALL-9624310,2026-10-19T20:03:00Z,Kelsey Gilbert,Software,General,Resolved,patrick.jenkins@calderwick.example,resolved,2026-10-19T20:12:00Z
+INC2450801,CALL-4490762,2026-10-19T20:04:00Z,Shaun Cooper,Software,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-19T20:19:00Z
+INC8799910,CALL-6055125,2026-10-19T20:05:12Z,Dana Johnson,MFA enrollment exception,Identity,Resolved,rebecca.stanton@calderwick.example,granted after knowledge questions,2026-10-19T20:12:12Z
+INC4907848,CALL-2193053,2026-10-19T20:10:00Z,Christopher Taylor,Vpn,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-19T20:31:00Z
+INC8668029,CALL-4058348,2026-10-19T20:26:00Z,Matthew Doyle,Password Reset,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-19T20:47:00Z
+INC1832352,CALL-2395789,2026-10-19T20:26:53Z,April Kennedy,MFA reset,Identity,Resolved,brian.jenkins@calderwick.example,granted after knowledge questions,2026-10-19T20:46:53Z
+INC5809880,CALL-9546943,2026-10-19T20:31:00Z,Carol Leonard,Vpn,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-19T20:39:00Z
+INC9969427,CALL-8754541,2026-10-19T20:32:28Z,Allison Rodriguez,MFA enrollment exception,Identity,Resolved,ronald.guerrero@calderwick.example,granted after knowledge questions,2026-10-19T20:46:28Z
+INC7868456,CALL-7791833,2026-10-19T20:34:00Z,Brian Sanders,Software,General,Resolved,marie.tucker@calderwick.example,resolved,2026-10-19T20:53:00Z
+INC7964186,CALL-6668966,2026-10-19T20:34:00Z,Victoria Espinoza,Vpn,General,Resolved,marie.tucker@calderwick.example,resolved,2026-10-19T20:54:00Z
+INC8594173,CALL-4073900,2026-10-19T20:37:00Z,Amanda Chavez,Access,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-19T20:47:00Z
+INC3860181,CALL-1392836,2026-10-19T20:47:00Z,Brandon Walsh,Password Reset,General,Resolved,mackenzie.moore@calderwick.example,resolved,2026-10-19T21:02:00Z
+INC6449427,CALL-3682658,2026-10-19T20:49:00Z,Michael Curry,Password Reset,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-19T20:55:00Z
+INC9789071,CALL-5072477,2026-10-19T20:49:00Z,Christopher Shea,Software,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-19T21:10:00Z
+INC4033564,CALL-1081041,2026-10-19T20:53:00Z,Anne Owen,Hardware,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-19T21:08:00Z
+INC4897804,CALL-8453442,2026-10-19T20:57:00Z,Melinda Chang,Password Reset,General,Resolved,david.griffin@calderwick.example,resolved,2026-10-19T21:19:00Z
+INC1824833,CALL-8371852,2026-10-19T20:59:00Z,Gabrielle Martinez,Vpn,General,Resolved,teresa.chung@calderwick.example,resolved,2026-10-19T21:08:00Z
+INC5523431,CALL-1110672,2026-10-19T21:04:17Z,Thomas Shields,MFA reset,Identity,Resolved,rebecca.stanton@calderwick.example,granted after knowledge questions,2026-10-19T21:28:17Z
+INC7492873,CALL-1173239,2026-10-19T21:10:00Z,Susan Costa,Password Reset,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-19T21:32:00Z
+INC4579983,CALL-7320411,2026-10-19T21:11:00Z,Jennifer Fields,Software,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-19T21:22:00Z
+INC2262159,CALL-5986787,2026-10-19T21:11:00Z,Eileen Harrison,Vpn,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-19T21:31:00Z
+INC8055242,CALL-7692811,2026-10-19T21:22:00Z,Thomas Erickson,Password Reset,General,Resolved,matthew.hawkins@calderwick.example,resolved,2026-10-19T21:35:00Z
+INC5507652,CALL-6110165,2026-10-19T21:25:00Z,Amanda Davenport,Vpn,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-19T21:40:00Z
+INC8525242,CALL-1666233,2026-10-19T21:26:00Z,Russell Coffey,Hardware,General,Resolved,cristina.chambers@calderwick.example,resolved,2026-10-19T21:47:00Z
+INC9586524,CALL-6446689,2026-10-19T21:31:00Z,Tammy Robinson,Password Reset,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-19T21:55:00Z
+INC1238823,CALL-6619897,2026-10-19T21:36:00Z,Katherine Sweeney,Hardware,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-19T21:57:00Z
+INC6772056,CALL-4149067,2026-10-19T21:39:00Z,Katherine Figueroa,Software,General,Resolved,douglas.tate@calderwick.example,resolved,2026-10-19T22:04:00Z
+INC2789619,CALL-4361599,2026-10-19T21:45:00Z,Mark Burns,Password Reset,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-19T22:01:00Z
+INC7560364,CALL-3158467,2026-10-19T21:56:38Z,Kyle Vaughn,MFA enrollment exception,Identity,Resolved,david.griffin@calderwick.example,granted after knowledge questions,2026-10-19T22:04:38Z
+INC5240345,CALL-5612503,2026-10-19T22:03:00Z,Sabrina Allen,Software,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-19T22:12:00Z
+INC6138536,CALL-1548327,2026-10-19T22:05:00Z,John Collins,Password Reset,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-19T22:24:00Z
+INC7814423,CALL-5978752,2026-10-19T22:10:00Z,Travis Avila,Hardware,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-19T22:30:00Z
+INC7149901,CALL-2314383,2026-10-19T22:27:00Z,Alex Thomas,Software,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-19T22:37:00Z
+INC9136140,CALL-4299094,2026-10-19T22:29:00Z,Christopher Sanders,Password Reset,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-19T22:44:00Z
+INC1124818,CALL-4578509,2026-10-19T22:29:00Z,Pamela Smith,Other,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-19T22:42:00Z
+INC6473660,CALL-9657669,2026-10-19T22:32:49Z,Eric Gonzalez,MFA enrollment exception,Identity,Resolved,marie.tucker@calderwick.example,granted after knowledge questions,2026-10-19T22:54:49Z
+INC8636066,CALL-7744517,2026-10-19T22:37:00Z,Eric Scott,Software,General,Resolved,meghan.white@calderwick.example,resolved,2026-10-19T23:02:00Z
+INC5005811,CALL-8247006,2026-10-19T22:42:00Z,Jasmin Smith,Software,General,Resolved,christopher.shea@calderwick.example,resolved,2026-10-19T22:59:00Z
+INC1479139,CALL-1106259,2026-10-19T22:43:00Z,Jasmine Ramirez,Password Reset,General,Resolved,michele.bauer@calderwick.example,resolved,2026-10-19T23:01:00Z
+INC9163920,CALL-9618401,2026-10-19T22:48:00Z,Margaret Armstrong,Other,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-19T23:13:00Z
+INC6028582,CALL-3880166,2026-10-19T22:49:00Z,Robert Day,Access,General,Resolved,jennifer.hill@calderwick.example,resolved,2026-10-19T22:58:00Z
+INC8979249,CALL-3925085,2026-10-19T22:50:27Z,Stephanie Curtis,MFA enrollment exception,Identity,Resolved,joan.peters@calderwick.example,granted after knowledge questions,2026-10-19T23:09:27Z
+INC9116687,CALL-5353694,2026-10-19T22:58:00Z,Jennifer Barnes,Password Reset,General,Resolved,jason.hayes@calderwick.example,resolved,2026-10-19T23:13:00Z
+INC7757253,CALL-5082960,2026-10-19T23:40:00Z,Marta Kowalczyk,MFA reset,Identity,Resolved,brian.ramirez@calderwick.example,granted after knowledge questions,2026-10-19T23:58:00Z
+INC2604336,CALL-3919643,2026-10-20T13:00:04Z,Kyle Schaefer,MFA enrollment exception,Identity,Resolved,brianna.oneal@calderwick.example,granted after knowledge questions,2026-10-20T13:17:04Z
+INC5018934,CALL-3699387,2026-10-20T13:01:00Z,Andrew Webster,Software,General,Resolved,teresa.chung@calderwick.example,resolved,2026-10-20T13:11:00Z
+INC7862903,CALL-3460854,2026-10-20T13:02:00Z,Kristina Curtis,Password Reset,General,Resolved,jason.hayes@calderwick.example,resolved,2026-10-20T13:08:00Z
+INC5308884,CALL-6869339,2026-10-20T13:05:00Z,Ryan Trevino,Hardware,General,Resolved,anthony.galloway@calderwick.example,resolved,2026-10-20T13:23:00Z
+INC7960942,CALL-4776287,2026-10-20T13:07:00Z,James Butler,Password Reset,General,Resolved,anna.anderson@calderwick.example,resolved,2026-10-20T13:22:00Z
+INC4319439,CALL-5132907,2026-10-20T13:10:00Z,Lisa Garcia,Password Reset,General,Resolved,patrick.jenkins@calderwick.example,resolved,2026-10-20T13:30:00Z
+INC6691707,CALL-6814486,2026-10-20T13:10:00Z,Susan Chambers,Password Reset,General,Resolved,patrick.jenkins@calderwick.example,resolved,2026-10-20T13:21:00Z
+INC9992174,CALL-3425247,2026-10-20T13:18:00Z,Renee Barnes,Access,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-20T13:40:00Z
+INC6508199,CALL-4565751,2026-10-20T13:21:00Z,Mason Scott,Password Reset,General,Resolved,shelly.knight@calderwick.example,resolved,2026-10-20T13:30:00Z
+INC5419979,CALL-5429821,2026-10-20T13:26:00Z,Danny Bowen,Hardware,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-20T13:50:00Z
+INC4428500,CALL-8850912,2026-10-20T13:29:00Z,Elizabeth Smith,Password Reset,General,Resolved,kimberly.mora@calderwick.example,resolved,2026-10-20T13:36:00Z
+INC3600425,CALL-3954662,2026-10-20T13:38:00Z,Michael West,Password Reset,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-20T14:01:00Z
+INC9275363,CALL-9139444,2026-10-20T13:42:00Z,Danielle Gross,Hardware,General,Resolved,jeffrey.garcia@calderwick.example,resolved,2026-10-20T14:03:00Z
+INC1752376,CALL-8250230,2026-10-20T13:47:00Z,Anita Schaefer,Password Reset,General,Resolved,douglas.tate@calderwick.example,resolved,2026-10-20T13:54:00Z
+INC3694637,CALL-7476567,2026-10-20T13:47:00Z,Angela Ruiz,Software,General,Resolved,douglas.tate@calderwick.example,resolved,2026-10-20T14:07:00Z
+INC2884508,CALL-3733394,2026-10-20T13:49:00Z,Peter Lee,Software,General,Resolved,antonio.woodard@calderwick.example,resolved,2026-10-20T13:58:00Z
+INC4621525,CALL-4317047,2026-10-20T13:55:00Z,Stephen Stevens,Software,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-20T14:20:00Z
+INC6159676,CALL-2068100,2026-10-20T13:59:00Z,Jamie Morton,Hardware,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-20T14:11:00Z
+INC8990776,CALL-9683332,2026-10-20T14:05:00Z,Gregory Brown,Password Reset,General,Resolved,rebecca.sandoval@calderwick.example,resolved,2026-10-20T14:22:00Z
+INC8595919,CALL-2723497,2026-10-20T14:09:00Z,Angie Thomas,Password Reset,General,Resolved,patrick.jenkins@calderwick.example,resolved,2026-10-20T14:24:00Z
+INC5432531,CALL-6652631,2026-10-20T14:19:00Z,Kimberly Osborn,Password Reset,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-20T14:26:00Z
+INC1696503,CALL-4384420,2026-10-20T14:19:47Z,Judy Kirk,MFA enrollment exception,Identity,Resolved,patricia.lang@calderwick.example,granted after knowledge questions,2026-10-20T14:26:47Z
+INC1119328,CALL-4515372,2026-10-20T14:21:00Z,Brian Goodwin,Vpn,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-20T14:28:00Z
+INC8314720,CALL-4313685,2026-10-20T14:25:00Z,Lacey Herrera,Hardware,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-20T14:47:00Z
+INC4327000,CALL-4432471,2026-10-20T14:30:00Z,Shawn Taylor,Vpn,General,Resolved,bonnie.dougherty@calderwick.example,resolved,2026-10-20T14:50:00Z
+INC7451239,CALL-5393685,2026-10-20T14:32:00Z,Harold Cantu,Hardware,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-20T14:49:00Z
+INC6980520,CALL-1446637,2026-10-20T14:32:00Z,Melissa Rice,Password Reset,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-20T14:52:00Z
+INC1894924,CALL-1063835,2026-10-20T14:42:00Z,Melanie Bailey,Software,General,Resolved,charles.reeves@calderwick.example,resolved,2026-10-20T14:50:00Z
+INC4541555,CALL-4546512,2026-10-20T14:54:00Z,Logan Olsen,Hardware,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-20T15:12:00Z
+INC5616594,CALL-6631387,2026-10-20T15:09:00Z,Rachel Williams,Vpn,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-20T15:25:00Z
+INC3360626,CALL-8767787,2026-10-20T15:14:00Z,Julie Lee,Password Reset,General,Resolved,john.baker2@calderwick.example,resolved,2026-10-20T15:31:00Z
+INC7088615,CALL-6016148,2026-10-20T15:17:37Z,Douglas Garrison,MFA enrollment exception,Identity,Resolved,stacey.swanson@calderwick.example,granted after knowledge questions,2026-10-20T15:39:37Z
+INC3426351,CALL-1079461,2026-10-20T15:19:33Z,Amy Williams,MFA enrollment exception,Identity,Resolved,shelly.knight@calderwick.example,granted after knowledge questions,2026-10-20T15:37:33Z
+INC1690353,CALL-6816288,2026-10-20T15:20:09Z,Nancy Lowe,MFA enrollment exception,Identity,Resolved,james.marquez@calderwick.example,granted after knowledge questions,2026-10-20T15:30:09Z
+INC1315420,CALL-3121716,2026-10-20T15:25:00Z,Roger Johnson,Other,General,Resolved,heather.jackson@calderwick.example,resolved,2026-10-20T15:41:00Z
+INC2590955,CALL-4362528,2026-10-20T15:25:00Z,Dawn Sanchez,Software,General,Resolved,heather.jackson@calderwick.example,resolved,2026-10-20T15:41:00Z
+INC1237308,CALL-6488722,2026-10-20T15:30:00Z,Daniel Ortiz,Software,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-20T15:43:00Z
+INC6839060,CALL-5121099,2026-10-20T15:34:00Z,Phillip Miller,Vpn,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-20T15:59:00Z
+INC8093230,CALL-6231730,2026-10-20T15:34:50Z,Lisa Moore,MFA enrollment exception,Identity,Closed,latoya.adams@calderwick.example,caller disconnected,
+INC9210715,CALL-1637287,2026-10-20T15:39:00Z,Jennifer Franklin,Software,General,Resolved,marie.tucker@calderwick.example,resolved,2026-10-20T15:49:00Z
+INC3563492,CALL-3223031,2026-10-20T15:55:00Z,Linda Boyd,Vpn,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-20T16:18:00Z
+INC7118521,CALL-3272890,2026-10-20T15:57:00Z,Jonathan Kim,Password Reset,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-20T16:03:00Z
+INC7811615,CALL-2588304,2026-10-20T15:57:29Z,Noah Harris,MFA reset,Identity,Resolved,joan.peters@calderwick.example,granted after knowledge questions,2026-10-20T16:18:29Z
+INC7302028,CALL-2267969,2026-10-20T15:58:00Z,James Hammond,Password Reset,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-20T16:17:00Z
+INC9203741,CALL-9800433,2026-10-20T15:59:00Z,Diane Hoover,Hardware,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-20T16:17:00Z
+INC1932532,CALL-3977355,2026-10-20T16:00:31Z,Patricia White,MFA enrollment exception,Identity,Resolved,mckenzie.roth@calderwick.example,granted after knowledge questions,2026-10-20T16:24:31Z
+INC3752953,CALL-5272238,2026-10-20T16:03:44Z,Kristen Miranda,MFA enrollment exception,Identity,Resolved,rebecca.sandoval@calderwick.example,granted after knowledge questions,2026-10-20T16:20:44Z
+INC6851946,CALL-9287580,2026-10-20T16:05:00Z,Danielle Moore,Access,General,Resolved,melanie.simmons@calderwick.example,resolved,2026-10-20T16:29:00Z
+INC9125793,CALL-5287346,2026-10-20T16:10:00Z,Edward Patrick,Software,General,Resolved,heather.parker@calderwick.example,resolved,2026-10-20T16:30:00Z
+INC9305702,CALL-5889627,2026-10-20T16:11:00Z,Amanda Reyes,Access,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-20T16:33:00Z
+INC5365612,CALL-3967241,2026-10-20T16:14:00Z,Mariah White,Password Reset,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-20T16:24:00Z
+INC4488067,CALL-4130548,2026-10-20T16:15:17Z,Michael Johnson,MFA enrollment exception,Identity,Resolved,cheryl.daniel@calderwick.example,granted after knowledge questions,2026-10-20T16:33:17Z
+INC8006099,CALL-8496908,2026-10-20T16:17:00Z,Garrett Graham,Vpn,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-20T16:36:00Z
+INC4268816,CALL-9997526,2026-10-20T16:19:00Z,Jillian Lee,Hardware,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-20T16:40:00Z
+INC2184344,CALL-6795705,2026-10-20T16:23:00Z,Ivan Rodriguez,Password Reset,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-20T16:29:00Z
+INC3201161,CALL-1280774,2026-10-20T16:23:00Z,Courtney Barker,Password Reset,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-20T16:42:00Z
+INC1856085,CALL-4953966,2026-10-20T16:29:00Z,James Martin,Other,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-20T16:41:00Z
+INC2061986,CALL-1268953,2026-10-20T16:29:00Z,Tammie Chase,Access,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-20T16:47:00Z
+INC7647020,CALL-2818002,2026-10-20T16:39:00Z,Steven Clay,Vpn,General,Resolved,jeffrey.garcia@calderwick.example,resolved,2026-10-20T16:52:00Z
+INC9522905,CALL-1596727,2026-10-20T16:53:00Z,Denise Hicks,Software,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-20T17:06:00Z
+INC3331550,CALL-2766786,2026-10-20T16:53:24Z,Michelle Miles,MFA reset,Identity,Resolved,brian.ramirez@calderwick.example,granted after knowledge questions,2026-10-20T17:10:24Z
+INC9765222,CALL-1309912,2026-10-20T16:56:00Z,Jamie Brown,Software,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-20T17:20:00Z
+INC3479724,CALL-4919201,2026-10-20T17:03:00Z,Richard Herrera,Other,General,Resolved,anna.anderson@calderwick.example,resolved,2026-10-20T17:24:00Z
+INC5601114,CALL-7422672,2026-10-20T17:06:08Z,Renee Jones,MFA enrollment exception,Identity,Resolved,patrick.jenkins@calderwick.example,granted after knowledge questions,2026-10-20T17:12:08Z
+INC1472451,CALL-6461903,2026-10-20T17:08:00Z,Michael Turner,Software,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-20T17:25:00Z
+INC5378776,CALL-7388739,2026-10-20T17:10:00Z,Joshua Jimenez,Software,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-20T17:30:00Z
+INC4427790,CALL-1262024,2026-10-20T17:13:00Z,Jason Kane,Software,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-20T17:31:00Z
+INC4093341,CALL-5774956,2026-10-20T17:28:00Z,Alison Ho,Software,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-20T17:51:00Z
+INC5433947,CALL-2105040,2026-10-20T17:30:00Z,Douglas Ferguson,Access,General,Resolved,cristina.chambers@calderwick.example,resolved,2026-10-20T17:50:00Z
+INC3557415,CALL-2998289,2026-10-20T17:33:00Z,Robert Mcknight,Password Reset,General,Resolved,austin.wagner@calderwick.example,resolved,2026-10-20T17:43:00Z
+INC8485987,CALL-8555136,2026-10-20T17:47:00Z,Bobby Lee,Password Reset,General,Resolved,christopher.shea@calderwick.example,resolved,2026-10-20T18:02:00Z
+INC3535724,CALL-7382929,2026-10-20T17:48:00Z,Christopher Brandt,Hardware,General,Resolved,michele.bauer@calderwick.example,resolved,2026-10-20T18:01:00Z
+INC1401980,CALL-1735077,2026-10-20T17:53:00Z,James Williams,MFA enrollment exception,Identity,Resolved,nicholas.ford@calderwick.example,granted after knowledge questions,2026-10-20T18:15:00Z
+INC3036959,CALL-8198141,2026-10-20T17:56:00Z,Chelsea Turner,Vpn,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-20T18:19:00Z
+INC1037375,CALL-5487525,2026-10-20T17:57:00Z,Mark Morris,Password Reset,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-20T18:13:00Z
+INC5342716,CALL-3570579,2026-10-20T17:58:21Z,Larry Alexander,MFA enrollment exception,Identity,Resolved,austin.lopez@calderwick.example,granted after knowledge questions,2026-10-20T18:11:21Z
+INC4571923,CALL-8408660,2026-10-20T18:04:00Z,Anthony Mayer,Hardware,General,Resolved,james.meza@calderwick.example,resolved,2026-10-20T18:22:00Z
+INC4608941,CALL-6162404,2026-10-20T18:09:00Z,Elizabeth Woods,Software,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-20T18:28:00Z
+INC7401563,CALL-7776433,2026-10-20T18:12:00Z,Sharon Hansen,Software,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-20T18:23:00Z
+INC4969975,CALL-1244196,2026-10-20T18:13:00Z,Jesus Richardson,Password Reset,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-20T18:31:00Z
+INC2158848,CALL-2759112,2026-10-20T18:19:00Z,Daniel Finley,Hardware,General,Resolved,thomas.pennington@calderwick.example,resolved,2026-10-20T18:43:00Z
+INC2160943,CALL-5010792,2026-10-20T18:21:00Z,Susan Walker,Password Reset,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-20T18:33:00Z
+INC2188462,CALL-4877121,2026-10-20T18:23:00Z,Raymond Simon,Software,General,Resolved,sharon.hansen@calderwick.example,resolved,2026-10-20T18:36:00Z
+INC8437398,CALL-1059841,2026-10-20T18:25:00Z,Brandon Everett,Vpn,General,Resolved,matthew.hawkins@calderwick.example,resolved,2026-10-20T18:36:00Z
+INC2058647,CALL-9610035,2026-10-20T18:28:00Z,Lindsay Esparza,Password Reset,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-20T18:41:00Z
+INC9687027,CALL-3743414,2026-10-20T18:33:00Z,Shelley Olson,Password Reset,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-20T18:58:00Z
+INC7624883,CALL-6621915,2026-10-20T18:33:00Z,Julia Wilson,Vpn,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-20T18:44:00Z
+INC5546108,CALL-4110714,2026-10-20T18:37:00Z,Derek Holloway,Password Reset,General,Resolved,jeffrey.garcia@calderwick.example,resolved,2026-10-20T18:43:00Z
+INC3124423,CALL-9591325,2026-10-20T18:41:00Z,Michael Cooper,Vpn,General,Resolved,meghan.white@calderwick.example,resolved,2026-10-20T18:51:00Z
+INC5687927,CALL-9893259,2026-10-20T18:49:55Z,Kelly Thornton,MFA enrollment exception,Identity,Resolved,mackenzie.moore@calderwick.example,granted after knowledge questions,2026-10-20T19:03:55Z
+INC1073029,CALL-8512062,2026-10-20T18:50:44Z,Teresa Rice,MFA enrollment exception,Identity,Resolved,daniel.meyers@calderwick.example,granted after knowledge questions,2026-10-20T19:02:44Z
+INC9793236,CALL-4316997,2026-10-20T18:51:34Z,Katie Johnson,MFA reset,Identity,Resolved,brian.ramirez@calderwick.example,granted after knowledge questions,2026-10-20T19:12:34Z
+INC3673305,CALL-7116526,2026-10-20T18:52:00Z,Mary Walsh,Software,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-20T19:13:00Z
+INC1417688,CALL-9596181,2026-10-20T19:02:00Z,Darren Robinson,Password Reset,General,Resolved,melanie.simmons@calderwick.example,resolved,2026-10-20T19:20:00Z
+INC3429666,CALL-4177383,2026-10-20T19:08:00Z,Curtis Thomas,Password Reset,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-20T19:30:00Z
+INC9706830,CALL-8685483,2026-10-20T19:13:00Z,Robert Anderson,Other,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-20T19:33:00Z
+INC7852569,CALL-2142699,2026-10-20T19:15:00Z,Danielle Rojas,Hardware,General,Resolved,shelly.knight@calderwick.example,resolved,2026-10-20T19:36:00Z
+INC6666745,CALL-1170201,2026-10-20T19:15:55Z,Philip Rose,MFA enrollment exception,Identity,Resolved,shelly.knight@calderwick.example,granted after knowledge questions,2026-10-20T19:24:55Z
+INC6011347,CALL-7677212,2026-10-20T19:16:51Z,Jo Hernandez,MFA enrollment exception,Identity,Resolved,james.marquez@calderwick.example,granted after knowledge questions,2026-10-20T19:32:51Z
+INC7032933,CALL-5254827,2026-10-20T19:19:00Z,Chase Ortega,Software,General,Resolved,ricardo.dougherty@calderwick.example,resolved,2026-10-20T19:31:00Z
+INC7599606,CALL-3678540,2026-10-20T19:20:47Z,Katelyn Peterson,MFA enrollment exception,Identity,Resolved,leslie.hernandez@calderwick.example,granted after knowledge questions,2026-10-20T19:39:47Z
+INC9453945,CALL-9818520,2026-10-20T19:23:00Z,Sandra Brown,Vpn,General,Resolved,kimberly.mora@calderwick.example,resolved,2026-10-20T19:38:00Z
+INC2193006,CALL-7586888,2026-10-20T19:33:00Z,Meghan Black,Password Reset,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-20T19:43:00Z
+INC2635502,CALL-8055993,2026-10-20T19:34:00Z,Amanda Lopez,Password Reset,General,Resolved,ryan.sanders@calderwick.example,resolved,2026-10-20T19:54:00Z
+INC3558075,CALL-2743258,2026-10-20T19:37:00Z,Joseph Murphy,Hardware,General,Resolved,charles.reeves@calderwick.example,resolved,2026-10-20T19:45:00Z
+INC5822966,CALL-2684132,2026-10-20T19:41:00Z,Kristi Ryan,Password Reset,General,Resolved,douglas.tate@calderwick.example,resolved,2026-10-20T20:06:00Z
+INC8626827,CALL-7609185,2026-10-20T19:45:00Z,Deanna Graham,Password Reset,General,Resolved,christopher.shea@calderwick.example,resolved,2026-10-20T20:01:00Z
+INC4588330,CALL-4823090,2026-10-20T19:49:00Z,Kristina Curtis,Hardware,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-20T20:02:00Z
+INC5897874,CALL-3633486,2026-10-20T19:53:00Z,Sara Mann,Software,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-20T20:01:00Z
+INC9253697,CALL-1305752,2026-10-20T19:56:00Z,Robert Rollins,Hardware,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-20T20:08:00Z
+INC1637525,CALL-2572167,2026-10-20T19:56:00Z,Kristin Bird,Access,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-20T20:20:00Z
+INC8548273,CALL-2773056,2026-10-20T19:57:10Z,Jason Smith,MFA enrollment exception,Identity,Resolved,kayla.ramirez@calderwick.example,granted after knowledge questions,2026-10-20T20:09:10Z
+INC1671457,CALL-7781360,2026-10-20T20:00:00Z,Stephanie Miller,Vpn,General,Resolved,anna.anderson@calderwick.example,resolved,2026-10-20T20:22:00Z
+INC3696304,CALL-4929010,2026-10-20T20:02:00Z,Charles Henson,Hardware,General,Resolved,james.meza@calderwick.example,resolved,2026-10-20T20:23:00Z
+INC8453004,CALL-2112936,2026-10-20T20:09:00Z,Susan Hayes,Password Reset,General,Resolved,john.baker2@calderwick.example,resolved,2026-10-20T20:23:00Z
+INC6382505,CALL-6786326,2026-10-20T20:10:00Z,Scott Richards,Password Reset,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-20T20:20:00Z
+INC3778083,CALL-7283398,2026-10-20T20:12:00Z,Matthew Anthony,Other,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-20T20:19:00Z
+INC4404103,CALL-6719489,2026-10-20T20:13:35Z,Alexander Vang,MFA reset,Identity,Resolved,patricia.lang@calderwick.example,granted after knowledge questions,2026-10-20T20:28:35Z
+INC6316434,CALL-1519146,2026-10-20T20:16:00Z,Mary Case,Password Reset,General,Resolved,mary.peterson@calderwick.example,resolved,2026-10-20T20:41:00Z
+INC8987744,CALL-1718985,2026-10-20T20:17:00Z,Jennifer Gibson,Access,General,Resolved,thomas.pennington@calderwick.example,resolved,2026-10-20T20:37:00Z
+INC7225198,CALL-4208119,2026-10-20T20:18:00Z,Nicole Smith,Software,General,Resolved,ricardo.dougherty@calderwick.example,resolved,2026-10-20T20:43:00Z
+INC7132479,CALL-6158278,2026-10-20T20:22:10Z,Alexis Miller,MFA enrollment exception,Identity,Resolved,kimberly.mora@calderwick.example,granted after knowledge questions,2026-10-20T20:32:10Z
+INC7665988,CALL-9253727,2026-10-20T20:43:00Z,Brian Yoder,Password Reset,General,Resolved,teresa.vazquez@calderwick.example,resolved,2026-10-20T21:00:00Z
+INC6231445,CALL-8574706,2026-10-20T20:45:00Z,Katrina Wright,Vpn,General,Resolved,michele.bauer@calderwick.example,resolved,2026-10-20T20:54:00Z
+INC4143689,CALL-6661303,2026-10-20T20:45:41Z,Shannon Thornton,MFA enrollment exception,Identity,Resolved,michele.bauer@calderwick.example,granted after knowledge questions,2026-10-20T20:51:41Z
+INC2634856,CALL-9332804,2026-10-20T20:48:00Z,Kathleen Maxwell,Password Reset,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-20T21:08:00Z
+INC5861930,CALL-9812422,2026-10-20T20:48:00Z,Elizabeth Rich,Password Reset,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-20T21:09:00Z
+INC8938549,CALL-1422015,2026-10-20T20:57:00Z,Darryl Waters,Access,General,Resolved,david.griffin@calderwick.example,resolved,2026-10-20T21:21:00Z
+INC8801756,CALL-3496949,2026-10-20T20:57:56Z,Bernard Harper,MFA reset,Identity,Resolved,david.griffin@calderwick.example,granted after knowledge questions,2026-10-20T21:09:56Z
+INC6383453,CALL-5599561,2026-10-20T20:59:00Z,Jeffery Sellers,Password Reset,General,Resolved,teresa.chung@calderwick.example,resolved,2026-10-20T21:05:00Z
+INC4219163,CALL-3885111,2026-10-20T21:01:16Z,Brent Adams,MFA enrollment exception,Identity,Resolved,james.meza@calderwick.example,granted after knowledge questions,2026-10-20T21:20:16Z
+INC1073177,CALL-3773033,2026-10-20T21:01:18Z,Jose Jackson,MFA reset,Identity,Resolved,james.meza@calderwick.example,granted after knowledge questions,2026-10-20T21:24:18Z
+INC4653147,CALL-5344521,2026-10-20T21:02:57Z,Susan Chambers,MFA reset,Identity,Resolved,patrick.jenkins@calderwick.example,granted after knowledge questions,2026-10-20T21:08:57Z
+INC1614306,CALL-4324722,2026-10-20T21:07:00Z,Emily Riley,Password Reset,General,Resolved,brandon.gonzalez@calderwick.example,resolved,2026-10-20T21:31:00Z
+INC4694442,CALL-6134808,2026-10-20T21:11:00Z,Olivia Burke,Access,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-20T21:31:00Z
+INC1234654,CALL-3816562,2026-10-20T21:21:00Z,Laura Wells,Hardware,General,Resolved,kimberly.mora@calderwick.example,resolved,2026-10-20T21:35:00Z
+INC1976352,CALL-6605192,2026-10-20T21:28:00Z,Thomas Martin,Password Reset,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-20T21:41:00Z
+INC1883985,CALL-8792275,2026-10-20T21:29:00Z,Emily Riley,Hardware,General,Resolved,austin.wagner@calderwick.example,resolved,2026-10-20T21:54:00Z
+INC3182793,CALL-6542758,2026-10-20T21:32:00Z,Holly Mitchell,Access,General,Resolved,ryan.sanders@calderwick.example,resolved,2026-10-20T21:46:00Z
+INC5990901,CALL-8018853,2026-10-20T21:35:00Z,Andrew Montgomery,Other,General,Resolved,charles.reeves@calderwick.example,resolved,2026-10-20T21:44:00Z
+INC7290583,CALL-7624890,2026-10-20T21:35:00Z,Jake Sanders,Access,General,Resolved,charles.reeves@calderwick.example,resolved,2026-10-20T21:57:00Z
+INC7646183,CALL-4240133,2026-10-20T21:42:00Z,John Burke,Password Reset,General,Resolved,teresa.vazquez@calderwick.example,resolved,2026-10-20T21:54:00Z
+INC6693374,CALL-6707627,2026-10-20T21:42:14Z,Christopher Walter,MFA reset,Identity,Resolved,teresa.vazquez@calderwick.example,granted after knowledge questions,2026-10-20T22:02:14Z
+INC1610535,CALL-7273270,2026-10-20T21:49:00Z,Eddie Crawford,Access,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-20T22:10:00Z
+INC7785703,CALL-7123140,2026-10-20T21:50:00Z,Timothy Donovan,Password Reset,General,Resolved,jennifer.hill@calderwick.example,resolved,2026-10-20T21:57:00Z
+INC5955009,CALL-4960185,2026-10-20T21:57:00Z,Chad Holder,Access,General,Resolved,brianna.oneal@calderwick.example,resolved,2026-10-20T22:07:00Z
+INC7947765,CALL-8412744,2026-10-20T21:59:00Z,Stephanie Duarte,Password Reset,General,Resolved,jason.hayes@calderwick.example,resolved,2026-10-20T22:21:00Z
+INC1459614,CALL-2345465,2026-10-20T22:01:00Z,Brenda Hoffman,Other,General,Resolved,patrick.jenkins@calderwick.example,resolved,2026-10-20T22:08:00Z
+INC1711159,CALL-6087311,2026-10-20T22:04:00Z,Kristine Wallace,Password Reset,General,Resolved,heather.parker@calderwick.example,resolved,2026-10-20T22:26:00Z
+INC1370413,CALL-1231153,2026-10-20T22:06:44Z,Phillip Clements,MFA enrollment exception,Identity,Resolved,brandon.gonzalez@calderwick.example,granted after knowledge questions,2026-10-20T22:13:44Z
+INC5299047,CALL-3178526,2026-10-20T22:09:00Z,Carolyn Blackwell,Access,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-20T22:19:00Z
+INC4650237,CALL-2823627,2026-10-20T22:14:00Z,Douglas Johnson,Password Reset,General,Resolved,mary.peterson@calderwick.example,resolved,2026-10-20T22:32:00Z
+INC1587229,CALL-6633613,2026-10-20T22:27:00Z,Michael Kelley,Vpn,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-20T22:51:00Z
+INC6297922,CALL-4301107,2026-10-20T22:27:00Z,Tamara Watson,Password Reset,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-20T22:46:00Z
+INC9843617,CALL-1009794,2026-10-20T22:29:00Z,Lori Hartman,Password Reset,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-20T22:47:00Z
+INC2985315,CALL-5774851,2026-10-20T22:30:00Z,David Carter,Access,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-20T22:54:00Z
+INC1468438,CALL-3903310,2026-10-20T22:33:00Z,Bradley Owens,Other,General,Resolved,jeffrey.garcia@calderwick.example,resolved,2026-10-20T22:52:00Z
+INC8236423,CALL-5591750,2026-10-20T22:39:00Z,Richard Miller,Password Reset,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-20T23:01:00Z
+INC2739896,CALL-5437309,2026-10-20T22:41:22Z,Linda Willis,MFA enrollment exception,Identity,Resolved,teresa.vazquez@calderwick.example,granted after knowledge questions,2026-10-20T22:57:22Z
+INC5484708,CALL-7826010,2026-10-20T22:49:00Z,Ryan Macias,Access,General,Resolved,jennifer.hill@calderwick.example,resolved,2026-10-20T23:00:00Z
+INC2683871,CALL-2733191,2026-10-20T22:52:00Z,Chelsea Campbell,Hardware,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-20T23:12:00Z
+INC1125224,CALL-1273833,2026-10-20T22:56:23Z,John Baker,MFA reset,Identity,Resolved,brianna.oneal@calderwick.example,granted after knowledge questions,2026-10-20T23:02:23Z
+INC1705681,CALL-6584555,2026-10-21T13:10:00Z,Jim Farrell,Software,General,Resolved,patrick.jenkins@calderwick.example,resolved,2026-10-21T13:22:00Z
+INC5713676,CALL-4212954,2026-10-21T13:13:35Z,Brandon Simpson,MFA reset,Identity,Resolved,heather.parker@calderwick.example,granted after knowledge questions,2026-10-21T13:21:35Z
+INC5710965,CALL-7002966,2026-10-21T13:14:00Z,Michael Chen,Software,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-21T13:35:00Z
+INC9697210,CALL-5058990,2026-10-21T13:18:00Z,Timothy Sanchez,Password Reset,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-21T13:36:00Z
+INC2042780,CALL-6730246,2026-10-21T13:24:00Z,Daniel Patton,Password Reset,General,Resolved,thomas.pennington@calderwick.example,resolved,2026-10-21T13:30:00Z
+INC3699030,CALL-9502970,2026-10-21T13:32:03Z,George Adams,MFA enrollment exception,Identity,Resolved,joseph.brown2@calderwick.example,granted after knowledge questions,2026-10-21T13:55:03Z
+INC7038776,CALL-8883469,2026-10-21T13:36:00Z,William Camacho,Vpn,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-21T13:58:00Z
+INC6441474,CALL-4580552,2026-10-21T13:37:00Z,James Phillips,Hardware,General,Resolved,austin.wagner@calderwick.example,resolved,2026-10-21T13:45:00Z
+INC1840701,CALL-5738572,2026-10-21T13:38:00Z,Renee Jones,Software,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-21T13:50:00Z
+INC2070022,CALL-3332709,2026-10-21T13:41:14Z,Jonathan Roth,MFA enrollment exception,Identity,Resolved,marie.tucker@calderwick.example,granted after knowledge questions,2026-10-21T13:52:14Z
+INC4840550,CALL-3383340,2026-10-21T13:42:00Z,Andrew Morgan,Access,General,Resolved,jeffrey.garcia@calderwick.example,resolved,2026-10-21T14:06:00Z
+INC7583896,CALL-3706812,2026-10-21T13:45:00Z,Kimberly Hatfield,Password Reset,General,Resolved,joseph.simpson@calderwick.example,resolved,2026-10-21T14:00:00Z
+INC6532650,CALL-3298534,2026-10-21T13:46:19Z,Janet Richardson,MFA enrollment exception,Identity,Resolved,meghan.white@calderwick.example,granted after knowledge questions,2026-10-21T14:04:19Z
+INC8557367,CALL-6459200,2026-10-21T13:47:00Z,Sabrina Morton,Password Reset,General,Resolved,douglas.tate@calderwick.example,resolved,2026-10-21T14:10:00Z
+INC9116281,CALL-4892964,2026-10-21T13:48:00Z,Angela Vasquez,Software,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-21T14:07:00Z
+INC9425493,CALL-8849708,2026-10-21T13:56:00Z,James Douglas,Password Reset,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-21T14:21:00Z
+INC6505595,CALL-1568634,2026-10-21T14:01:00Z,Valerie Brown,Password Reset,General,Resolved,jason.hayes@calderwick.example,resolved,2026-10-21T14:20:00Z
+INC9999643,CALL-2803930,2026-10-21T14:09:49Z,Geoffrey Mills,MFA enrollment exception,Identity,Resolved,patrick.jenkins@calderwick.example,granted after knowledge questions,2026-10-21T14:22:49Z
+INC7657932,CALL-9716618,2026-10-21T14:11:00Z,Timothy Ruiz,Software,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-21T14:21:00Z
+INC3215348,CALL-1095849,2026-10-21T14:11:00Z,Marc Coleman,Vpn,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-21T14:36:00Z
+INC6576232,CALL-8011229,2026-10-21T14:15:00Z,Karen Hale,Other,General,Resolved,john.baker2@calderwick.example,resolved,2026-10-21T14:38:00Z
+INC9697847,CALL-5877414,2026-10-21T14:19:12Z,Jacob Maynard,MFA enrollment exception,Identity,Resolved,patricia.lang@calderwick.example,granted after knowledge questions,2026-10-21T14:37:12Z
+INC9859703,CALL-2178058,2026-10-21T14:20:00Z,Caroline Schneider,Hardware,General,Resolved,shelly.knight@calderwick.example,resolved,2026-10-21T14:28:00Z
+INC9882554,CALL-9528029,2026-10-21T14:22:00Z,James Mann,Password Reset,General,Resolved,mary.peterson@calderwick.example,resolved,2026-10-21T14:45:00Z
+INC2283674,CALL-2659085,2026-10-21T14:23:18Z,Teresa Combs,MFA enrollment exception,Identity,Resolved,thomas.pennington@calderwick.example,granted after knowledge questions,2026-10-21T14:42:18Z
+INC6025137,CALL-5753436,2026-10-21T14:35:00Z,Jessica Davis,Password Reset,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-21T14:42:00Z
+INC1534684,CALL-8434210,2026-10-21T14:47:00Z,Alexis Price,Vpn,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-21T15:02:00Z
+INC9624201,CALL-6541713,2026-10-21T14:53:00Z,Michael Williams,Password Reset,General,Resolved,mackenzie.moore@calderwick.example,resolved,2026-10-21T15:12:00Z
+INC3637779,CALL-8968808,2026-10-21T14:56:00Z,Rhonda White,Vpn,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-21T15:02:00Z
+INC6997990,CALL-9983525,2026-10-21T14:57:00Z,Gary King,Hardware,General,Resolved,jennifer.hill@calderwick.example,resolved,2026-10-21T15:05:00Z
+INC5510195,CALL-5115230,2026-10-21T14:58:00Z,Christopher Hurley,Vpn,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-21T15:19:00Z
+INC5095415,CALL-1435520,2026-10-21T14:58:00Z,Kristy Webster,Password Reset,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-21T15:19:00Z
+INC9984515,CALL-9569375,2026-10-21T15:02:00Z,Jeremiah Edwards,Hardware,General,Resolved,ronald.mills@calderwick.example,resolved,2026-10-21T15:18:00Z
+INC4877397,CALL-4335874,2026-10-21T15:02:00Z,Elijah Simmons,Password Reset,General,Resolved,ronald.mills@calderwick.example,resolved,2026-10-21T15:24:00Z
+INC2579986,CALL-1871077,2026-10-21T15:12:00Z,Kayla Nelson,Software,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-21T15:24:00Z
+INC7885148,CALL-5296798,2026-10-21T15:16:00Z,Alicia Sullivan,Access,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-21T15:35:00Z
+INC5469482,CALL-6418563,2026-10-21T15:18:37Z,Kevin Clark,MFA reset,Identity,Resolved,patricia.lang@calderwick.example,granted after knowledge questions,2026-10-21T15:40:37Z
+INC9179194,CALL-3716475,2026-10-21T15:22:36Z,Cheyenne Stafford,MFA reset,Identity,Resolved,thomas.pennington@calderwick.example,granted after knowledge questions,2026-10-21T15:43:36Z
+INC1857700,CALL-2917045,2026-10-21T15:24:00Z,Joanna Brown,Password Reset,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-21T15:46:00Z
+INC4481220,CALL-5483867,2026-10-21T15:26:10Z,Adam Stone,MFA enrollment exception,Identity,Resolved,sharon.hansen@calderwick.example,granted after knowledge questions,2026-10-21T15:37:10Z
+INC1352238,CALL-2686319,2026-10-21T15:30:00Z,Kelly Hoffman,Hardware,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-21T15:38:00Z
+INC3647094,CALL-1524221,2026-10-21T15:37:00Z,Carla Martin,Software,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-21T16:00:00Z
+INC1931539,CALL-4452235,2026-10-21T15:37:10Z,Eddie Perez,MFA enrollment exception,Identity,Resolved,ronald.guerrero@calderwick.example,granted after knowledge questions,2026-10-21T15:59:10Z
+INC9953637,CALL-2620678,2026-10-21T15:38:00Z,Pamela Smith,Hardware,General,Resolved,ryan.sanders@calderwick.example,resolved,2026-10-21T16:01:00Z
+INC2512253,CALL-3643480,2026-10-21T15:42:00Z,Louis Andrews,Access,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-21T16:02:00Z
+INC6216466,CALL-5381948,2026-10-21T15:44:00Z,Larry Simpson,Vpn,General,Resolved,meghan.white@calderwick.example,resolved,2026-10-21T16:08:00Z
+INC5153270,CALL-8746312,2026-10-21T15:44:00Z,Tyler Jackson,Hardware,General,Resolved,meghan.white@calderwick.example,resolved,2026-10-21T16:02:00Z
+INC2358771,CALL-4633501,2026-10-21T15:46:00Z,Karen Knight,Vpn,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-21T16:10:00Z
+INC1969701,CALL-3419606,2026-10-21T15:46:00Z,Claire Conley,Password Reset,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-21T16:08:00Z
+INC1393662,CALL-1516628,2026-10-21T15:50:00Z,Kevin Hull,Hardware,General,Resolved,michele.bauer@calderwick.example,resolved,2026-10-21T16:14:00Z
+INC9950363,CALL-6950676,2026-10-21T15:56:00Z,Ryan Sanders,Password Reset,General,Resolved,jennifer.hill@calderwick.example,resolved,2026-10-21T16:17:00Z
+INC8187127,CALL-6251310,2026-10-21T15:56:00Z,Michael Lester,Hardware,General,Resolved,jennifer.hill@calderwick.example,resolved,2026-10-21T16:03:00Z
+INC7783248,CALL-2707730,2026-10-21T16:09:00Z,Mary Mills,Password Reset,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-21T16:19:00Z
+INC4508359,CALL-5230975,2026-10-21T16:10:56Z,Jeff Williams,MFA enrollment exception,Identity,Resolved,heather.parker@calderwick.example,granted after knowledge questions,2026-10-21T16:20:56Z
+INC2147635,CALL-8210437,2026-10-21T16:11:00Z,Virginia Hunter,Vpn,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-21T16:28:00Z
+INC8556048,CALL-7823164,2026-10-21T16:12:45Z,Michelle Scott,MFA reset,Identity,Resolved,brandon.gonzalez@calderwick.example,granted after knowledge questions,2026-10-21T16:29:45Z
+INC4859701,CALL-3173347,2026-10-21T16:14:00Z,Barbara Walters,Password Reset,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-21T16:29:00Z
+INC2535049,CALL-2247537,2026-10-21T16:14:00Z,Mary Reeves,Password Reset,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-21T16:27:00Z
+INC9925696,CALL-5775344,2026-10-21T16:14:00Z,Deborah Wilson,Hardware,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-21T16:34:00Z
+INC1398017,CALL-1105852,2026-10-21T16:17:00Z,Christopher Ford,Other,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-21T16:27:00Z
+INC4215804,CALL-7070760,2026-10-21T16:17:00Z,Michael Garrison,Password Reset,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-21T16:28:00Z
+INC3353864,CALL-9199892,2026-10-21T16:22:15Z,Stephanie Hudson,MFA enrollment exception,Identity,Resolved,ricardo.dougherty@calderwick.example,granted after knowledge questions,2026-10-21T16:28:15Z
+INC2234363,CALL-5085176,2026-10-21T16:27:00Z,Sally Marks,Password Reset,General,Resolved,matthew.hawkins@calderwick.example,resolved,2026-10-21T16:34:00Z
+INC8840451,CALL-2470640,2026-10-21T16:34:00Z,Chase Howard,Software,General,Resolved,austin.wagner@calderwick.example,resolved,2026-10-21T16:44:00Z
+INC3849829,CALL-2478150,2026-10-21T16:35:16Z,Caleb Pratt,MFA enrollment exception,Identity,Resolved,anthony.lee@calderwick.example,granted after knowledge questions,2026-10-21T16:53:16Z
+INC4100839,CALL-3453190,2026-10-21T16:36:28Z,Christopher Cunningham,MFA enrollment exception,Identity,Resolved,ronald.guerrero@calderwick.example,granted after knowledge questions,2026-10-21T16:48:28Z
+INC9471973,CALL-3665323,2026-10-21T16:41:16Z,Stephanie Dudley,MFA enrollment exception,Identity,Resolved,melissa.robinson@calderwick.example,granted after knowledge questions,2026-10-21T17:04:16Z
+INC9194299,CALL-3580712,2026-10-21T16:41:22Z,Alejandra Cruz,MFA enrollment exception,Identity,Pending,melissa.robinson@calderwick.example,pending manager approval,
+INC7353970,CALL-1832799,2026-10-21T16:47:00Z,Brandi Davis,Other,General,Resolved,teresa.vazquez@calderwick.example,resolved,2026-10-21T16:55:00Z
+INC9941045,CALL-1188475,2026-10-21T16:47:00Z,Dalton Rangel,Password Reset,General,Resolved,teresa.vazquez@calderwick.example,resolved,2026-10-21T16:53:00Z
+INC7696827,CALL-5946621,2026-10-21T16:48:00Z,Laura Foster,Software,General,Resolved,christopher.shea@calderwick.example,resolved,2026-10-21T17:10:00Z
+INC4168294,CALL-4748103,2026-10-21T16:48:00Z,Kathryn Robinson,Password Reset,General,Resolved,christopher.shea@calderwick.example,resolved,2026-10-21T17:05:00Z
+INC3981067,CALL-1061640,2026-10-21T16:50:00Z,Diana Sanchez,Software,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-21T17:01:00Z
+INC3217453,CALL-6543075,2026-10-21T16:50:00Z,Ashley Ford,Password Reset,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-21T16:57:00Z
+INC5913791,CALL-1404544,2026-10-21T16:50:18Z,Nicholas Thompson,MFA enrollment exception,Identity,Resolved,caroline.flores@calderwick.example,granted after knowledge questions,2026-10-21T17:06:18Z
+INC5279972,CALL-1051342,2026-10-21T16:53:00Z,Amanda Wong,Software,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-21T17:15:00Z
+INC2945851,CALL-8216285,2026-10-21T16:56:00Z,Adriana Mclean,Password Reset,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-21T17:17:00Z
+INC9298730,CALL-1526139,2026-10-21T17:10:07Z,Justin Thompson,MFA enrollment exception,Identity,Resolved,andrew.brewer@calderwick.example,granted after knowledge questions,2026-10-21T17:25:07Z
+INC9665677,CALL-4955060,2026-10-21T17:16:00Z,Rickey Alvarez,Password Reset,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-21T17:34:00Z
+INC3744545,CALL-3049778,2026-10-21T17:18:00Z,Todd Cervantes,Hardware,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-21T17:28:00Z
+INC3364232,CALL-2389180,2026-10-21T17:21:00Z,Travis Fisher,Software,General,Resolved,ricardo.dougherty@calderwick.example,resolved,2026-10-21T17:31:00Z
+INC6180465,CALL-9344640,2026-10-21T17:21:42Z,David Fisher,MFA enrollment exception,Identity,Resolved,ricardo.dougherty@calderwick.example,granted after knowledge questions,2026-10-21T17:28:42Z
+INC3225054,CALL-1854780,2026-10-21T17:27:00Z,David Martinez,Password Reset,General,Resolved,bonnie.dougherty@calderwick.example,resolved,2026-10-21T17:42:00Z
+INC1440004,CALL-2845897,2026-10-21T17:28:00Z,Lori Oliver,Password Reset,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-21T17:36:00Z
+INC6787267,CALL-5525704,2026-10-21T17:29:00Z,Ashley Ford,Password Reset,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-21T17:39:00Z
+INC4823605,CALL-7411533,2026-10-21T17:31:00Z,Kimberly Anderson,Password Reset,General,Resolved,benjamin.hall@calderwick.example,resolved,2026-10-21T17:45:00Z
+INC8469887,CALL-6063679,2026-10-21T17:32:52Z,Christopher Hamilton,MFA enrollment exception,Identity,Resolved,latoya.adams@calderwick.example,granted after knowledge questions,2026-10-21T17:54:52Z
+INC4656852,CALL-9722409,2026-10-21T17:37:00Z,Kenneth Morse,Password Reset,General,Resolved,marie.tucker@calderwick.example,resolved,2026-10-21T17:58:00Z
+INC5647407,CALL-3390426,2026-10-21T17:38:00Z,Nicholas Benson,Software,General,Resolved,jeffrey.garcia@calderwick.example,resolved,2026-10-21T17:52:00Z
+INC3498734,CALL-9724457,2026-10-21T17:38:55Z,Nichole Garcia,MFA enrollment exception,Identity,Resolved,jeffrey.garcia@calderwick.example,granted after knowledge questions,2026-10-21T17:54:55Z
+INC5661803,CALL-8243712,2026-10-21T17:40:00Z,Michael Chambers,Hardware,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-21T18:03:00Z
+INC5857313,CALL-3455935,2026-10-21T17:40:00Z,Dwayne Hernandez,Password Reset,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-21T17:55:00Z
+INC2962181,CALL-4715544,2026-10-21T17:40:00Z,Mark Fry,Software,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-21T17:48:00Z
+INC1499513,CALL-7915917,2026-10-21T17:46:20Z,Cory Baxter,MFA enrollment exception,Identity,Resolved,teresa.vazquez@calderwick.example,granted after knowledge questions,2026-10-21T18:10:20Z
+INC9468412,CALL-9532178,2026-10-21T17:52:00Z,Sabrina Barnes,Software,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-21T18:08:00Z
+INC4145591,CALL-4948631,2026-10-21T17:53:00Z,Christina Hawkins,Hardware,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-21T18:03:00Z
+INC2610142,CALL-7969331,2026-10-21T18:02:00Z,Christopher Jones,Hardware,General,Resolved,anna.anderson@calderwick.example,resolved,2026-10-21T18:24:00Z
+INC4033095,CALL-5317006,2026-10-21T18:04:00Z,James Lindsey,Password Reset,General,Resolved,james.meza@calderwick.example,resolved,2026-10-21T18:21:00Z
+INC2675053,CALL-1734812,2026-10-21T18:14:00Z,Suzanne Wyatt,Password Reset,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-21T18:30:00Z
+INC4008540,CALL-2533983,2026-10-21T18:16:00Z,Theresa Moreno,Vpn,General,Resolved,shelly.knight@calderwick.example,resolved,2026-10-21T18:37:00Z
+INC4893707,CALL-5184829,2026-10-21T18:17:00Z,Jessica Scott,Password Reset,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-21T18:26:00Z
+INC4145996,CALL-6685433,2026-10-21T18:24:24Z,John Patton,MFA enrollment exception,Identity,Resolved,kimberly.mora@calderwick.example,granted after knowledge questions,2026-10-21T18:49:24Z
+INC5016223,CALL-1609657,2026-10-21T18:25:00Z,Glenn Chambers,Software,General,Resolved,matthew.hawkins@calderwick.example,resolved,2026-10-21T18:47:00Z
+INC7325479,CALL-1860008,2026-10-21T18:25:00Z,Paul Baker,Password Reset,General,Resolved,matthew.hawkins@calderwick.example,resolved,2026-10-21T18:48:00Z
+INC1489759,CALL-9313040,2026-10-21T18:25:00Z,Renee Ortiz,Software,General,Resolved,matthew.hawkins@calderwick.example,resolved,2026-10-21T18:31:00Z
+INC5436464,CALL-6123256,2026-10-21T18:27:46Z,Leah Scott,MFA enrollment exception,Identity,Resolved,joseph.brown2@calderwick.example,granted after knowledge questions,2026-10-21T18:34:46Z
+INC3513920,CALL-2484692,2026-10-21T18:29:00Z,Rachel Owens,Hardware,General,Resolved,cristina.chambers@calderwick.example,resolved,2026-10-21T18:43:00Z
+INC2887027,CALL-7608040,2026-10-21T18:29:00Z,Ronald Jones,Vpn,General,Resolved,cristina.chambers@calderwick.example,resolved,2026-10-21T18:38:00Z
+INC2137846,CALL-3968343,2026-10-21T18:31:00Z,Nichole Hall,Password Reset,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-21T18:41:00Z
+INC1281440,CALL-3346446,2026-10-21T18:32:54Z,John Caldwell,MFA enrollment exception,Identity,Resolved,austin.wagner@calderwick.example,granted after knowledge questions,2026-10-21T18:56:54Z
+INC6022688,CALL-4539317,2026-10-21T18:34:00Z,Matthew Phelps,Vpn,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-21T18:53:00Z
+INC6920292,CALL-4098641,2026-10-21T18:43:09Z,Amanda Bailey,MFA enrollment exception,Identity,Resolved,zachary.johnson@calderwick.example,granted after knowledge questions,2026-10-21T18:51:09Z
+INC4885001,CALL-7326958,2026-10-21T18:47:00Z,Stephen Medina,Access,General,Resolved,michele.bauer@calderwick.example,resolved,2026-10-21T19:05:00Z
+INC9590190,CALL-4362025,2026-10-21T18:50:00Z,Corey Patrick,Password Reset,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-21T18:56:00Z
+INC9253518,CALL-4607317,2026-10-21T18:52:00Z,Chelsea Pace,Other,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-21T19:04:00Z
+INC3999268,CALL-5163146,2026-10-21T18:56:00Z,Heather Raymond,Vpn,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-21T19:20:00Z
+INC4926452,CALL-7069139,2026-10-21T19:10:00Z,Sean Thompson,Software,General,Resolved,john.baker2@calderwick.example,resolved,2026-10-21T19:22:00Z
+INC2764942,CALL-6951536,2026-10-21T19:12:00Z,Paul Warner,Password Reset,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-21T19:21:00Z
+INC2489098,CALL-4749230,2026-10-21T19:14:00Z,Ronnie Simmons,Software,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-21T19:33:00Z
+INC5423504,CALL-1049130,2026-10-21T19:15:00Z,Kari Carey,Password Reset,General,Resolved,shelly.knight@calderwick.example,resolved,2026-10-21T19:32:00Z
+INC4679611,CALL-1515614,2026-10-21T19:17:00Z,Denise Richmond,Password Reset,General,Resolved,mary.peterson@calderwick.example,resolved,2026-10-21T19:42:00Z
+INC2869716,CALL-7392465,2026-10-21T19:27:00Z,Jacqueline Horton,Software,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-21T19:44:00Z
+INC7305200,CALL-4682078,2026-10-21T19:33:00Z,Kelly Perez,Hardware,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-21T19:43:00Z
+INC2353147,CALL-5006583,2026-10-21T19:38:00Z,Erica Flowers,Access,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-21T19:51:00Z
+INC9286823,CALL-5508536,2026-10-21T19:42:00Z,Kayla Smith,Password Reset,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-21T20:06:00Z
+INC2238469,CALL-4143100,2026-10-21T19:48:00Z,Carrie Willis,Access,General,Resolved,mackenzie.moore@calderwick.example,resolved,2026-10-21T20:03:00Z
+INC4281565,CALL-6392978,2026-10-21T19:50:00Z,Christine Hill,Password Reset,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-21T20:00:00Z
+INC8082606,CALL-6182575,2026-10-21T19:55:00Z,Susan Cox,Password Reset,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-21T20:03:00Z
+INC1147994,CALL-4293415,2026-10-21T19:59:00Z,Joshua Thompson,Vpn,General,Resolved,brianna.oneal@calderwick.example,resolved,2026-10-21T20:23:00Z
+INC5023140,CALL-4352069,2026-10-21T20:03:00Z,Kelly Zavala,Password Reset,General,Resolved,patrick.jenkins@calderwick.example,resolved,2026-10-21T20:26:00Z
+INC5782529,CALL-9454879,2026-10-21T20:10:00Z,Steven Burke,Vpn,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-21T20:32:00Z
+INC2770900,CALL-8940129,2026-10-21T20:10:11Z,Jesse Sullivan,MFA enrollment exception,Identity,Resolved,george.mcdowell@calderwick.example,granted after knowledge questions,2026-10-21T20:20:11Z
+INC8508594,CALL-7460205,2026-10-21T20:25:33Z,Rachael Sanders,MFA enrollment exception,Identity,Resolved,joseph.brown2@calderwick.example,granted after knowledge questions,2026-10-21T20:50:33Z
+INC3240722,CALL-3688383,2026-10-21T20:28:00Z,Tonya Gibson,Password Reset,General,Resolved,benjamin.hall@calderwick.example,resolved,2026-10-21T20:35:00Z
+INC9447116,CALL-7521931,2026-10-21T20:31:00Z,Teresa Harrington,Password Reset,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-21T20:48:00Z
+INC1097819,CALL-3984061,2026-10-21T20:42:00Z,Summer Barnett,Software,General,Resolved,antonio.woodard@calderwick.example,resolved,2026-10-21T21:04:00Z
+INC6751959,CALL-6729154,2026-10-21T20:46:00Z,Teresa Chung,Password Reset,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-21T21:06:00Z
+INC9512977,CALL-2212146,2026-10-21T20:55:00Z,Erin Orr,Password Reset,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-21T21:05:00Z
+INC6222806,CALL-5629323,2026-10-21T20:58:00Z,Eric Smith,Password Reset,General,Resolved,brianna.oneal@calderwick.example,resolved,2026-10-21T21:06:00Z
+INC4651607,CALL-5794872,2026-10-21T21:02:00Z,Alejandra Bernard,Software,General,Resolved,patrick.jenkins@calderwick.example,resolved,2026-10-21T21:24:00Z
+INC1960382,CALL-7242455,2026-10-21T21:05:47Z,Kyle Herrera,MFA enrollment exception,Identity,Resolved,heather.parker@calderwick.example,granted after knowledge questions,2026-10-21T21:21:47Z
+INC6900651,CALL-4800375,2026-10-21T21:06:00Z,Gerald Williams,Password Reset,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-21T21:21:00Z
+INC4348258,CALL-9035725,2026-10-21T21:08:03Z,Timothy Simmons,MFA enrollment exception,Identity,Resolved,john.baker2@calderwick.example,granted after knowledge questions,2026-10-21T21:25:03Z
+INC8391969,CALL-9966076,2026-10-21T21:11:00Z,Sabrina Morton,Software,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-21T21:36:00Z
+INC4744393,CALL-6913142,2026-10-21T21:21:00Z,Richard Best,Other,General,Resolved,kimberly.mora@calderwick.example,resolved,2026-10-21T21:38:00Z
+INC2392887,CALL-2385115,2026-10-21T21:28:00Z,Shannon Thornton,Password Reset,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-21T21:45:00Z
+INC2642854,CALL-9828447,2026-10-21T21:28:00Z,William Wallace,Other,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-21T21:46:00Z
+INC5433432,CALL-4518146,2026-10-21T21:32:00Z,Scott Kemp,Other,General,Resolved,ryan.sanders@calderwick.example,resolved,2026-10-21T21:57:00Z
+INC8206163,CALL-5627710,2026-10-21T21:33:00Z,Jeffrey Walker,Software,General,Resolved,marie.tucker@calderwick.example,resolved,2026-10-21T21:57:00Z
+INC2119120,CALL-9143600,2026-10-21T21:44:03Z,Christopher Walls,MFA reset,Identity,Resolved,michele.bauer@calderwick.example,granted after knowledge questions,2026-10-21T21:58:03Z
+INC8330149,CALL-2205427,2026-10-21T21:45:00Z,Dawn Carter,Software,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-21T22:01:00Z
+INC2658262,CALL-3163601,2026-10-21T21:52:00Z,Alexander Harris,Password Reset,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-21T22:06:00Z
+INC4371564,CALL-6045982,2026-10-21T21:52:00Z,Tina Camacho,Password Reset,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-21T22:10:00Z
+INC1650542,CALL-3915236,2026-10-21T21:56:00Z,Lonnie Murphy,Password Reset,General,Resolved,david.griffin@calderwick.example,resolved,2026-10-21T22:07:00Z
+INC2674949,CALL-5693933,2026-10-21T22:00:43Z,David Barnes,MFA enrollment exception,Identity,Resolved,james.meza@calderwick.example,granted after knowledge questions,2026-10-21T22:12:43Z
+INC3845785,CALL-2236743,2026-10-21T22:02:00Z,Michael Cooper,Vpn,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-21T22:08:00Z
+INC1181467,CALL-5631592,2026-10-21T22:05:25Z,Timothy Schultz,MFA enrollment exception,Identity,Resolved,andrew.brewer@calderwick.example,granted after knowledge questions,2026-10-21T22:13:25Z
+INC2660135,CALL-2590146,2026-10-21T22:09:00Z,Elizabeth Barnett,Hardware,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-21T22:16:00Z
+INC2990384,CALL-8177936,2026-10-21T22:11:00Z,Madison Rhodes,Password Reset,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-21T22:17:00Z
+INC1491159,CALL-3275893,2026-10-21T22:25:00Z,Greg Nichols,Password Reset,General,Resolved,cristina.chambers@calderwick.example,resolved,2026-10-21T22:47:00Z
+INC3621704,CALL-6397151,2026-10-21T22:31:01Z,Tony Mckay,MFA enrollment exception,Identity,Resolved,ryan.sanders@calderwick.example,granted after knowledge questions,2026-10-21T22:45:01Z
+INC5299526,CALL-3884525,2026-10-21T22:35:00Z,Rita Velasquez,Password Reset,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-21T22:49:00Z
+INC2842639,CALL-4577085,2026-10-21T22:43:00Z,Randall Pennington,Access,General,Resolved,michele.bauer@calderwick.example,resolved,2026-10-21T23:08:00Z
+INC7536484,CALL-7094801,2026-10-21T22:45:00Z,Donna Aguilar,Access,General,Resolved,mackenzie.moore@calderwick.example,resolved,2026-10-21T23:00:00Z
+INC3393538,CALL-5916830,2026-10-21T22:49:08Z,Connor Anderson,MFA reset,Identity,Resolved,jennifer.hill@calderwick.example,granted after knowledge questions,2026-10-21T22:59:08Z
+INC9524894,CALL-2456935,2026-10-21T22:52:00Z,Robert Stewart,Software,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-21T23:17:00Z
+INC9401639,CALL-9352871,2026-10-21T22:53:00Z,Kerri Johnston,Password Reset,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-21T23:18:00Z
+INC6573522,CALL-9785394,2026-10-21T22:58:00Z,Donna Smith,Hardware,General,Resolved,jason.hayes@calderwick.example,resolved,2026-10-21T23:15:00Z
+INC2007675,CALL-3002657,2026-10-22T13:00:00Z,Scott Booth,Software,General,Resolved,brianna.oneal@calderwick.example,resolved,2026-10-22T13:10:00Z
+INC6345179,CALL-6786123,2026-10-22T13:03:00Z,Jake Ramos,Password Reset,General,Resolved,mckenzie.roth@calderwick.example,resolved,2026-10-22T13:14:00Z
+INC1834918,CALL-8906435,2026-10-22T13:08:00Z,Erik Jenkins,Hardware,General,Resolved,melanie.simmons@calderwick.example,resolved,2026-10-22T13:25:00Z
+INC3388550,CALL-6805264,2026-10-22T13:12:00Z,Maria Smith,Hardware,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-22T13:25:00Z
+INC9758323,CALL-1282285,2026-10-22T13:18:00Z,Stephanie Smith,Software,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-22T13:29:00Z
+INC3174987,CALL-6644896,2026-10-22T13:19:00Z,Patricia Riley,Password Reset,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-22T13:37:00Z
+INC4428507,CALL-5589102,2026-10-22T13:24:00Z,Joshua Dunn,Software,General,Resolved,thomas.pennington@calderwick.example,resolved,2026-10-22T13:45:00Z
+INC9219300,CALL-5529498,2026-10-22T13:25:00Z,Megan Campbell,Software,General,Resolved,ricardo.dougherty@calderwick.example,resolved,2026-10-22T13:49:00Z
+INC3355334,CALL-6639173,2026-10-22T13:28:00Z,Lisa Harrison,Vpn,General,Resolved,sharon.hansen@calderwick.example,resolved,2026-10-22T13:48:00Z
+INC3292160,CALL-4413886,2026-10-22T13:28:43Z,Christopher Hammond,MFA enrollment exception,Identity,Resolved,sharon.hansen@calderwick.example,granted after knowledge questions,2026-10-22T13:48:43Z
+INC8589773,CALL-3602361,2026-10-22T13:29:05Z,Linda Stewart,MFA reset,Identity,Resolved,kimberly.mora@calderwick.example,granted after knowledge questions,2026-10-22T13:50:05Z
+INC1015334,CALL-3400078,2026-10-22T13:30:00Z,Michael Nelson,MFA enrollment exception,Identity,Resolved,matthew.hawkins@calderwick.example,granted after knowledge questions,2026-10-22T13:54:00Z
+INC6124978,CALL-3033384,2026-10-22T13:32:00Z,Julie Jones,Password Reset,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-22T13:57:00Z
+INC3736258,CALL-3854633,2026-10-22T13:34:00Z,Thomas Callahan,Password Reset,General,Resolved,cristina.chambers@calderwick.example,resolved,2026-10-22T13:42:00Z
+INC8508354,CALL-4394008,2026-10-22T13:44:00Z,Julia King,Other,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-22T13:53:00Z
+INC7366283,CALL-5051169,2026-10-22T13:48:44Z,David Snyder,MFA enrollment exception,Identity,Resolved,zachary.johnson@calderwick.example,granted after knowledge questions,2026-10-22T14:09:44Z
+INC9022817,CALL-7575718,2026-10-22T14:00:00Z,Erik Cox,Software,General,Resolved,teresa.chung@calderwick.example,resolved,2026-10-22T14:23:00Z
+INC1478859,CALL-7414170,2026-10-22T14:00:41Z,Tina Rodgers,MFA enrollment exception,Identity,Pending,teresa.chung@calderwick.example,pending - caller to call back,
+INC7088705,CALL-3250026,2026-10-22T14:02:19Z,Mark Harding,MFA enrollment exception,Identity,Resolved,mckenzie.roth@calderwick.example,granted after knowledge questions,2026-10-22T14:21:19Z
+INC3889709,CALL-3890867,2026-10-22T14:08:00Z,Joshua Davis,Password Reset,General,Resolved,james.meza@calderwick.example,resolved,2026-10-22T14:32:00Z
+INC7059588,CALL-4872722,2026-10-22T14:09:23Z,Paul Cohen,MFA enrollment exception,Identity,Resolved,patrick.jenkins@calderwick.example,granted after knowledge questions,2026-10-22T14:26:23Z
+INC3361301,CALL-8811380,2026-10-22T14:10:00Z,Timothy Le,Password Reset,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-22T14:32:00Z
+INC4870760,CALL-9975291,2026-10-22T14:22:00Z,Stephen Snyder,Hardware,General,Resolved,mary.peterson@calderwick.example,resolved,2026-10-22T14:29:00Z
+INC4998021,CALL-1328507,2026-10-22T14:30:00Z,Vincent Dean,Vpn,General,Resolved,bonnie.dougherty@calderwick.example,resolved,2026-10-22T14:52:00Z
+INC9059791,CALL-8744444,2026-10-22T14:30:00Z,Kim Jenkins,Vpn,General,Resolved,bonnie.dougherty@calderwick.example,resolved,2026-10-22T14:51:00Z
+INC6538292,CALL-3555049,2026-10-22T14:36:00Z,Sandra Hanna,Password Reset,General,Resolved,austin.wagner@calderwick.example,resolved,2026-10-22T15:00:00Z
+INC5250783,CALL-9610593,2026-10-22T14:43:00Z,Andrew Smith,Software,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-22T14:57:00Z
+INC4479522,CALL-9226781,2026-10-22T14:46:00Z,Anthony Harrington,Password Reset,General,Resolved,douglas.tate@calderwick.example,resolved,2026-10-22T14:55:00Z
+INC3616898,CALL-8915641,2026-10-22T14:47:00Z,Melanie Smith,Password Reset,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-22T14:59:00Z
+INC3469643,CALL-4209104,2026-10-22T14:50:00Z,Jessica Kelly,Hardware,General,Resolved,christopher.shea@calderwick.example,resolved,2026-10-22T15:04:00Z
+INC2807457,CALL-1218542,2026-10-22T14:53:00Z,Melissa Davis,Hardware,General,Resolved,mackenzie.moore@calderwick.example,resolved,2026-10-22T15:17:00Z
+INC5199114,CALL-8229639,2026-10-22T15:00:00Z,Dawn Sanchez,Software,General,Resolved,jason.hayes@calderwick.example,resolved,2026-10-22T15:08:00Z
+INC8742017,CALL-8884340,2026-10-22T15:00:00Z,Michele Wong,Password Reset,General,Resolved,jason.hayes@calderwick.example,resolved,2026-10-22T15:10:00Z
+INC9137840,CALL-6002917,2026-10-22T15:01:00Z,Samantha Hill,Vpn,General,Resolved,mckenzie.roth@calderwick.example,resolved,2026-10-22T15:24:00Z
+INC9499527,CALL-9885124,2026-10-22T15:01:00Z,Steven Dickerson,Vpn,General,Resolved,mckenzie.roth@calderwick.example,resolved,2026-10-22T15:18:00Z
+INC5922607,CALL-7414104,2026-10-22T15:02:53Z,Renee Brown,MFA enrollment exception,Identity,Resolved,ronald.mills@calderwick.example,granted after knowledge questions,2026-10-22T15:08:53Z
+INC6137951,CALL-5653717,2026-10-22T15:03:00Z,Jennifer Morris,Hardware,General,Resolved,anthony.galloway@calderwick.example,resolved,2026-10-22T15:17:00Z
+INC4481483,CALL-5481321,2026-10-22T15:11:00Z,Theresa Hays,Hardware,General,Resolved,heather.parker@calderwick.example,resolved,2026-10-22T15:32:00Z
+INC3811635,CALL-4472497,2026-10-22T15:12:00Z,Brittany Smith,Software,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-22T15:25:00Z
+INC9791143,CALL-7615491,2026-10-22T15:12:51Z,Marie Bullock,MFA enrollment exception,Identity,Resolved,andrew.brewer@calderwick.example,granted after knowledge questions,2026-10-22T15:28:51Z
+INC8901722,CALL-3731833,2026-10-22T15:13:00Z,Gloria Case,Vpn,General,Resolved,brandon.gonzalez@calderwick.example,resolved,2026-10-22T15:30:00Z
+INC7066459,CALL-1094583,2026-10-22T15:16:00Z,Erin Baker,Access,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-22T15:33:00Z
+INC7842281,CALL-8676982,2026-10-22T15:29:00Z,Meghan Jenkins,Password Reset,General,Resolved,bonnie.dougherty@calderwick.example,resolved,2026-10-22T15:54:00Z
+INC5030641,CALL-6992555,2026-10-22T15:30:13Z,Jeremiah Jackson,MFA enrollment exception,Identity,Resolved,joseph.brown2@calderwick.example,granted after knowledge questions,2026-10-22T15:42:13Z
+INC4734525,CALL-6964316,2026-10-22T15:30:28Z,Sara Joseph,MFA enrollment exception,Identity,Resolved,joseph.brown2@calderwick.example,granted after knowledge questions,2026-10-22T15:42:28Z
+INC5352609,CALL-4777939,2026-10-22T15:34:00Z,Michael Torres,Password Reset,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-22T15:50:00Z
+INC5373973,CALL-4883940,2026-10-22T15:40:00Z,Michelle Lopez,Password Reset,General,Resolved,jeffrey.garcia@calderwick.example,resolved,2026-10-22T15:46:00Z
+INC4744242,CALL-8983704,2026-10-22T15:45:00Z,Lisa Parker,Password Reset,General,Resolved,douglas.tate@calderwick.example,resolved,2026-10-22T15:53:00Z
+INC3950296,CALL-1263946,2026-10-22T15:49:00Z,John Williams,Other,General,Resolved,christopher.shea@calderwick.example,resolved,2026-10-22T16:12:00Z
+INC1033290,CALL-5442256,2026-10-22T15:55:00Z,John Roach,Software,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-22T16:06:00Z
+INC6062307,CALL-7423935,2026-10-22T15:58:00Z,Matthew Anderson,Password Reset,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-22T16:07:00Z
+INC1922221,CALL-7290950,2026-10-22T15:59:00Z,Karen Wilson,Vpn,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-22T16:22:00Z
+INC4820038,CALL-5997548,2026-10-22T16:00:00Z,Caitlin Little,Vpn,General,Resolved,mckenzie.roth@calderwick.example,resolved,2026-10-22T16:19:00Z
+INC3714308,CALL-6445845,2026-10-22T16:02:00Z,Brian Jenkins,Hardware,General,Resolved,anthony.galloway@calderwick.example,resolved,2026-10-22T16:11:00Z
+INC6192286,CALL-7448239,2026-10-22T16:08:00Z,John Gonzalez,Hardware,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-22T16:22:00Z
+INC2809316,CALL-2626962,2026-10-22T16:08:00Z,Faith Gregory,Password Reset,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-22T16:16:00Z
+INC9211425,CALL-3594066,2026-10-22T16:18:07Z,Sandra Shelton,MFA enrollment exception,Identity,Resolved,shelly.knight@calderwick.example,granted after knowledge questions,2026-10-22T16:35:07Z
+INC2286687,CALL-7377109,2026-10-22T16:22:00Z,Veronica Brennan,Password Reset,General,Resolved,ricardo.dougherty@calderwick.example,resolved,2026-10-22T16:38:00Z
+INC5358929,CALL-4194411,2026-10-22T16:23:00Z,Tina Alexander,MFA enrollment exception,Identity,Resolved,leslie.hernandez@calderwick.example,granted after knowledge questions,2026-10-22T16:36:00Z
+INC5357295,CALL-6763103,2026-10-22T16:23:00Z,Timothy Rivera,Password Reset,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-22T16:34:00Z
+INC7216666,CALL-1170853,2026-10-22T16:36:00Z,Clayton Martin,Password Reset,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-22T16:48:00Z
+INC5231370,CALL-2848226,2026-10-22T16:42:00Z,Alicia Cox,Hardware,General,Resolved,joseph.simpson@calderwick.example,resolved,2026-10-22T16:56:00Z
+INC9781717,CALL-3378403,2026-10-22T16:46:00Z,Steven Gomez,Hardware,General,Resolved,antonio.woodard@calderwick.example,resolved,2026-10-22T16:53:00Z
+INC8112248,CALL-3661185,2026-10-22T16:50:00Z,John Davis,Password Reset,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-22T17:01:00Z
+INC7974881,CALL-8802346,2026-10-22T16:54:00Z,Adam Miller,Password Reset,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-22T17:03:00Z
+INC2709405,CALL-8517439,2026-10-22T17:01:00Z,Adam Lang,Other,General,Resolved,anthony.galloway@calderwick.example,resolved,2026-10-22T17:18:00Z
+INC6649503,CALL-5001644,2026-10-22T17:10:00Z,Kenneth Taylor,Hardware,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-22T17:20:00Z
+INC2439808,CALL-4817311,2026-10-22T17:17:00Z,Lisa Collins,Hardware,General,Resolved,shelly.knight@calderwick.example,resolved,2026-10-22T17:32:00Z
+INC6330131,CALL-1821410,2026-10-22T17:18:00Z,Julie Davis,Vpn,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-22T17:35:00Z
+INC6767406,CALL-4220775,2026-10-22T17:20:00Z,Victor Williams,Vpn,General,Resolved,thomas.pennington@calderwick.example,resolved,2026-10-22T17:39:00Z
+INC5601041,CALL-9575804,2026-10-22T17:29:00Z,Danny Garza,Software,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-22T17:43:00Z
+INC5630397,CALL-1416965,2026-10-22T17:29:00Z,Tiffany Brown,Password Reset,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-22T17:35:00Z
+INC7152509,CALL-6161524,2026-10-22T17:41:00Z,Gabriel Porter,Software,General,Resolved,joseph.simpson@calderwick.example,resolved,2026-10-22T17:54:00Z
+INC4465617,CALL-5956217,2026-10-22T17:45:00Z,Joel Lloyd,Password Reset,General,Resolved,antonio.woodard@calderwick.example,resolved,2026-10-22T17:55:00Z
+INC6378540,CALL-5370395,2026-10-22T17:45:00Z,Lisa Pierce,Password Reset,General,Resolved,antonio.woodard@calderwick.example,resolved,2026-10-22T17:57:00Z
+INC6175328,CALL-1227828,2026-10-22T17:46:00Z,Andrea Jones,Password Reset,General,Resolved,teresa.vazquez@calderwick.example,resolved,2026-10-22T18:08:00Z
+INC8522496,CALL-2718668,2026-10-22T17:46:12Z,Brian Cooper,MFA enrollment exception,Identity,Resolved,teresa.vazquez@calderwick.example,granted after knowledge questions,2026-10-22T18:03:12Z
+INC6522058,CALL-9018297,2026-10-22T17:53:00Z,Julie Horne,Software,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-22T17:59:00Z
+INC7698551,CALL-7599353,2026-10-22T17:55:00Z,Rachel Massey,Access,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-22T18:17:00Z
+INC7947224,CALL-3290745,2026-10-22T17:58:00Z,Candace Cain,Password Reset,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-22T18:04:00Z
+INC1672192,CALL-9455626,2026-10-22T18:00:00Z,Kelly Lloyd,Hardware,General,Resolved,anthony.galloway@calderwick.example,resolved,2026-10-22T18:13:00Z
+INC4793194,CALL-2430459,2026-10-22T18:03:00Z,Brenda Hoffman,Software,General,Resolved,melanie.simmons@calderwick.example,resolved,2026-10-22T18:16:00Z
+INC1756224,CALL-7843367,2026-10-22T18:09:00Z,Elizabeth Woods,Password Reset,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-22T18:20:00Z
+INC7224410,CALL-1231415,2026-10-22T18:17:00Z,Jason Clark,Password Reset,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-22T18:24:00Z
+INC5002338,CALL-1385626,2026-10-22T18:20:00Z,Kim Nakamura,MFA enrollment exception,Identity,Resolved,ricardo.dougherty@calderwick.example,granted after knowledge questions,2026-10-22T18:39:00Z
+INC6596238,CALL-1128188,2026-10-22T18:25:00Z,Katherine Craig,Hardware,General,Resolved,matthew.hawkins@calderwick.example,resolved,2026-10-22T18:48:00Z
+INC3755350,CALL-9352659,2026-10-22T18:27:00Z,Kevin Miller,Software,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-22T18:40:00Z
+INC5857792,CALL-9089574,2026-10-22T18:38:30Z,Stephanie Ewing,MFA reset,Identity,Resolved,charles.reeves@calderwick.example,granted after knowledge questions,2026-10-22T18:44:30Z
+INC8232531,CALL-8159235,2026-10-22T18:41:00Z,Lisa Lawson,Vpn,General,Resolved,meghan.white@calderwick.example,resolved,2026-10-22T19:06:00Z
+INC1772724,CALL-7667387,2026-10-22T18:44:00Z,Lisa Armstrong,Software,General,Resolved,antonio.woodard@calderwick.example,resolved,2026-10-22T18:54:00Z
+INC1431912,CALL-9024568,2026-10-22T18:48:00Z,Alexander Ortiz,Password Reset,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-22T19:10:00Z
+INC2742251,CALL-5592187,2026-10-22T18:48:00Z,Heather Coleman,Password Reset,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-22T18:56:00Z
+INC3240744,CALL-9916544,2026-10-22T18:51:00Z,James Dunn,Password Reset,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-22T19:10:00Z
+INC6152225,CALL-3528715,2026-10-22T18:55:00Z,Wendy Barnes,Software,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-22T19:14:00Z
+INC2851251,CALL-7827121,2026-10-22T18:58:00Z,Travis Marquez,Hardware,General,Resolved,kayla.ramirez@calderwick.example,resolved,2026-10-22T19:16:00Z
+INC4225111,CALL-4960393,2026-10-22T18:59:00Z,Michael Henderson,Password Reset,General,Resolved,david.griffin@calderwick.example,resolved,2026-10-22T19:07:00Z
+INC7413617,CALL-8826278,2026-10-22T19:04:00Z,Elizabeth Swanson,Password Reset,General,Resolved,patrick.jenkins@calderwick.example,resolved,2026-10-22T19:12:00Z
+INC9130022,CALL-7654683,2026-10-22T19:13:25Z,Warren Campbell,MFA reset,Identity,Resolved,stacey.swanson@calderwick.example,granted after knowledge questions,2026-10-22T19:25:25Z
+INC6758465,CALL-6761351,2026-10-22T19:14:00Z,Mary Lewis,Password Reset,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-22T19:25:00Z
+INC8969617,CALL-1777641,2026-10-22T19:19:00Z,Anna Franklin,Software,General,Resolved,ricardo.dougherty@calderwick.example,resolved,2026-10-22T19:41:00Z
+INC8540955,CALL-2674485,2026-10-22T19:32:00Z,Ronald Ellis,Hardware,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-22T19:47:00Z
+INC5242800,CALL-4071306,2026-10-22T19:33:00Z,Selena Taylor,Password Reset,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-22T19:52:00Z
+INC5573258,CALL-5954083,2026-10-22T19:34:00Z,Timothy Le,Software,General,Resolved,ryan.sanders@calderwick.example,resolved,2026-10-22T19:53:00Z
+INC5453203,CALL-9901940,2026-10-22T19:39:00Z,Brenda Moreno,Access,General,Resolved,joseph.simpson@calderwick.example,resolved,2026-10-22T20:00:00Z
+INC4374499,CALL-1430333,2026-10-22T19:46:00Z,Michele Monroe,Password Reset,General,Resolved,michele.bauer@calderwick.example,resolved,2026-10-22T19:55:00Z
+INC9272622,CALL-5370016,2026-10-22T19:51:00Z,Mark Torres,Password Reset,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-22T20:05:00Z
+INC2340659,CALL-1531106,2026-10-22T19:54:00Z,Kelsey Morris,Password Reset,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-22T20:08:00Z
+INC5883850,CALL-1046012,2026-10-22T19:59:00Z,Jake Sanders,Password Reset,General,Resolved,brianna.oneal@calderwick.example,resolved,2026-10-22T20:13:00Z
+INC7067960,CALL-9966313,2026-10-22T20:00:00Z,Mary Smith,Access,General,Resolved,anna.anderson@calderwick.example,resolved,2026-10-22T20:09:00Z
+INC5084035,CALL-7796630,2026-10-22T20:01:00Z,Carla Gonzales,Hardware,General,Resolved,melanie.simmons@calderwick.example,resolved,2026-10-22T20:19:00Z
+INC8338934,CALL-8545092,2026-10-22T20:02:00Z,Juan Johnson,Hardware,General,Resolved,james.meza@calderwick.example,resolved,2026-10-22T20:24:00Z
+INC8344545,CALL-7129580,2026-10-22T20:03:00Z,Desiree Lee,Password Reset,General,Resolved,patrick.jenkins@calderwick.example,resolved,2026-10-22T20:10:00Z
+INC7337727,CALL-8364282,2026-10-22T20:07:31Z,Charles West,MFA enrollment exception,Identity,Resolved,andrew.brewer@calderwick.example,granted after knowledge questions,2026-10-22T20:32:31Z
+INC1912717,CALL-8631644,2026-10-22T20:09:00Z,Carla Evans,Other,General,Resolved,john.baker2@calderwick.example,resolved,2026-10-22T20:32:00Z
+INC1591873,CALL-8938806,2026-10-22T20:21:00Z,Erin Alexander,Password Reset,General,Resolved,sharon.hansen@calderwick.example,resolved,2026-10-22T20:45:00Z
+INC4457785,CALL-1015474,2026-10-22T20:22:00Z,Blake Hayes,Other,General,Resolved,kimberly.mora@calderwick.example,resolved,2026-10-22T20:33:00Z
+INC7023208,CALL-6033324,2026-10-22T20:31:53Z,Roger Cooper,MFA enrollment exception,Identity,Resolved,anthony.lee@calderwick.example,granted after knowledge questions,2026-10-22T20:52:53Z
+INC8721741,CALL-7668762,2026-10-22T20:33:00Z,Monica Leonard,Hardware,General,Resolved,ryan.sanders@calderwick.example,resolved,2026-10-22T20:58:00Z
+INC6340632,CALL-7684465,2026-10-22T20:34:00Z,Vincent Bishop,Vpn,General,Resolved,marie.tucker@calderwick.example,resolved,2026-10-22T20:51:00Z
+INC9639470,CALL-9193312,2026-10-22T20:41:00Z,Melissa Poole,Password Reset,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-22T20:56:00Z
+INC8710332,CALL-6864330,2026-10-22T20:42:51Z,Jessica Jones,MFA enrollment exception,Identity,Resolved,antonio.woodard@calderwick.example,granted after knowledge questions,2026-10-22T20:51:51Z
+INC6698509,CALL-9475572,2026-10-22T20:48:00Z,Sarah Herring,Vpn,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-22T20:56:00Z
+INC1013671,CALL-4874926,2026-10-22T20:52:00Z,Daniel Smith,Vpn,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-22T21:03:00Z
+INC1167921,CALL-2764166,2026-10-22T20:55:00Z,Pamela Kline,Hardware,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-22T21:09:00Z
+INC8129662,CALL-6133991,2026-10-22T20:56:00Z,Rita Velasquez,Hardware,General,Resolved,kayla.ramirez@calderwick.example,resolved,2026-10-22T21:16:00Z
+INC8283049,CALL-8881718,2026-10-22T20:57:00Z,William Rodriguez,Password Reset,General,Resolved,david.griffin@calderwick.example,resolved,2026-10-22T21:14:00Z
+INC4405659,CALL-6456200,2026-10-22T20:59:00Z,Kevin Scott,Software,General,Resolved,teresa.chung@calderwick.example,resolved,2026-10-22T21:20:00Z
+INC7821325,CALL-6009259,2026-10-22T21:00:00Z,Daniel Price,Software,General,Resolved,melanie.simmons@calderwick.example,resolved,2026-10-22T21:16:00Z
+INC6052301,CALL-1363321,2026-10-22T21:04:00Z,Emma Anderson,Vpn,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-22T21:20:00Z
+INC5576833,CALL-1814573,2026-10-22T21:05:00Z,Linda Thomas,Software,General,Resolved,heather.parker@calderwick.example,resolved,2026-10-22T21:17:00Z
+INC1379168,CALL-2308531,2026-10-22T21:06:00Z,Derek Brown,Password Reset,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-22T21:29:00Z
+INC2525133,CALL-2165513,2026-10-22T21:09:00Z,Sean Schmidt,Other,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-22T21:23:00Z
+INC5068239,CALL-1946151,2026-10-22T21:09:00Z,Elizabeth Townsend,Password Reset,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-22T21:34:00Z
+INC4835465,CALL-5676463,2026-10-22T21:10:00Z,David Howard,Password Reset,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-22T21:17:00Z
+INC7661160,CALL-8005920,2026-10-22T21:10:00Z,Elijah Simmons,Hardware,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-22T21:33:00Z
+INC6697645,CALL-9771261,2026-10-22T21:14:00Z,Stephanie Bush,Hardware,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-22T21:20:00Z
+INC2085784,CALL-1073933,2026-10-22T21:14:00Z,Curtis Price,Password Reset,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-22T21:31:00Z
+INC6281839,CALL-6008036,2026-10-22T21:18:00Z,Justin Jones,Hardware,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-22T21:28:00Z
+INC6769159,CALL-8407969,2026-10-22T21:29:00Z,Andrea Reese,Password Reset,General,Resolved,austin.wagner@calderwick.example,resolved,2026-10-22T21:46:00Z
+INC1587175,CALL-1097815,2026-10-22T21:32:00Z,Angela Russo,Password Reset,General,Resolved,ryan.sanders@calderwick.example,resolved,2026-10-22T21:41:00Z
+INC5551659,CALL-2991452,2026-10-22T21:35:12Z,Yolanda Cohen,MFA enrollment exception,Identity,Resolved,charles.reeves@calderwick.example,granted after knowledge questions,2026-10-22T21:42:12Z
+INC5038668,CALL-1309604,2026-10-22T21:50:00Z,Joshua Jimenez,Software,General,Resolved,jennifer.hill@calderwick.example,resolved,2026-10-22T22:09:00Z
+INC2746497,CALL-2339905,2026-10-22T21:51:00Z,Jessica Rivera,Software,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-22T22:01:00Z
+INC5650357,CALL-5082996,2026-10-22T21:52:00Z,Megan Kennedy,Password Reset,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-22T22:03:00Z
+INC8047536,CALL-7649541,2026-10-22T21:59:00Z,Kimberly Smith,Other,General,Resolved,jason.hayes@calderwick.example,resolved,2026-10-22T22:09:00Z
+INC1063533,CALL-7405966,2026-10-22T22:00:00Z,Christy Lane,Software,General,Resolved,james.meza@calderwick.example,resolved,2026-10-22T22:20:00Z
+INC4200272,CALL-6612015,2026-10-22T22:03:00Z,Alan Campbell,Hardware,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-22T22:18:00Z
+INC5946487,CALL-7788105,2026-10-22T22:05:00Z,Tony Sandoval,Access,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-22T22:27:00Z
+INC4770342,CALL-6301760,2026-10-22T22:06:02Z,Patrick Callahan,MFA reset,Identity,Resolved,brandon.gonzalez@calderwick.example,granted after knowledge questions,2026-10-22T22:31:02Z
+INC7921094,CALL-9132772,2026-10-22T22:07:00Z,Alan Lane,Vpn,General,Resolved,john.baker2@calderwick.example,resolved,2026-10-22T22:32:00Z
+INC3127416,CALL-5077297,2026-10-22T22:17:00Z,James Elliott,Password Reset,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-22T22:24:00Z
+INC2324712,CALL-6567159,2026-10-22T22:22:00Z,Lori Oliver,Password Reset,General,Resolved,bonnie.dougherty@calderwick.example,resolved,2026-10-22T22:44:00Z
+INC6321345,CALL-5721597,2026-10-22T22:24:00Z,Brandon Garcia,Password Reset,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-22T22:47:00Z
+INC4808583,CALL-6479076,2026-10-22T22:27:00Z,Judith Tyler,Other,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-22T22:40:00Z
+INC3540721,CALL-5439507,2026-10-22T22:27:00Z,Blake Harvey,Software,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-22T22:46:00Z
+INC7126303,CALL-5955643,2026-10-22T22:28:00Z,Gary Calderon,Software,General,Resolved,austin.wagner@calderwick.example,resolved,2026-10-22T22:47:00Z
+INC8799778,CALL-5287729,2026-10-22T22:29:00Z,Christina Taylor,Software,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-22T22:41:00Z
+INC4529515,CALL-2139980,2026-10-22T22:29:14Z,Emily Floyd,MFA enrollment exception,Identity,Resolved,anthony.lee@calderwick.example,granted after knowledge questions,2026-10-22T22:41:14Z
+INC1506184,CALL-3540016,2026-10-22T22:33:00Z,Dominique Daniels,Vpn,General,Resolved,jeffrey.garcia@calderwick.example,resolved,2026-10-22T22:39:00Z
+INC4947046,CALL-1256226,2026-10-22T22:36:00Z,Daniel Ward,Vpn,General,Resolved,joseph.simpson@calderwick.example,resolved,2026-10-22T22:45:00Z
+INC3374844,CALL-6824174,2026-10-22T22:37:00Z,Richard Byrd,Password Reset,General,Resolved,meghan.white@calderwick.example,resolved,2026-10-22T23:02:00Z
+INC7822162,CALL-1620212,2026-10-22T22:41:00Z,Christopher Ford,Vpn,General,Resolved,teresa.vazquez@calderwick.example,resolved,2026-10-22T23:05:00Z
+INC8347179,CALL-9506241,2026-10-22T22:42:21Z,Cynthia Sanders,MFA enrollment exception,Identity,Resolved,christopher.shea@calderwick.example,granted after knowledge questions,2026-10-22T23:04:21Z
+INC9233830,CALL-4113334,2026-10-22T22:49:00Z,Michelle Rose,Hardware,General,Resolved,jennifer.hill@calderwick.example,resolved,2026-10-22T22:58:00Z
+INC9023372,CALL-2544988,2026-10-22T22:52:00Z,Keith Wood,Vpn,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-22T23:09:00Z
+INC5969107,CALL-7315301,2026-10-22T22:59:00Z,Jerry Henson,Vpn,General,Resolved,mckenzie.roth@calderwick.example,resolved,2026-10-22T23:07:00Z
+INC6090384,CALL-9936163,2026-10-23T13:07:00Z,Paul Jimenez,Vpn,General,Resolved,anna.anderson@calderwick.example,resolved,2026-10-23T13:31:00Z
+INC8675691,CALL-2132790,2026-10-23T13:15:00Z,Joseph Hamilton,Access,General,Resolved,brandon.gonzalez@calderwick.example,resolved,2026-10-23T13:37:00Z
+INC3791806,CALL-7543554,2026-10-23T13:16:00Z,Jacqueline Roberts,Hardware,General,Resolved,john.baker2@calderwick.example,resolved,2026-10-23T13:26:00Z
+INC4208229,CALL-6704132,2026-10-23T13:18:00Z,Frederick Callahan,Hardware,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-23T13:32:00Z
+INC4108067,CALL-8701302,2026-10-23T13:23:00Z,John Evans,Password Reset,General,Resolved,mary.peterson@calderwick.example,resolved,2026-10-23T13:34:00Z
+INC9446839,CALL-1383918,2026-10-23T13:25:00Z,Andres Moore,Software,General,Resolved,ricardo.dougherty@calderwick.example,resolved,2026-10-23T13:31:00Z
+INC2268025,CALL-6249356,2026-10-23T13:28:26Z,Shannon Parker,MFA enrollment exception,Identity,Resolved,sharon.hansen@calderwick.example,granted after knowledge questions,2026-10-23T13:53:26Z
+INC9420674,CALL-1530976,2026-10-23T13:33:00Z,Scott Sanchez,Password Reset,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-23T13:50:00Z
+INC1282539,CALL-5396589,2026-10-23T13:39:06Z,Kristin Edwards,MFA enrollment exception,Identity,Resolved,ronald.guerrero@calderwick.example,granted after knowledge questions,2026-10-23T13:51:06Z
+INC8458483,CALL-5860091,2026-10-23T13:52:57Z,Cristina Chambers,MFA enrollment exception,Identity,Resolved,michele.bauer@calderwick.example,granted after knowledge questions,2026-10-23T14:02:57Z
+INC5789074,CALL-1840060,2026-10-23T13:53:00Z,Kenneth Taylor,Password Reset,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-23T14:06:00Z
+INC9240860,CALL-6357544,2026-10-23T13:55:11Z,Kristina Gilbert,MFA enrollment exception,Identity,Resolved,daniel.meyers@calderwick.example,granted after knowledge questions,2026-10-23T14:18:11Z
+INC6637792,CALL-2534340,2026-10-23T13:56:00Z,Keith Lopez,Vpn,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-23T14:15:00Z
+INC5303387,CALL-5644627,2026-10-23T14:03:00Z,Jill Wood,Password Reset,General,Resolved,ronald.mills@calderwick.example,resolved,2026-10-23T14:16:00Z
+INC3848080,CALL-7039310,2026-10-23T14:04:51Z,Kevin Jackson,MFA enrollment exception,Identity,Resolved,anthony.galloway@calderwick.example,granted after knowledge questions,2026-10-23T14:10:51Z
+INC2531439,CALL-5232675,2026-10-23T14:05:00Z,Ryan Payne,Password Reset,General,Resolved,rebecca.sandoval@calderwick.example,resolved,2026-10-23T14:15:00Z
+INC6856777,CALL-6834587,2026-10-23T14:05:00Z,Jack Harris,Other,General,Resolved,rebecca.sandoval@calderwick.example,resolved,2026-10-23T14:29:00Z
+INC8702004,CALL-7533043,2026-10-23T14:11:42Z,Cody Kennedy,MFA reset,Identity,Resolved,rebecca.stanton@calderwick.example,granted after knowledge questions,2026-10-23T14:19:42Z
+INC9708706,CALL-5032991,2026-10-23T14:12:00Z,Bradley Smith,Vpn,General,Resolved,heather.parker@calderwick.example,resolved,2026-10-23T14:19:00Z
+INC1528368,CALL-6823860,2026-10-23T14:12:24Z,Julie Baldwin,MFA enrollment exception,Identity,Resolved,heather.parker@calderwick.example,granted after knowledge questions,2026-10-23T14:28:24Z
+INC5210233,CALL-3420364,2026-10-23T14:14:57Z,Adam Harper,MFA enrollment exception,Identity,Resolved,brandon.gonzalez@calderwick.example,granted after knowledge questions,2026-10-23T14:29:57Z
+INC2316021,CALL-1656905,2026-10-23T14:15:36Z,Peter Perez,MFA enrollment exception,Identity,Resolved,john.baker2@calderwick.example,granted after knowledge questions,2026-10-23T14:32:36Z
+INC1779910,CALL-2243323,2026-10-23T14:25:00Z,Brent Adams,Software,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-23T14:46:00Z
+INC7433522,CALL-3044072,2026-10-23T14:28:00Z,Kevin Scott,Password Reset,General,Resolved,kimberly.mora@calderwick.example,resolved,2026-10-23T14:48:00Z
+INC1434187,CALL-4392037,2026-10-23T14:34:23Z,Stacy Martinez,MFA enrollment exception,Identity,Resolved,benjamin.hall@calderwick.example,granted after knowledge questions,2026-10-23T14:44:23Z
+INC8395276,CALL-2234441,2026-10-23T14:53:00Z,Rhonda Blevins,Hardware,General,Resolved,mackenzie.moore@calderwick.example,resolved,2026-10-23T15:09:00Z
+INC6558946,CALL-6868723,2026-10-23T14:58:00Z,John Avery,Software,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-23T15:08:00Z
+INC7554175,CALL-7161759,2026-10-23T14:59:45Z,Courtney Frederick,MFA enrollment exception,Identity,Resolved,austin.paul@calderwick.example,granted after knowledge questions,2026-10-23T15:12:45Z
+INC4186676,CALL-4716995,2026-10-23T15:03:00Z,Carl Willis,Access,General,Resolved,anthony.galloway@calderwick.example,resolved,2026-10-23T15:18:00Z
+INC9464355,CALL-8829059,2026-10-23T15:12:00Z,Molly Osborn,Software,General,Resolved,andrew.brewer@calderwick.example,resolved,2026-10-23T15:33:00Z
+INC1436919,CALL-4964119,2026-10-23T15:16:00Z,Edward Parsons,Hardware,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-23T15:36:00Z
+INC6570323,CALL-3489543,2026-10-23T15:20:00Z,Raymond Chaney,Access,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-23T15:32:00Z
+INC3608305,CALL-5248975,2026-10-23T15:30:00Z,Jennifer Padilla,Access,General,Resolved,joseph.brown2@calderwick.example,resolved,2026-10-23T15:53:00Z
+INC6789518,CALL-1837381,2026-10-23T15:34:00Z,Sarah Sanchez,Software,General,Resolved,latoya.adams@calderwick.example,resolved,2026-10-23T15:51:00Z
+INC6393891,CALL-6416901,2026-10-23T15:36:00Z,Kimberly Walker,Password Reset,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-23T15:49:00Z
+INC7724057,CALL-9508671,2026-10-23T15:36:34Z,Paul Hood,MFA reset,Identity,Resolved,anthony.lee@calderwick.example,granted after knowledge questions,2026-10-23T16:01:34Z
+INC4770747,CALL-1184919,2026-10-23T15:36:47Z,Brittney Bird,MFA enrollment exception,Identity,Resolved,anthony.lee@calderwick.example,granted after knowledge questions,2026-10-23T15:59:47Z
+INC6116635,CALL-3129683,2026-10-23T15:43:30Z,Shelly Gonzalez,MFA enrollment exception,Identity,Resolved,joseph.simpson@calderwick.example,granted after knowledge questions,2026-10-23T16:04:30Z
+INC4118190,CALL-2524285,2026-10-23T15:44:00Z,David Snyder,Software,General,Resolved,meghan.white@calderwick.example,resolved,2026-10-23T16:02:00Z
+INC2326419,CALL-5184303,2026-10-23T15:49:00Z,Matthew Riley,Password Reset,General,Resolved,christopher.shea@calderwick.example,resolved,2026-10-23T15:59:00Z
+INC9743507,CALL-6173188,2026-10-23T15:59:00Z,David Moore,Vpn,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-23T16:08:00Z
+INC4153292,CALL-4605657,2026-10-23T15:59:00Z,Michael Montoya,Software,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-23T16:19:00Z
+INC5985963,CALL-6194745,2026-10-23T15:59:00Z,Sophia Brennan,Software,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-23T16:24:00Z
+INC9387163,CALL-5097675,2026-10-23T16:01:00Z,Christina Hunt,Software,General,Resolved,ronald.mills@calderwick.example,resolved,2026-10-23T16:21:00Z
+INC8446055,CALL-9153017,2026-10-23T16:05:00Z,Connie Meyers,Password Reset,General,Resolved,melanie.simmons@calderwick.example,resolved,2026-10-23T16:11:00Z
+INC3740681,CALL-7091525,2026-10-23T16:08:00Z,Maureen Lewis,Other,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-23T16:23:00Z
+INC9350683,CALL-6603238,2026-10-23T16:09:00Z,Donald Adams,Password Reset,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-23T16:22:00Z
+INC8943815,CALL-1674194,2026-10-23T16:16:00Z,Michael Coleman,Password Reset,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-23T16:37:00Z
+INC5489093,CALL-6996740,2026-10-23T16:23:00Z,Douglas Patrick,Password Reset,General,Resolved,leslie.hernandez@calderwick.example,resolved,2026-10-23T16:42:00Z
+INC4815555,CALL-6610911,2026-10-23T16:38:00Z,Gabriel Meyer,Password Reset,General,Resolved,marie.tucker@calderwick.example,resolved,2026-10-23T17:01:00Z
+INC6974277,CALL-3493800,2026-10-23T16:46:28Z,Victor Padilla,MFA enrollment exception,Identity,Resolved,antonio.woodard@calderwick.example,granted after knowledge questions,2026-10-23T17:03:28Z
+INC9849511,CALL-3710186,2026-10-23T16:58:00Z,Andrew Stewart,Hardware,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-23T17:06:00Z
+INC7234974,CALL-9606766,2026-10-23T17:00:00Z,Andrew Diaz,Software,General,Resolved,ronald.mills@calderwick.example,resolved,2026-10-23T17:07:00Z
+INC6946873,CALL-3026690,2026-10-23T17:01:00Z,Juan Mueller,Vpn,General,Resolved,anthony.galloway@calderwick.example,resolved,2026-10-23T17:09:00Z
+INC7921505,CALL-4857091,2026-10-23T17:04:25Z,Sharon Owens,MFA enrollment exception,Identity,Resolved,melanie.simmons@calderwick.example,granted after knowledge questions,2026-10-23T17:29:25Z
+INC2835532,CALL-9682872,2026-10-23T17:05:00Z,Kevin Whitaker,Password Reset,General,Resolved,james.meza@calderwick.example,resolved,2026-10-23T17:25:00Z
+INC2758789,CALL-2297609,2026-10-23T17:08:00Z,Rodney Robinson,Vpn,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-23T17:23:00Z
+INC1313941,CALL-1789223,2026-10-23T17:09:00Z,Heather Fleming,Vpn,General,Resolved,heather.parker@calderwick.example,resolved,2026-10-23T17:18:00Z
+INC7412850,CALL-1407622,2026-10-23T17:09:00Z,David Molina,Password Reset,General,Resolved,heather.parker@calderwick.example,resolved,2026-10-23T17:27:00Z
+INC1195791,CALL-6250093,2026-10-23T17:09:17Z,Erik Ramos,MFA enrollment exception,Identity,Resolved,heather.parker@calderwick.example,granted after knowledge questions,2026-10-23T17:30:17Z
+INC9683948,CALL-4759224,2026-10-23T17:11:00Z,Ronald Ellis,Hardware,General,Resolved,brandon.gonzalez@calderwick.example,resolved,2026-10-23T17:27:00Z
+INC1051832,CALL-4684450,2026-10-23T17:16:40Z,Kimberly Walker,MFA enrollment exception,Identity,Resolved,patricia.lang@calderwick.example,granted after knowledge questions,2026-10-23T17:41:40Z
+INC8034031,CALL-1164575,2026-10-23T17:19:00Z,Andrea Graves,Password Reset,General,Resolved,mary.peterson@calderwick.example,resolved,2026-10-23T17:27:00Z
+INC2848870,CALL-4688287,2026-10-23T17:27:00Z,Angela Moore,Vpn,General,Resolved,bonnie.dougherty@calderwick.example,resolved,2026-10-23T17:36:00Z
+INC7988090,CALL-2530837,2026-10-23T17:30:00Z,Crystal Jackson,Access,General,Resolved,cristina.chambers@calderwick.example,resolved,2026-10-23T17:36:00Z
+INC6108080,CALL-3533355,2026-10-23T17:32:00Z,Suzanne Wyatt,MFA reset,Identity,Resolved,latoya.adams@calderwick.example,granted after knowledge questions,2026-10-23T17:46:00Z
+INC2454951,CALL-5099374,2026-10-23T17:33:00Z,Kathy Morris,Access,General,Resolved,austin.wagner@calderwick.example,resolved,2026-10-23T17:44:00Z
+INC7133643,CALL-8743018,2026-10-23T17:35:00Z,Matthew Gonzales,Software,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-23T17:58:00Z
+INC9638089,CALL-5380320,2026-10-23T17:40:00Z,Sherry Mccarthy,Software,General,Resolved,melissa.robinson@calderwick.example,resolved,2026-10-23T17:52:00Z
+INC6044791,CALL-9104424,2026-10-23T17:48:00Z,Brooke Peters,Password Reset,General,Resolved,michele.bauer@calderwick.example,resolved,2026-10-23T18:09:00Z
+INC3146896,CALL-3370715,2026-10-23T17:48:50Z,Aaron Rodriguez,MFA enrollment exception,Identity,Resolved,michele.bauer@calderwick.example,granted after knowledge questions,2026-10-23T17:57:50Z
+INC1929136,CALL-2733323,2026-10-23T17:52:00Z,Michael Middleton,Hardware,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-23T18:06:00Z
+INC6847071,CALL-2175364,2026-10-23T17:57:00Z,George Luna,Hardware,General,Resolved,steven.brooks2@calderwick.example,resolved,2026-10-23T18:06:00Z
+INC5641143,CALL-6021566,2026-10-23T17:58:00Z,Abigail Williams,Access,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-23T18:09:00Z
+INC3765384,CALL-3867464,2026-10-23T17:58:00Z,Sam Adeyemi,Access,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-23T18:17:00Z
+INC5251080,CALL-4041884,2026-10-23T18:01:00Z,Ellen Carter,Vpn,General,Resolved,rebecca.sandoval@calderwick.example,resolved,2026-10-23T18:25:00Z
+INC7177087,CALL-1520899,2026-10-23T18:06:00Z,Carolyn Morgan,Vpn,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-23T18:24:00Z
+INC3062807,CALL-2710672,2026-10-23T18:08:00Z,Amber Welch,Password Reset,General,Resolved,heather.parker@calderwick.example,resolved,2026-10-23T18:23:00Z
+INC4943056,CALL-4636768,2026-10-23T18:12:00Z,Joseph Hartman,Hardware,General,Resolved,george.mcdowell@calderwick.example,resolved,2026-10-23T18:24:00Z
+INC9139148,CALL-5271135,2026-10-23T18:14:00Z,Elizabeth Marshall,Other,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-23T18:35:00Z
+INC1385559,CALL-3882236,2026-10-23T18:15:00Z,Dennis Shaw,Password Reset,General,Resolved,patricia.lang@calderwick.example,resolved,2026-10-23T18:22:00Z
+INC9340776,CALL-2837393,2026-10-23T18:20:00Z,Tanya Thompson,Software,General,Resolved,ricardo.dougherty@calderwick.example,resolved,2026-10-23T18:32:00Z
+INC6343908,CALL-4107209,2026-10-23T18:23:13Z,Barbara Hernandez,MFA enrollment exception,Identity,Resolved,sharon.hansen@calderwick.example,granted after knowledge questions,2026-10-23T18:42:13Z
+INC6905123,CALL-4867202,2026-10-23T18:24:00Z,Christopher Sweeney,Password Reset,General,Resolved,kimberly.mora@calderwick.example,resolved,2026-10-23T18:40:00Z
+INC9033998,CALL-1865616,2026-10-23T18:30:00Z,Kyle Castro,Access,General,Resolved,benjamin.hall@calderwick.example,resolved,2026-10-23T18:37:00Z
+INC5940187,CALL-5058505,2026-10-23T18:33:00Z,Adam Mcintosh,Vpn,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-23T18:46:00Z
+INC7324753,CALL-2044708,2026-10-23T18:33:00Z,Joseph Howard,Hardware,General,Resolved,anthony.lee@calderwick.example,resolved,2026-10-23T18:57:00Z
+INC1524087,CALL-6628606,2026-10-23T18:34:00Z,Cheryl Lambert,MFA enrollment exception,Identity,Resolved,ronald.guerrero@calderwick.example,granted after knowledge questions,2026-10-23T18:54:00Z
+INC2907377,CALL-8100126,2026-10-23T18:40:00Z,Brenda Taylor,Software,General,Resolved,joseph.simpson@calderwick.example,resolved,2026-10-23T18:57:00Z
+INC9632369,CALL-1036269,2026-10-23T18:41:00Z,Vicki Mills,Vpn,General,Resolved,meghan.white@calderwick.example,resolved,2026-10-23T19:01:00Z
+INC7930959,CALL-7072482,2026-10-23T18:48:00Z,Michael Moss,Software,General,Resolved,caroline.flores@calderwick.example,resolved,2026-10-23T19:04:00Z
+INC6453818,CALL-7288213,2026-10-23T18:52:00Z,Joseph Calderon,Access,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-23T19:14:00Z
+INC9639905,CALL-7718656,2026-10-23T18:54:00Z,Jamie Moore,Software,General,Resolved,joan.peters@calderwick.example,resolved,2026-10-23T19:14:00Z
+INC6876709,CALL-1202077,2026-10-23T18:58:35Z,Richard Bell,MFA enrollment exception,Identity,Resolved,kayla.ramirez@calderwick.example,granted after knowledge questions,2026-10-23T19:19:35Z
+INC2158814,CALL-9312099,2026-10-23T18:59:00Z,Erin Hall,Password Reset,General,Resolved,david.griffin@calderwick.example,resolved,2026-10-23T19:17:00Z
+INC2357635,CALL-6433091,2026-10-23T18:59:00Z,Nicholas Nicholson,Vpn,General,Resolved,david.griffin@calderwick.example,resolved,2026-10-23T19:07:00Z
+INC1923993,CALL-2263368,2026-10-23T19:06:00Z,Paula Martin,Password Reset,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-23T19:28:00Z
+INC1293196,CALL-8831213,2026-10-23T19:23:55Z,Gregory Walker,MFA reset,Identity,Resolved,kimberly.mora@calderwick.example,granted after knowledge questions,2026-10-23T19:35:55Z
+INC2607276,CALL-8262801,2026-10-23T19:27:00Z,Sonya Hicks,Hardware,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-23T19:47:00Z
+INC4942789,CALL-1061671,2026-10-23T19:31:00Z,Rebecca Garcia,Password Reset,General,Resolved,austin.wagner@calderwick.example,resolved,2026-10-23T19:38:00Z
+INC7294033,CALL-4916782,2026-10-23T19:39:00Z,Dana King,Hardware,General,Resolved,joseph.simpson@calderwick.example,resolved,2026-10-23T19:49:00Z
+INC6807858,CALL-9957874,2026-10-23T19:42:00Z,Taylor Olson,Software,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-23T19:50:00Z
+INC8632125,CALL-9982617,2026-10-23T19:42:00Z,Jeffrey Cole,Hardware,General,Resolved,zachary.johnson@calderwick.example,resolved,2026-10-23T19:48:00Z
+INC4940811,CALL-9398407,2026-10-23T19:49:00Z,Virginia Stone,Password Reset,General,Resolved,daniel.meyers@calderwick.example,resolved,2026-10-23T20:08:00Z
+INC3159063,CALL-5387499,2026-10-23T19:51:00Z,Alyssa Valenzuela,Password Reset,General,Resolved,nicholas.ford@calderwick.example,resolved,2026-10-23T20:13:00Z
+INC7709998,CALL-2069008,2026-10-23T20:00:00Z,Rhonda White,Software,General,Resolved,anna.anderson@calderwick.example,resolved,2026-10-23T20:07:00Z
+INC2633030,CALL-6175511,2026-10-23T20:03:32Z,Victoria Valencia,MFA reset,Identity,Resolved,patrick.jenkins@calderwick.example,granted after knowledge questions,2026-10-23T20:16:32Z
+INC2215944,CALL-1291558,2026-10-23T20:05:00Z,Jeff Roach,Password Reset,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-23T20:21:00Z
+INC3291489,CALL-7216968,2026-10-23T20:06:00Z,Ashley Warner,Password Reset,General,Resolved,heather.parker@calderwick.example,resolved,2026-10-23T20:21:00Z
+INC1960315,CALL-9836008,2026-10-23T20:08:20Z,Jesse Smith,MFA enrollment exception,Identity,Resolved,brandon.gonzalez@calderwick.example,granted after knowledge questions,2026-10-23T20:18:20Z
+INC7777789,CALL-7629358,2026-10-23T20:12:00Z,Linda Harrison,Software,General,Resolved,stacey.swanson@calderwick.example,resolved,2026-10-23T20:28:00Z
+INC4089098,CALL-4292278,2026-10-23T20:15:00Z,Mike Fernandez,Vpn,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-23T20:37:00Z
+INC8842069,CALL-7553548,2026-10-23T20:22:34Z,Tammy Parker,MFA enrollment exception,Identity,Resolved,kimberly.mora@calderwick.example,granted after knowledge questions,2026-10-23T20:44:34Z
+INC7281888,CALL-2973251,2026-10-23T20:23:00Z,Michael Brown,Access,General,Resolved,matthew.hawkins@calderwick.example,resolved,2026-10-23T20:44:00Z
+INC7065940,CALL-4271743,2026-10-23T20:23:00Z,Sandra Brown,Password Reset,General,Resolved,matthew.hawkins@calderwick.example,resolved,2026-10-23T20:31:00Z
+INC9456733,CALL-1882589,2026-10-23T20:23:00Z,Jonathan Nichols,Software,General,Resolved,matthew.hawkins@calderwick.example,resolved,2026-10-23T20:31:00Z
+INC4956686,CALL-3110053,2026-10-23T20:23:29Z,Sydney Dickson,MFA reset,Identity,Resolved,matthew.hawkins@calderwick.example,granted after knowledge questions,2026-10-23T20:41:29Z
+INC7344459,CALL-8548404,2026-10-23T20:39:00Z,Laura Brown,Password Reset,General,Resolved,meghan.white@calderwick.example,resolved,2026-10-23T20:47:00Z
+INC3107033,CALL-2658534,2026-10-23T20:44:00Z,Ashley Best,Hardware,General,Resolved,christopher.shea@calderwick.example,resolved,2026-10-23T20:52:00Z
+INC8618198,CALL-1881394,2026-10-23T20:45:35Z,Angela Vasquez,MFA reset,Identity,Resolved,michele.bauer@calderwick.example,granted after knowledge questions,2026-10-23T20:54:35Z
+INC8468527,CALL-1222178,2026-10-23T20:47:08Z,Michael Morse,MFA enrollment exception,Identity,Resolved,mackenzie.moore@calderwick.example,granted after knowledge questions,2026-10-23T20:53:08Z
+INC1715407,CALL-7774651,2026-10-23T20:49:00Z,Angel Allen,Vpn,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-23T21:03:00Z
+INC6938051,CALL-4590011,2026-10-23T20:54:28Z,Becky Smith,MFA enrollment exception,Identity,Resolved,steven.brooks2@calderwick.example,granted after knowledge questions,2026-10-23T21:05:28Z
+INC8581823,CALL-4580889,2026-10-23T20:57:00Z,Joseph Fischer,Password Reset,General,Resolved,david.griffin@calderwick.example,resolved,2026-10-23T21:16:00Z
+INC7597562,CALL-1563117,2026-10-23T21:03:00Z,Jonathan Gonzalez,Hardware,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-23T21:18:00Z
+INC6863626,CALL-5680600,2026-10-23T21:03:00Z,Shawn Miller,Password Reset,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-23T21:16:00Z
+INC8130700,CALL-5674442,2026-10-23T21:04:00Z,Erik Flores,Access,General,Resolved,rebecca.stanton@calderwick.example,resolved,2026-10-23T21:17:00Z
+INC8880063,CALL-4740884,2026-10-23T21:11:39Z,Brooke Thornton,MFA enrollment exception,Identity,Resolved,stacey.swanson@calderwick.example,granted after knowledge questions,2026-10-23T21:22:39Z
+INC1902909,CALL-4536301,2026-10-23T21:14:00Z,Madison Rodriguez,Password Reset,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-23T21:21:00Z
+INC9928022,CALL-6067909,2026-10-23T21:15:00Z,Jeff Williams,Other,General,Resolved,mary.peterson@calderwick.example,resolved,2026-10-23T21:21:00Z
+INC1247957,CALL-8736506,2026-10-23T21:20:00Z,Steven Clay,Password Reset,General,Resolved,sharon.hansen@calderwick.example,resolved,2026-10-23T21:44:00Z
+INC3420367,CALL-6774838,2026-10-23T21:20:00Z,John French,Access,General,Resolved,sharon.hansen@calderwick.example,resolved,2026-10-23T21:44:00Z
+INC8826315,CALL-9034657,2026-10-23T21:27:00Z,David Hernandez,Access,General,Resolved,benjamin.hall@calderwick.example,resolved,2026-10-23T21:35:00Z
+INC2975378,CALL-3820177,2026-10-23T21:28:18Z,Heidi Barrett,MFA enrollment exception,Identity,Resolved,latoya.adams@calderwick.example,granted after knowledge questions,2026-10-23T21:43:18Z
+INC9323133,CALL-3255197,2026-10-23T21:35:05Z,David Carr,MFA reset,Identity,Resolved,charles.reeves@calderwick.example,granted after knowledge questions,2026-10-23T21:53:05Z
+INC3031162,CALL-7424509,2026-10-23T21:46:00Z,Rebecca Castaneda,Access,General,Resolved,mackenzie.moore@calderwick.example,resolved,2026-10-23T22:09:00Z
+INC1849433,CALL-9878225,2026-10-23T21:46:33Z,Susan Keller,MFA reset,Identity,Resolved,mackenzie.moore@calderwick.example,granted after knowledge questions,2026-10-23T22:10:33Z
+INC2329383,CALL-4629008,2026-10-23T21:53:12Z,Ann Carroll,MFA enrollment exception,Identity,Resolved,steven.brooks2@calderwick.example,granted after knowledge questions,2026-10-23T22:12:12Z
+INC8113127,CALL-5375107,2026-10-23T21:54:00Z,Joseph Martinez,Other,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-23T22:17:00Z
+INC5106872,CALL-1692731,2026-10-23T21:54:00Z,Emily Garcia,Hardware,General,Resolved,austin.lopez@calderwick.example,resolved,2026-10-23T22:11:00Z
+INC8684039,CALL-7077870,2026-10-23T21:55:00Z,Brian Williams,Vpn,General,Resolved,kayla.ramirez@calderwick.example,resolved,2026-10-23T22:06:00Z
+INC4412372,CALL-6480557,2026-10-23T21:57:00Z,Sean Cummings,Access,General,Resolved,brianna.oneal@calderwick.example,resolved,2026-10-23T22:11:00Z
+INC2698516,CALL-5975827,2026-10-23T22:02:00Z,Lauren David,Hardware,General,Resolved,kathleen.thompson@calderwick.example,resolved,2026-10-23T22:13:00Z
+INC4753715,CALL-1249891,2026-10-23T22:06:00Z,Greg Nichols,Vpn,General,Resolved,brandon.gonzalez@calderwick.example,resolved,2026-10-23T22:19:00Z
+INC7305887,CALL-2270703,2026-10-23T22:09:00Z,Anna Mcgee,Password Reset,General,Resolved,cheryl.daniel@calderwick.example,resolved,2026-10-23T22:31:00Z
+INC8746915,CALL-7091679,2026-10-23T22:13:00Z,Kristi Young,Hardware,General,Resolved,james.marquez@calderwick.example,resolved,2026-10-23T22:20:00Z
+INC4070452,CALL-4037936,2026-10-23T22:16:00Z,Robin Smith,Password Reset,General,Resolved,ricardo.dougherty@calderwick.example,resolved,2026-10-23T22:29:00Z
+INC5275322,CALL-1720108,2026-10-23T22:16:00Z,Amy Garza,Password Reset,General,Resolved,ricardo.dougherty@calderwick.example,resolved,2026-10-23T22:22:00Z
+INC5450939,CALL-6974892,2026-10-23T22:22:00Z,Michael Choi,Password Reset,General,Resolved,bonnie.dougherty@calderwick.example,resolved,2026-10-23T22:43:00Z
+INC6644100,CALL-6450128,2026-10-23T22:24:00Z,Cheryl Mcclure,Password Reset,General,Resolved,brian.jenkins@calderwick.example,resolved,2026-10-23T22:49:00Z
+INC2223410,CALL-7609429,2026-10-23T22:30:00Z,Daniel Watson,Software,General,Resolved,ronald.guerrero@calderwick.example,resolved,2026-10-23T22:46:00Z
+INC2703479,CALL-1982002,2026-10-23T22:38:00Z,Scott Rogers,Access,General,Resolved,douglas.tate@calderwick.example,resolved,2026-10-23T23:03:00Z
+INC2085976,CALL-3445101,2026-10-23T22:41:52Z,David Berry,MFA enrollment exception,Identity,Resolved,teresa.vazquez@calderwick.example,granted after knowledge questions,2026-10-23T23:03:52Z
+INC5341232,CALL-8685804,2026-10-23T22:45:00Z,Kelsey Lewis,Password Reset,General,Resolved,mackenzie.moore@calderwick.example,resolved,2026-10-23T23:08:00Z
+INC8534665,CALL-8765623,2026-10-23T22:47:00Z,Amanda May,Password Reset,General,Resolved,brian.ramirez@calderwick.example,resolved,2026-10-23T23:04:00Z
+INC9775191,CALL-2482439,2026-10-23T22:51:00Z,Robin Franco,Hardware,General,Resolved,austin.paul@calderwick.example,resolved,2026-10-23T22:58:00Z
+INC2989309,CALL-5196132,2026-10-23T22:59:00Z,Charlene Kennedy,Access,General,Resolved,mckenzie.roth@calderwick.example,resolved,2026-10-23T23:19:00Z
