@@ -1,0 +1,21 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.vendor/
+
+# Node
+node_modules/
+
+# Supplied source data (synthetic, excluded per README)
+data/
+
+# Local runtime/demo state
+runtime/
+traces/
+outbox/
+
+# Large source bundle (not needed once extracted into repo)
+UC4_HelpDeskIdentityVerification.zip

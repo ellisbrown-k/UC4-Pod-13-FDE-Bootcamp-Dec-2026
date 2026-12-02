@@ -1,0 +1,82 @@
+/* Neutral surface hierarchy and compact interaction scale. */
+button,input,select,textarea{transition:background-color 100ms,border-color 100ms,color 100ms}
+button{min-height:32px;padding:6px 10px}button:active:not(:disabled){filter:brightness(.92)}
+input:not([type=checkbox]):not([type=range]),select{min-height:32px;padding:6px 9px}
+.service-desk :is(.panel,.flow-policy-list,.connector-catalog-card,.ticket-bar,.ticket-policy,.case-brief,.gate){box-shadow:none}
+.service-desk .nav-selection-dot{display:none}.service-desk .workspace-environment i{background:var(--muted)}
+.service-desk .sidebar-brand .brandmark{color:var(--text-secondary);border:0;background:transparent}
+.service-desk .sidebar-workspace{border-bottom:1px solid var(--border);padding-bottom:16px}
+.service-desk .sidebar-policy{padding-top:12px}.service-desk .sidebar-bottom{gap:12px;padding-bottom:12px}
+.service-desk .sidebar-section{gap:2px}.service-desk .sidebar-section-label{padding-bottom:4px}
+.service-desk .account-avatar{background:var(--surface-2);border-color:var(--border);color:var(--text-secondary)}
+.service-desk .case-heading{margin-bottom:4px;padding:6px 0 8px;gap:10px}.service-desk .case-heading h2{font-size:22px;letter-spacing:-.3px;margin-top:2px}
+.service-desk .case-controls{gap:4px}.service-desk .case-controls .icon-button{width:30px;min-height:30px}
+.service-desk .case-controls .primary{padding:7px 10px}.service-desk .ticket-position{min-height:24px;margin-bottom:6px}
+.service-desk .workspace-links{margin:0 0 10px}.service-desk .workspace-links button{padding:7px 0;min-height:32px}
+.service-desk .ticket-bar{padding:10px 12px;gap:10px 20px;margin-bottom:10px;border-radius:4px}
+.service-desk .ticket-bar>div,.service-desk .ticket-bar>label{gap:3px}.service-desk .ticket-bar select{min-height:26px;height:26px;padding:2px 6px}
+.service-desk .ticket-dates{padding-top:8px;gap:4px 16px!important}.service-desk .ticket-dates span{font-size:11px}
+.service-desk .ticket-policy{margin:10px 0;padding:10px 12px;gap:10px;border-radius:4px;background:var(--surface-1);border-color:var(--border)}
+.service-desk .ticket-policy>svg{color:var(--muted)}.service-desk .ticket-policy span,.service-desk .ticket-policy small{color:var(--muted);font-size:11px}
+.service-desk .ticket-policy strong{font-size:12px;font-weight:500}.service-desk .ticket-policy>div{gap:2px}
+.service-desk .ticket-policy>div>span{display:none}
+.service-desk .ticket-policy.policy-disabled{border-left:3px solid var(--warning)}
+.service-desk .ticket-assignment{margin-bottom:10px;padding:0;border:1px solid var(--border);border-radius:4px}.service-desk .assignment-summary{padding:9px 12px;gap:10px}
+.service-desk .assignment-summary>div{display:grid;grid-template-columns:auto auto;gap:2px 8px;align-items:baseline}.service-desk .assignment-summary>div>small{grid-column:1/-1}.service-desk .assignment-summary>div>span{margin:0;font-size:11px}.service-desk .assignment-state{display:none}
+.service-desk .assignment-summary b{font-size:12px}.service-desk .assignment-summary>div>small{color:var(--muted);font-size:11px;margin:0}
+.service-desk .case-brief{padding:12px;background:var(--surface-1);border-radius:4px;margin:10px 0}
+.service-desk .case-brief p{font-size:13px;line-height:1.55}.service-desk .brief-label{margin-bottom:7px}
+.service-desk .case-brief>div:last-child{margin-top:8px}.service-desk .brief-label .badge{border:0;padding:0;color:var(--muted)}
+.service-desk .workflow-heading{margin:16px 0 8px}.service-desk .workflow-progress{height:2px;margin-bottom:8px}
+.service-desk .gate{border-radius:4px;margin-bottom:6px}.service-desk .gate-header{padding:10px 12px;min-height:62px}
+.service-desk .gate-number{background:transparent;border:0;color:var(--muted);width:22px;height:24px;font-size:11px}
+.service-desk .gate-title h3{font-size:13px;font-weight:500}.service-desk .gate-copy small{font-size:11px;margin-top:3px;line-height:1.5}
+.service-desk .gate.current{border-color:var(--border-strong);box-shadow:none}.service-desk .gate.current .gate-number{background:transparent;color:var(--text-secondary)}
+.service-desk .gate.pass,.service-desk .gate.review,.service-desk .gate.blocked{background:var(--surface-1);border-color:var(--border)}
+.service-desk .gate.pass .gate-number{color:var(--success)}.service-desk .gate.review .gate-number{color:var(--warning)}.service-desk .gate.blocked .gate-number{color:var(--danger)}
+.service-desk .badge{border-radius:3px;padding:2px 5px;border-color:transparent}
+.service-desk .badge.pending{background:var(--surface-2);color:var(--muted)}
+.service-desk .step-owner{border:0;background:transparent;color:var(--muted);font-size:10px;padding:0}
+.service-desk .disposition{top:68px}.service-desk .disposition .panel-heading{padding:12px 14px}
+.service-desk .decision-symbol{height:36px;width:36px;background:transparent;border:0;margin-bottom:10px}
+.service-desk .pending-decision{padding:24px 16px}.service-desk .pending-decision h3{font-size:16px}
+.service-desk .decision{padding:16px;background:var(--surface-1)!important;border-bottom:1px solid var(--border)}
+.service-desk .decision h2{font-size:19px;line-height:1.35}.service-desk .decision p{font-size:12px;line-height:1.6}
+.service-desk .decision-proof,.service-desk .caller-script,.service-desk .disposition-actions{padding:12px 16px}
+.service-desk .confidence-value strong{font-size:32px}.service-desk .confidence-body{padding:14px 16px}
+.service-desk .flow-policy-notice{padding:10px 12px;margin-bottom:16px;border-radius:4px}
+.service-desk .flow-policy-templates{gap:12px}.service-desk .flow-policy-template-heading{margin-top:24px}
+.service-desk .flow-document-bar{padding:10px 12px}.service-desk .flow-context-bar{padding:8px 12px;min-height:36px}
+.service-desk .policy-execution-bar{padding:10px 12px;gap:14px;margin-bottom:10px;border-radius:4px;background:var(--surface-1);border-color:var(--border)}
+.service-desk .policy-execution-bar :is(label,small){color:var(--muted)}.service-desk .policy-enable-control small{color:var(--muted)}
+.service-desk .policy-execution-bar select{font-size:12px;max-width:290px}.service-desk .policy-switch-track{background:var(--border-strong)}
+.service-desk .policy-switch[aria-checked=true] .policy-switch-track{background:var(--accent-solid)}
+.service-desk .flow-status{padding:8px 12px;background:var(--surface-1);border-color:var(--border);color:var(--text-secondary);margin-bottom:10px}
+.service-desk .flow-status>svg{color:var(--success)}.service-desk .flow-ticket-fields{border-color:var(--border);padding:10px;gap:7px}
+.service-desk .flow-ticket-fields dt{color:var(--muted)}.service-desk .flow-ticket-fields dd{color:var(--text-secondary)}
+.service-desk .flow-node{box-shadow:none}.service-desk .flow-node.selected{box-shadow:0 0 0 1px var(--accent);border-color:var(--accent)}
+.service-desk .connector-catalog-card h2{font-size:15px}.service-desk .connector-mark{border-radius:4px}
+.service-desk .metric-card{border-top-color:var(--border)}.service-desk .workspace-metrics{gap:16px}
+.service-desk .workspace-overview-heading h2{font-size:18px}.service-desk .workspace-overview{padding:16px}
+.service-desk .evaluation-toolbar{gap:10px}.service-desk .audit-section .evaluation-toolbar{padding:10px;margin-bottom:12px;border-radius:4px}
+.service-desk .table-pagination{padding:10px 0}.service-desk .audit-rule{margin-top:5px}
+.service-desk .queue-item.unread strong{font-weight:600}.service-desk .queue-item.selected{background:#292929}
+.service-desk .queue-item.selected:hover:not(:disabled){background:#303030}.service-desk .queue-item.selected:before{width:2px;background:var(--accent)}
+.service-desk .queue-work-status:before{display:none}.service-desk .queue-request{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.service-desk .queue-ticket-top .queue-unread-marker{display:inline-flex;margin:0 auto 0 1px;align-items:center}
+.unread-dot{display:inline-block;flex-shrink:0;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.queue-read-filter{display:flex;align-items:center;justify-content:space-between;margin-top:8px;gap:8px}
+.queue-read-filter button{min-height:26px;font-size:11px;padding:3px 6px;background:transparent;border-color:transparent;gap:6px}
+.queue-read-filter button[aria-pressed=true]{background:var(--accent-subtle);border-color:var(--accent-border)}
+.queue-read-filter button>span:last-child{color:var(--muted);font-variant-numeric:tabular-nums}.queue-read-filter>small{font-size:10px}
+.service-desk .queue-ticket-bottom .score-pill{background:transparent;border:0;padding:0;opacity:.85}
+.service-desk .queue-filter-disclosure{margin-top:4px}.service-desk .queue-tools{padding:10px}
+.service-desk .queue-mode{padding:2px;margin-bottom:8px;border-radius:4px}.service-desk .queue-mode button{min-height:27px;padding:4px}
+.service-desk .queue-foot{font-size:11px}.service-desk .queue-ticket-bottom .queue-work-status{font-size:11px}
+.service-desk .queue .panel-heading{gap:8px}.service-desk .queue .panel-heading>.badge{margin-left:auto}.service-desk .queue-refresh{width:24px;min-height:24px;padding:0;background:transparent;border-color:transparent;color:var(--muted)}
+.service-desk .workspace-search-dialog{border-radius:8px;background:var(--surface-1)}
+.policy-source-link{display:block;font-size:12px;margin:10px 0}
+@media(min-width:1001px){.service-desk .flow-builder-page:not(.is-focused) .flow-viewport{height:clamp(440px,calc(100dvh - 365px),880px)}.service-desk .flow-builder-page:not(.is-focused) :is(.flow-library,.flow-inspector){max-height:calc(clamp(440px,100dvh - 365px,880px) + 100px)}}
+@media(max-width:1000px){.service-desk .disposition{position:static}.service-desk .workspace-topbar{height:52px;min-height:52px}.service-desk>.ticket-page,.service-desk>.tab-page{padding:16px}.service-desk .case-heading h2{font-size:20px}.service-desk .case-controls{flex-wrap:wrap}.service-desk .ticket-policy>button{margin-left:27px}.service-desk .queue-item{padding:11px 12px}.service-desk .gate-header{min-height:66px}}
+@media(pointer:coarse){button.icon-button,.service-desk .case-controls .icon-button{min-width:40px;min-height:40px}input:not([type=checkbox]):not([type=range]),select{min-height:38px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

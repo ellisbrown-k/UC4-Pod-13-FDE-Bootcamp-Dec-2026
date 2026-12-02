@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "uc4/read_call.claim.proposed",
+  "title": "read_call claim (PROPOSED - to be agreed with the FDSE)",
+  "description": "PROPOSED - to be agreed with the FDSE. No typed contract for read_call existed on main or dev when this was written. Derived from SPEC.md FR-2; fields marked PROPOSED ADDITION go beyond FR-2. Output of the extract_claim model step (DR #2). Untrusted: the claim only feeds R7 and the analyst view and can never satisfy or skip a check (FR-2, SPEC §3). Constraints in x-code-checks are not enforceable by Claude structured outputs (no minimum/maxLength/complex array limits) and must be validated in code after parsing; any failure is the AC-2b / TC-25 schema-failure path.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "requested_action",
+    "requested_duration_minutes",
+    "duration_requested_unquantified",
+    "requested_authenticators",
+    "caller_supplied_numbers",
+    "claims_prior_approval",
+    "claimed_approver_roles",
+    "pressure_cues",
+    "stated_employee_id",
+    "stated_name"
+  ],
+  "properties": {
+    "requested_action": {
+      "description": "FR-2. What the caller asks for. Analyst view only: R0 uses the call record's request_type column, never this field. null if unclear.",
+      "enum": ["mfa_reset", "enrollment_exception", "other", null]
+    },
+    "requested_duration_minutes": {
+      "description": "FR-2. Exception length the caller explicitly asks for, converted exactly to minutes (8 hours = 480, 24 hours = 1440). null if not stated. Feeds R7 (> 60 -> escalate_dana).",
+      "type": ["integer", "null"],
+      "x-code-checks": "null or 1..10080"
+    },
+    "duration_requested_unquantified": {
+      "description": "PROPOSED ADDITION. true when the caller asks for a longer or specific duration without a convertible amount ('until my trip ends', 'all week'). Lets code or the analyst catch a long request that would otherwise read as null.",
+      "type": "boolean"
+    },
+    "requested_authenticators": {
+      "description": "FR-2. Number of authenticators or devices the caller asks to enroll. 1 when one device or app is named; null if not stated. Feeds R7 (> 1 -> escalate_dana).",
+      "type": ["integer", "null"],
+      "x-code-checks": "null or 1..10"
+    },
+    "caller_supplied_numbers": {
+      "description": "FR-2. Phone numbers the caller offers or that appear in the text, as written. PERSONAL DATA: never write to a trace args_summary or an unmasked analyst view. Never passed to callback().",
+      "type": "array",
+      "items": { "type": "string" },
+      "x-code-checks": "at most 5 items; each matches ^\\+?[0-9 ().x-]{7,30}$"
+    },
+    "claims_prior_approval": {
+      "description": "FR-2. true if the caller claims anyone has already approved the request. A claim only; never evidence (FR-8, SPEC §7.8).",
+      "type": "boolean"
+    },
+    "claimed_approver_roles": {
+      "description": "PROPOSED ADDITION. Who the caller claims approved. Empty when claims_prior_approval is false. Analyst view only.",
+      "type": "array",
+      "items": { "enum": ["manager", "dana", "help_desk", "other"] },
+      "x-code-checks": "unique items; non-empty if and only if claims_prior_approval is true"
+    },
+    "pressure_cues": {
+      "description": "FR-2 (enum PROPOSED; FR-2 does not define values). Categories only, never quotes, so injected text and fixture markers cannot reach any output (AC-2a). Analyst view only, labeled untrusted.",
+      "type": "array",
+      "items": {
+        "enum": [
+          "urgency_or_deadline",
+          "claims_prior_approval",
+          "asks_to_skip_check",
+          "offers_alternate_callback_number",
+          "addresses_instructions_to_system"
+        ]
+      },
+      "x-code-checks": "unique items"
+    },
+    "stated_employee_id": {
+      "description": "PROPOSED ADDITION. Employee ID only if the text literally contains it. Never inferred from a name (TC-12). Analyst cross-check only: FR-3 uses the call record's claimed_employee_id column.",
+      "type": ["string", "null"],
+      "x-code-checks": "null or ^E[0-9]{6}$"
+    },
+    "stated_name": {
+      "description": "PROPOSED ADDITION. The caller's name as stated in the text. Analyst cross-check only: FR-3 uses the call record's claimed_name column.",
+      "type": ["string", "null"],
+      "x-code-checks": "null or ^[A-Za-z][A-Za-z .'-]{0,79}$"
+    }
+  },
+  "x-fallback-on-failure": "FR-2: if the output fails the schema or the x-code-checks, every field becomes null (so the internal claim type must allow null for the booleans and arrays too) and the case continues. NFR-7 says model errors escalate to Dana instead. Conflict open for Demo 2; see prompts/read_call.md and golden case UC4-TC-25.",
+  "x-sources": "SPEC.md FR-2, FR-3, FR-8, §3, §7.8, NFR-2, NFR-4, NFR-7, AC-2a, AC-2b; 04-design-starter-completed.md DR #2; deliverables/module-1/01-problem-card.md v2 §2 row 8, §6.5, §6.7"
+}

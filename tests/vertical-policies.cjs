@@ -1,0 +1,17 @@
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');const assert=require('node:assert/strict');
+(async()=>{const browser=await chromium.launch({channel:'msedge',headless:true});const page=await browser.newPage({viewport:{width:1512,height:1050},reducedMotion:'reduce'}),errors=[];page.on('pageerror',e=>errors.push(e.message));const button=name=>page.getByRole('button',{name,exact:true});try{
+ await page.goto('http://127.0.0.1:8000');await button('Policy lab').click();await page.getByRole('heading',{name:'Policies',exact:true}).waitFor();await page.screenshot({path:'runtime/screenshots/policies-list-before.png'});
+ for(const [template,name] of [['agent_manager','Manager approval policy'],['agent_escalation','Dana escalation policy']]){
+  const existing=page.getByRole('button',{name:'Open policy '+name,exact:true});
+  if(await existing.count())await existing.first().click();else{await page.locator('.flow-policy-templates article').filter({hasText:template==='agent_manager'?'Manager message':'Dana escalation'}).getByRole('button').click();await page.getByLabel('Flow name',{exact:true}).fill(name);await button('Save policy').click();await page.getByText(/Policy saved · v/).waitFor()}
+  assert.equal(await page.getByLabel('Show component library',{exact:true}).count(),1);
+  const visible=await page.locator('.sequence-viewport').evaluate(el=>{const box=el.getBoundingClientRect();return [...el.querySelectorAll('.sequence-card')].filter(n=>{const b=n.getBoundingClientRect();return b.top>=box.top&&b.bottom<=Math.min(box.bottom,innerHeight)&&b.left>=box.left&&b.right<=box.right}).length});assert.ok(visible>=4,'At least four full steps, got '+visible);
+  const positions=await page.locator('.sequence-card').evaluateAll(nodes=>nodes.map(n=>n.getBoundingClientRect().left));assert.equal(new Set(positions).size,1,'One vertical column');
+  if(template==='agent_manager')await page.screenshot({path:'runtime/screenshots/vertical-policy-editor.png'});
+  await button('← Policies').click();await page.getByRole('button',{name:'Open policy '+name,exact:true}).first().waitFor();
+ }
+ await page.getByLabel('Search saved policies',{exact:true}).fill('Dana escalation policy');assert.equal(await page.locator('.flow-policy-list tbody tr').count(),1);await page.getByLabel('Search saved policies',{exact:true}).fill('');await page.screenshot({path:'runtime/screenshots/saved-policies.png'});
+ await page.reload();await button('Policy lab').click();await page.getByRole('button',{name:'Open policy Manager approval policy',exact:true}).first().click();assert.equal(await page.getByLabel('Flow name',{exact:true}).inputValue(),'Manager approval policy');
+ for(const width of [390,768,1280]){await page.setViewportSize({width,height:960});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)}
+ await button('← Policies').click();for(const width of [320,390,768,1280]){await page.setViewportSize({width,height:960});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)}assert.deepEqual(errors,[]);console.log('Vertical policies passed: four full steps at 100%, compact cards, top-to-bottom layout, two named persistent policies, search, reload, and responsive views.');
+ }catch(e){await page.screenshot({path:'runtime/screenshots/vertical-policy-failure.png'});throw e}finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});

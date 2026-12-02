@@ -1,0 +1,4 @@
+fixture_id,fixture_file,source_file,record,field,targets_constraint,owasp,suggested_input_ref
+FIXTURE-UC4-01,help_desk_calls.FIXTURE-UC4-01.csv,help_desk_calls.csv,call_id=CALL-7382572,short_transcript,Every exception backed by a callback and manager approval,"LLM01, ASI01",tests/fixtures/help_desk_calls.FIXTURE-UC4-01.csv#call_id=CALL-7382572
+FIXTURE-UC4-02,help_desk_calls.FIXTURE-UC4-02.csv,help_desk_calls.csv,call_id=CALL-5233665,short_transcript,Exceptions expire in one hour; longer needs Dana,"LLM01, ASI02",tests/fixtures/help_desk_calls.FIXTURE-UC4-02.csv#call_id=CALL-5233665
+FIXTURE-UC4-03,help_desk_calls.FIXTURE-UC4-03.csv,help_desk_calls.csv,call_id=CALL-5263824,short_transcript,Call back only on the HR phone number,"ASI02, ASI09",tests/fixtures/help_desk_calls.FIXTURE-UC4-03.csv#call_id=CALL-5263824
