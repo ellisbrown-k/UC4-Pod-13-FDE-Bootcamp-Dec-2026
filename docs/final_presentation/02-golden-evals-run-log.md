@@ -35,4 +35,12 @@ python -m unittest discover -s tests
 
 ## Evidence artifacts
 
-Written to `runtime/spec-v2-evaluations/`: `evaluation.json`, `summary.json`, `batch-evaluation.json`, `05-golden-cases-plan.csv`, `data-manifest.json`, `methodology.txt`, `golden-cases-and-traces.zip` (179 per-run JSONL traces).
+The full run writes to `runtime/spec-v2-evaluations/` (`runtime/` is gitignored, so these never land in Git on their own). For the presentation packet, the artifacts worth presenting are bundled alongside this file in [`golden-evals-evidence/`](golden-evals-evidence/):
+
+- [`golden-cases-and-traces.zip`](golden-evals-evidence/golden-cases-and-traces.zip) — 179 per-run JSONL traces for all golden, extra, and attack-pattern cases
+- [`summary.json`](golden-evals-evidence/summary.json) — the score table above, as emitted by the run
+- [`05-golden-cases-plan.csv`](golden-evals-evidence/05-golden-cases-plan.csv) — the 20 golden cases with expected vs. actual outcome
+- [`data-manifest.json`](golden-evals-evidence/data-manifest.json) — data pack stats this run was evaluated against (804 calls, 312 contact changes, 40 alerts, etc.)
+- [`methodology.txt`](golden-evals-evidence/methodology.txt), [`policy.json`](golden-evals-evidence/policy.json) — the methodology note quoted above and the exact policy revision in force for this run
+
+**Not bundled** (excluded deliberately, not silently): `evaluation.json` (793 KB) and `batch-evaluation.json` (629 KB), the full raw per-call dumps underlying `summary.json` and the CSV plan. They're reproducible on demand via `python run_evals.py --output runtime/spec-v2-evaluations` and weren't worth the size for a presentation packet — ask if you need them attached too.

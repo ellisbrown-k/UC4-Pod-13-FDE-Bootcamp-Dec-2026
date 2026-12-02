@@ -1,0 +1,28 @@
+{
+  "order": [
+    "identity",
+    "alerts",
+    "okta",
+    "contacts",
+    "callbacks",
+    "manager"
+  ],
+  "enabled": {
+    "identity": true,
+    "alerts": true,
+    "okta": true,
+    "contacts": true,
+    "callbacks": true,
+    "manager": true,
+    "scope": true,
+    "input": true,
+    "duration": true
+  },
+  "contact_mode": "strict",
+  "contact_days": 30,
+  "vpn_mode": "escalate",
+  "vpn_hours": 168,
+  "max_minutes": 60,
+  "manager_sla": 15,
+  "custom": []
+}

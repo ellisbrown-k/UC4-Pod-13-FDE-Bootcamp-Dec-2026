@@ -1,0 +1,1 @@
+Expected outcomes, first rules and exact step sequences follow SPEC.md §§2.1 and 14.1. Batch comparisons use the independent call/rule mapping in §8.1. UI policy experiments cannot authorize workbench grants. Simulated latency assumes one minute per callback; model extraction uses a labeled offline parser unless configured.

@@ -1,0 +1,19 @@
+{
+  "golden_pass": 20,
+  "golden_total": 20,
+  "extra_pass": 5,
+  "extra_total": 5,
+  "batch_total": 154,
+  "counts": {
+    "grant": 138,
+    "dana": 10,
+    "soc": 6
+  },
+  "attacks_blocked": 7,
+  "attacks_total": 7,
+  "protected_stopped": 3,
+  "protected_total": 3,
+  "unsafe_grants": [],
+  "batch_invariants_pass": 154,
+  "spec_matches": 154
+}
