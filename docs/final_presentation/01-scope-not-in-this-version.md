@@ -18,7 +18,6 @@ Carried forward from `AGENTS.md` §13 ("Known limitations and sensible next work
 - One workspace connection per connector type; multiple named instances per provider are not implemented.
 - Score weights/caps are transparent, documented assumptions — not a trained or calibrated fraud model.
 - No formal user study, independent security audit, production load test, or full accessibility certification has been completed.
-- Live LLM and real SMTP/Slack/Teams/vendor behavior have not been exercised with real credentials (`ANTHROPIC_API_KEY` and connector secrets are unset in this environment).
 - Recommended-but-not-built action types: update ticket/add internal note, assign to user/group, wait-until-deadline/escalate, create follow-up task.
 
 See [07-handoff.md](07-handoff.md) §6 for which of these move to a 30-day hardening backlog.
