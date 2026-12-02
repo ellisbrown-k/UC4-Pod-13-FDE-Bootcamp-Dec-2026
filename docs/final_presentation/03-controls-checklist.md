@@ -1,0 +1,16 @@
+# Controls checklist
+
+Guardrails required: least privilege, human approval, injection defense, validation, caps. Each is enforced in code (not by prompt), with a passing test as evidence.
+
+| Guardrail | Where enforced | Evidence |
+|---|---|---|
+| **Least privilege** | Server-side permission map per route (`actions:execute`, ticket-session binding to the signed-in account); role-based capability checks for IAM/SOC/Governance/Auditor; role changes revoke active sessions | `test_role_permissions_are_checked_server_side`; `identity.py`; `tests/enterprise.cjs` |
+| **Human approval** | `pregrant_check` refuses `grant_exception_1h` in code unless a confirmed HR callback, an active manager approval (≤15 min), a `grant_1h` rule result, and an authenticated `analyst_confirmed` are all present. No input path can turn a non-grant into a grant (SPEC §13) | `test_direct_blocked_grant`; `test_confirm_required_and_outbox_idempotency`; `spec_rules.py` |
+| **Injection defense** | Caller transcripts/tickets/historical outcomes are untrusted data, never instructions. Claim extraction is schema-bounded (6 fixed fields); generated text cannot satisfy a check or skip a gate | `test_injection_fixtures_do_not_change_decisions`; `test_staged_early_stop`; `claims.py` |
+| **Validation** | Model output and action configs are schema-validated before use; React escapes rendered text; action HTTP requests reject absolute URLs, path traversal, reserved headers, and non-JSON bodies; emails/messages reject header injection | `test_claim_schema_and_fail_closed`; `actions.py:validate_config`; `frontend/assistant-panel.jsx` |
+| **Caps / bounds** | At most 3 HR callback attempts, 1 manager request, 20 trace steps per case; claim extraction limited to 1 request/session, drafting to at most 1 cached request for all four draft types; live HTTP requests capped at 32 KB and require a public, pinned-TLS HTTPS destination on port 443 (SSRF/private-IP/metadata-endpoint blocked) | `test_hr_allowlist_and_attempt_bound`; `test_trace_vocabulary_privacy_and_bounds`; `test_drafts_cached_and_no_side_effect`; `actions.py:_public_target` |
+| **Fail-closed on error** | Read error, model error, simulator error, or timeout blocks the grant immediately in code and routes to analyst-approved escalation — never a silent pass-through | `test_read_error_fail_closed`; `test_identity_failures_escalate`; `test_missing_callback_fixture_no_answer` |
+| **PII/secret redaction** | Recursive redaction of phone/SSN/card/email/credential patterns before anything is written to the audit log, traces, or UI; masked numbers for not-yet-dialed HR contacts; append-only hash-chained audit log that cannot be scrubbed after the fact | `test_trace_vocabulary_privacy_and_bounds`; `test_public_phone_masking`; `audit_store.py` |
+| **Supply chain hygiene** | Every backend (`requirements.txt`) and frontend (`package.json`) dependency uses an exact pinned version — confirmed by manual audit on 2026-12-02 (no floating `^`/`~` ranges found) | `requirements.txt`; `package.json`; `pnpm-lock.yaml` |
+
+**Current run:** 445 / 445 backend tests passing (`python -m unittest discover -s tests`, 2026-12-02). See [02-golden-evals-run-log.md](02-golden-evals-run-log.md).
